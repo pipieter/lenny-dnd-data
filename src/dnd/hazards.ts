@@ -37,7 +37,7 @@ export function getTrapsAndHazards(data: Databank): {
             subtitle: getTrapHazardSubtitle(trap, 'trap'),
             url: getTrapsUrl(trap.name, trap.source),
             description: parseDescriptions('', trap.entries ?? []),
-            reprint: parseReprint(trap),
+            reprint: parseReprint(trap, 'trapshazards'),
         };
     });
 
@@ -48,7 +48,7 @@ export function getTrapsAndHazards(data: Databank): {
             subtitle: getTrapHazardSubtitle(hazard, 'hazard'),
             url: getTrapsUrl(hazard.name, hazard.source),
             description: parseDescriptions('', hazard.entries ?? []),
-            reprint: parseReprint(hazard),
+            reprint: parseReprint(hazard, 'trapshazards'),
         };
     });
 

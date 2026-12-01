@@ -190,7 +190,7 @@ function parseSubclass(data: SubclassBase, subclassFeatures: ClassFeatureDiction
         }
     }
 
-    const reprint = parseReprint(data);
+    const reprint = parseReprint(data, null);
 
     return {
         name,
@@ -244,7 +244,7 @@ function parseClass(
         subclassFeatures
     );
 
-    const reprint = parseReprint(data);
+    const reprint = parseReprint(data, 'classes');
 
     return {
         name,
@@ -927,7 +927,7 @@ function classFeatsToParsedFeats(
                 prerequisite: feat.classKey,
                 abilityIncrease: null,
                 description: feat.descriptions,
-                reprint: parseReprint(feat),
+                reprint: parseReprint(feat, 'TODO CLASS FEAT'),
             });
         }
     }
@@ -956,7 +956,7 @@ function classFeatsToParsedFeats(
                 prerequisite: feat.subclassKey ?? feat.classKey,
                 abilityIncrease: null,
                 description: feat.descriptions,
-                reprint: parseReprint(feat),
+                reprint: parseReprint(feat, 'TODO CLASS FEAT'),
             });
         }
     }

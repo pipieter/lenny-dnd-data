@@ -25,7 +25,7 @@ export function getRules(databank: Databank): ParsedRule[] {
         url: getRulesUrl(rule.name, rule.source),
         ruleType: parseRuleType(rule),
         description: parseDescriptions('', rule.entries),
-        reprint: parseReprint(rule),
+        reprint: parseReprint(rule, 'variantrules'),
     }));
 
     // The descriptions of senses are very meta, thus we treat them as rules.
@@ -35,7 +35,7 @@ export function getRules(databank: Databank): ParsedRule[] {
         url: null, // There is no dedicated info page for senses.
         ruleType: 'Sense',
         description: parseDescriptions('', sense.entries),
-        reprint: parseReprint(sense),
+        reprint: parseReprint(sense, null),
     }));
 
     return [...rules, ...senses];

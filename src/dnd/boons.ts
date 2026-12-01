@@ -25,7 +25,7 @@ export function getBoons(data: Databank): ParsedBoon[] {
             ability: boon.ability ? cleanDNDText(boon.ability.entry) : (boon.abilityEntry ?? null),
             signatureSpells: boon.signatureSpells ? cleanDNDText(boon.signatureSpells.entry) : null,
             description: parseDescriptions('', boon.entries),
-            reprint: parseReprint(boon),
+            reprint: parseReprint(boon, 'cultsboons'),
         };
     });
 }

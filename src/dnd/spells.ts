@@ -183,7 +183,7 @@ function getSpell(spell: SpellBase, fluffs: any[], sources: any, data: Databank)
         image: getEntryImageUrl(fluffImage),
         description: getSpellDescription(spell),
         classes: getCasters(spell, sources),
-        reprint: parseReprint(spell),
+        reprint: parseReprint(spell, 'spells'),
         damageInflict: spell.damageInflict ?? [],
         damageResist: parseResists(spell.damageResist),
         damageVulnerable: parseResists(spell.damageVulnerable),

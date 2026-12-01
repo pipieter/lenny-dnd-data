@@ -11,7 +11,7 @@ import { Variadic } from '../../5etools-collector/types/internal/util';
 import { Databank } from '../data';
 import { joinStringsWithAnd, joinStringsWithOr, title, variadic } from '../util';
 import { cleanDNDText } from './clean';
-import { getImageUrl } from './urls';
+import { getImageUrl, getReprintUrl } from './urls';
 import { Variables } from './variables';
 
 export interface ProficiencyOptions {
@@ -23,6 +23,7 @@ export interface ReprintData {
     name: string;
     source: string;
     tag: string | null; // Tags are used if information was moved to a different section, e.g. an action became a variantrule.
+    url: string | null;
 }
 
 export function parseAbilityScore(score: string): string {
@@ -581,7 +582,7 @@ export function parseSpeed(speed: Speed | undefined): string | null {
     return result.join(', ');
 }
 
-export function parseReprint(data: any): ReprintData | null {
+export function parseReprint(data: any, type: string | null): ReprintData | null {
     const reprintedAs = data['reprintedAs'] ?? null;
     if (reprintedAs === null) return null;
     if (!Array.isArray(reprintedAs))
@@ -590,6 +591,7 @@ export function parseReprint(data: any): ReprintData | null {
     let source = null;
 
     const reprint = reprintedAs[0];
+    const tag = reprint.tag ?? null;
     let parts;
     if (typeof reprint === 'string') parts = reprint.split('|');
     else parts = reprint.uid.split('|');
@@ -612,7 +614,8 @@ export function parseReprint(data: any): ReprintData | null {
     return {
         name,
         source,
-        tag: reprint.tag ?? null,
+        tag,
+        url: type ? getReprintUrl(name, source, tag, type) : null,
     };
 }
 
