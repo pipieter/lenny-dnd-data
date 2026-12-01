@@ -49,7 +49,7 @@ export function getSpecies(data: Databank): ParsedSpecies[] {
                 description: parseDescriptions('', entry.entries || []),
                 info: parseDescriptions('', fluff?.entries ?? []),
                 skillProficiencies: parseSkillProficiency(entry.skillProficiencies),
-                reprint: parseReprint(entry),
+                reprint: parseReprint(entry, 'races'),
             };
         });
     });

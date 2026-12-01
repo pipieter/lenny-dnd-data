@@ -17,7 +17,7 @@ export function getSkills(data: Databank): ParsedSkill[] {
             source: skill.source,
             ability: parseAbilityScore(skill.ability),
             description: skill.entries ? parseDescriptions('', skill.entries) : [],
-            reprint: parseReprint(skill),
+            reprint: parseReprint(skill, null),
         };
     });
 }

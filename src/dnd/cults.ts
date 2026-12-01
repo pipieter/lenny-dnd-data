@@ -26,6 +26,6 @@ export function getCults(data: Databank): ParsedCult[] {
         cultists: cleanOptionalDNDText(cult.cultists?.entry),
         signatureSpells: cleanOptionalDNDText(cult.signatureSpells?.entry),
         description: parseDescriptions('', cult.entries),
-        reprint: parseReprint(cult),
+        reprint: parseReprint(cult, 'cultsboons'),
     }));
 }

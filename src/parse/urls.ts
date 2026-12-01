@@ -132,6 +132,11 @@ export function getSpeciesUrl(name: string, source: string) {
     return buildNameSourceUrl(`https://5e.tools/races.html`, name, source);
 }
 
+export function getReprintUrl(name: string, source: string, tag: null | string, type: string) {
+    const page = tag ?? type;
+    return buildNameSourceUrl(`https://5e.tools/${page}.html`, name, source);
+}
+
 export function getSubclassUrl(
     className: string,
     classSource: string,
