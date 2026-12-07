@@ -130,12 +130,12 @@ export function parseClassResourceValue(value: ClassResourceValue): string {
 }
 
 function parseClassFeature(feature: ClassFeature | SubclassFeature): ParsedClassFeature {
-    const name = feature.name;
-    const source = feature.source;
-    const level = feature.level;
-    const className = feature.className;
+    const name = feature.name!;
+    const source = feature.source!;
+    const level = feature.level!;
+    const className = feature.className!;
     const classSource = feature.classSource || 'PHB';
-    const classKey = getKey(className, classSource);
+    const classKey = getKey(className!, classSource);
     const descriptions = feature.entries ? parseDescriptions('', feature.entries) : null;
 
     let subclassName = null;
@@ -144,7 +144,7 @@ function parseClassFeature(feature: ClassFeature | SubclassFeature): ParsedClass
     if ('subclassShortName' in feature && 'subclassSource' in feature) {
         subclassName = feature.subclassShortName ?? null;
         subclassSource = feature.subclassSource ?? null;
-        subclassKey = getKey(subclassName, subclassSource);
+        subclassKey = getKey(subclassName!, subclassSource!);
     }
 
     return {
