@@ -345137,6 +345137,108 @@
   }
  },
  {
+  "name": "Onyxia",
+  "source": "WoW",
+  "subtitle": "Huge or Gargantuan dragon",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": null,
+  "url": "https://5e.tools/bestiary.html#onyxia_wow",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "29",
+      "14",
+      "27",
+      "18",
+      "18",
+      "25"
+     ],
+     [
+      "Mod.",
+      "+9",
+      "+2",
+      "+8",
+      "+4",
+      "+4",
+      "+7"
+     ],
+     [
+      "Save.",
+      "+9",
+      "+9",
+      "+8",
+      "+4",
+      "+11",
+      "+7"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 21",
+     "**HP**: 351 (19d20 + 152)",
+     "**Speed**: 40 Ft., Climb 40 Ft., Fly 80 Ft.",
+     "**Initiative**: 2",
+     "**Skills**: deception +14, perception +18, stealth +9",
+     "**Resistances**: fire",
+     "**Senses**: Blindsight 60 ft., Darkvision 120 ft.",
+     "**Languages**: Common (WoW), Draconic (WoW), Orcish, and two others",
+     "**CR**: 22"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Legendary Resistance (4/Day, or 5/Day in Lair)",
+    "type": "text",
+    "value": "If Onyxia fails a saving throw, she can choose to succeed instead."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast __Heat Metal__ (level 8 version)."
+   },
+   {
+    "name": "Rend",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +16 to hit, reach 15 ft. *Hit:* 33 (**7d6 + 9**) Piercing damage."
+   },
+   {
+    "name": "Magma Breath (Recharge 5-6)",
+    "type": "text",
+    "value": "*Dexterity Saving Throw:* DC 23, each creature in a 90-foot Cone. *Failure:* 35 (**10d6**) Fire damage plus 35 (**10d6**) Bludgeoning damage. *Success* Half damage."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
   "name": "Ooze Master",
   "source": "TftYP",
   "subtitle": "Huge undead",
@@ -372187,7 +372289,7 @@
    {
     "name": "Mask of the Wild",
     "type": "text",
-    "value": "Rahadin can attempt to hide even when he is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+    "value": "Rahadin can attempt to hide even when he is only Vision and Light by foliage, heavy rain, falling snow, mist, and other natural phenomena."
    }
   ],
   "actions": [
@@ -493235,7 +493337,7 @@
    {
     "name": "Mask of the Wild",
     "type": "text",
-    "value": "Walnut can attempt to hide even when she is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+    "value": "Walnut can attempt to hide even when she is only Vision and Light by foliage, heavy rain, falling snow, mist, and other natural phenomena."
    },
    {
     "name": "Wild Shape (Recharges after a Short or Long rest)",

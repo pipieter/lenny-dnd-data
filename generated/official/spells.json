@@ -4135,7 +4135,9 @@
    "incapacitated"
   ],
   "conditionImmune": [],
-  "savingThrow": [],
+  "savingThrow": [
+   "charisma"
+  ],
   "affectsCreatureType": [],
   "scaledDamage": null
  },
@@ -7195,7 +7197,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -9829,7 +9834,7 @@
   "range": "Self",
   "components": "V, S",
   "material": null,
-  "duration": "1 minute",
+  "duration": "Instantaneous",
   "url": "https://5e.tools/spells.html#commune%20with%20nature_xphb",
   "image": null,
   "description": [
@@ -11980,7 +11985,21 @@
   },
   "damageInflict": [],
   "damageResist": [],
-  "damageVulnerable": [],
+  "damageVulnerable": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "damageImmune": [],
   "conditionInflict": [
    "blinded",
@@ -14695,7 +14714,9 @@
   ],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "thunder"
+  ],
   "conditionInflict": [
    "deafened"
   ],
@@ -19088,7 +19109,7 @@
   "level": "Level 5",
   "school": "Illusion",
   "castingTime": "1 minute",
-  "range": "Self",
+  "range": "Special",
   "components": "V, S, M (a handful of sand)",
   "material": "a handful of sand",
   "duration": "8 hours",
@@ -20603,7 +20624,13 @@
    "lightning",
    "thunder"
   ],
-  "damageResist": [],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "thunder"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
@@ -25085,7 +25112,13 @@
   ],
   "reprint": null,
   "damageInflict": [],
-  "damageResist": [],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "poison"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
@@ -27529,7 +27562,11 @@
   ],
   "reprint": null,
   "damageInflict": [],
-  "damageResist": [],
+  "damageResist": [
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
@@ -30704,7 +30741,10 @@
   ],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -30774,31 +30814,40 @@
   "damageInflict": [],
   "damageResist": [
    "acid",
+   "bludgeoning",
    "cold",
    "fire",
    "force",
    "lightning",
    "necrotic",
+   "piercing",
    "poison",
    "psychic",
    "radiant",
+   "slashing",
    "thunder"
   ],
   "damageVulnerable": [
    "acid",
+   "bludgeoning",
    "cold",
    "fire",
    "force",
    "lightning",
    "necrotic",
+   "piercing",
    "poison",
    "psychic",
    "radiant",
+   "slashing",
    "thunder"
   ],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [],
   "affectsCreatureType": [
    "aberration",
@@ -31889,11 +31938,11 @@
   ],
   "reprint": null,
   "damageInflict": [],
-  "damageResist": [],
-  "damageVulnerable": [],
-  "damageImmune": [
+  "damageResist": [
    "poison"
   ],
+  "damageVulnerable": [],
+  "damageImmune": [],
   "conditionInflict": [],
   "conditionImmune": [
    "frightened",
@@ -32645,7 +32694,10 @@
    }
   ],
   "reprint": null,
-  "damageInflict": [],
+  "damageInflict": [
+   "force",
+   "radiant"
+  ],
   "damageResist": [],
   "damageVulnerable": [],
   "damageImmune": [],
@@ -33673,7 +33725,21 @@
   ],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "conditionInflict": [
    "frightened"
   ],
@@ -35561,7 +35627,21 @@
   "damageInflict": [],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [],
@@ -38783,7 +38863,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -38887,7 +38970,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -41500,7 +41586,7 @@
   "range": "60 feet",
   "components": "V",
   "material": null,
-  "duration": "Instantaneous",
+  "duration": "1 round",
   "url": "https://5e.tools/spells.html#mind%20sliver_xphb",
   "image": null,
   "description": [
@@ -47819,7 +47905,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [],
   "affectsCreatureType": [
    "aberration",
@@ -47902,7 +47991,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [],
   "affectsCreatureType": [
    "aberration",
@@ -54613,7 +54705,13 @@
    "lightning",
    "thunder"
   ],
-  "damageResist": [],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "thunder"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [
@@ -62957,7 +63055,10 @@
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "paralyzed",
+   "restrained"
+  ],
   "savingThrow": [],
   "affectsCreatureType": [],
   "scaledDamage": null
@@ -64872,7 +64973,21 @@
   "damageInflict": [],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [],
@@ -64917,7 +65032,21 @@
   "damageInflict": [],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [],
@@ -64973,7 +65102,9 @@
    "cold"
   ],
   "damageResist": [],
-  "damageVulnerable": [],
+  "damageVulnerable": [
+   "fire"
+  ],
   "damageImmune": [],
   "conditionInflict": [],
   "conditionImmune": [],
@@ -65048,8 +65179,14 @@
    "cold"
   ],
   "damageResist": [],
-  "damageVulnerable": [],
-  "damageImmune": [],
+  "damageVulnerable": [
+   "fire"
+  ],
+  "damageImmune": [
+   "cold",
+   "poison",
+   "psychic"
+  ],
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [
@@ -65361,7 +65498,10 @@
   "damageInflict": [],
   "damageResist": [],
   "damageVulnerable": [],
-  "damageImmune": [],
+  "damageImmune": [
+   "poison",
+   "psychic"
+  ],
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [
@@ -65704,7 +65844,21 @@
    "tag": null
   },
   "damageInflict": [],
-  "damageResist": [],
+  "damageResist": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
@@ -65761,7 +65915,21 @@
   ],
   "reprint": null,
   "damageInflict": [],
-  "damageResist": [],
+  "damageResist": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [],
@@ -66763,13 +66931,19 @@
   ],
   "reprint": null,
   "damageInflict": [],
-  "damageResist": [],
+  "damageResist": [
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
   "damageVulnerable": [],
   "damageImmune": [],
   "conditionInflict": [
    "stunned"
   ],
-  "conditionImmune": [],
+  "conditionImmune": [
+   "prone"
+  ],
   "savingThrow": [],
   "affectsCreatureType": [],
   "scaledDamage": null

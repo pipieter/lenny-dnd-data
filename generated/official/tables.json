@@ -206148,7 +206148,10 @@
     ]
    }
   },
-  "footnotes": null,
+  "footnotes": [
+   "*Can cast __Hold Person__ (DC 13) once",
+   "[†]Can cast __Cure Wounds__ (level 4 version) once"
+  ],
   "reprint": null
  },
  {
@@ -206257,7 +206260,8 @@
    }
   },
   "footnotes": [
-   "*Can cast __Hold Person__ (DC 13) once"
+   "*Can cast __Hold Person__ (DC 13) once",
+   "[†]Can cast __Cure Wounds__ (level 4 version) once"
   ],
   "reprint": null
  },
@@ -206358,7 +206362,10 @@
     ]
    }
   },
-  "footnotes": null,
+  "footnotes": [
+   "*Can cast __Hold Person__ (DC 13) once",
+   "[†]Can cast __Cure Wounds__ (level 4 version) once"
+  ],
   "reprint": null
  },
  {
@@ -206458,7 +206465,10 @@
     ]
    }
   },
-  "footnotes": null,
+  "footnotes": [
+   "*Can cast __Hold Person__ (DC 13) once",
+   "[†]Can cast __Cure Wounds__ (level 4 version) once"
+  ],
   "reprint": null
  },
  {
@@ -227917,6 +227927,102 @@
   "reprint": null
  },
  {
+  "name": "Tables; Alliance Languages and Factions",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20alliance%20languages%20and%20factions_xscreenwow",
+  "roll": "1d12",
+  "table": {
+   "name": "Alliance Languages and Factions",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Alliance Languages and Factions",
+    "headers": [
+     "1d12",
+     "Language",
+     "Origin",
+     "Faction"
+    ],
+    "rows": [
+     [
+      null,
+      "Common (WoW)",
+      "Humans",
+      "Stormwind"
+     ],
+     [
+      1,
+      "Common Sign Language (WoW)",
+      "Humans",
+      "Stormwind"
+     ],
+     [
+      {
+       "type": "range",
+       "min": 2,
+       "max": 3
+      },
+      "Darnassian (WoW)",
+      "Night Elves",
+      "Darnassus"
+     ],
+     [
+      4,
+      "Draconic (WoW)",
+      "Dragons",
+      "Obsidian Warders"
+     ],
+     [
+      {
+       "type": "range",
+       "min": 5,
+       "max": 6
+      },
+      "Draenei (WoW)",
+      "Draenei",
+      "Exodar"
+     ],
+     [
+      {
+       "type": "range",
+       "min": 7,
+       "max": 8
+      },
+      "Dwarven (WoW)",
+      "Dwarves",
+      "Ironforge"
+     ],
+     [
+      9,
+      "Gnomish (WoW)",
+      "Gnomes",
+      "Gnomeregan"
+     ],
+     [
+      10,
+      "Hara'ni (WoW)",
+      "Haranir",
+      "—"
+     ],
+     [
+      11,
+      "Pandaren (WoW)",
+      "Pandaren",
+      "Tushui"
+     ],
+     [
+      12,
+      "Thalassian (WoW)",
+      "High Elves",
+      "Darnassus"
+     ]
+    ]
+   }
+  },
+  "footnotes": null,
+  "reprint": null
+ },
+ {
   "name": "Tables; Audible Distance",
   "source": "XScreen",
   "url": "https://5e.tools/tables.html#tables%3B%20audible%20distance_xscreen",
@@ -228122,6 +228228,206 @@
      [
       "Fine",
       "10 GP"
+     ]
+    ]
+   }
+  },
+  "footnotes": null,
+  "reprint": null
+ },
+ {
+  "name": "Tables; Gathering Professions",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20gathering%20professions_xscreenwow",
+  "roll": null,
+  "table": {
+   "name": "Gathering Professions",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Gathering Professions",
+    "headers": [
+     "Region Levels",
+     "Gathering DC",
+     "Rare DC",
+     "Common Value",
+     "Rare Value"
+    ],
+    "rows": [
+     [
+      "1–4",
+      "10",
+      "15",
+      "10 GP",
+      "25 GP"
+     ],
+     [
+      "5–10",
+      "12",
+      "17",
+      "50 GP",
+      "100 GP"
+     ],
+     [
+      "11–16",
+      "15",
+      "20",
+      "250 GP",
+      "500 GP"
+     ],
+     [
+      "17–20",
+      "17",
+      "22",
+      "1,000 GP",
+      "2,500 GP"
+     ],
+     [
+      "Endgame",
+      "20",
+      "25",
+      "5,000 GP",
+      "7,500 GP"
+     ]
+    ]
+   }
+  },
+  "footnotes": [
+   "Characters make a Wisdom (*Survival*) check using a gathering profession once per journey stage, finding one resource per day on a successful check. If the check exceeds the gathering DC by 5 or more (as shown in the Rare DC column), one resource is rare."
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Tables; General Renown Perks",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20general%20renown%20perks_xscreenwow",
+  "roll": null,
+  "table": {
+   "name": "General Renown Perks",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "General Renown Perks",
+    "headers": [
+     "Renown Score",
+     "Benefit"
+    ],
+    "rows": [
+     [
+      "Friendly (3+)",
+      "Other members of the faction are Friendly to you by default."
+     ],
+     [
+      "Honored (10+)",
+      "10% discount from faction merchants (up to Uncommon magic items)"
+     ],
+     [
+      "Revered (25+)",
+      "15% discount (up to Rare magic items)"
+     ],
+     [
+      "Exalted (50+)",
+      "25% discount (up to Very Rare magic items)"
+     ]
+    ]
+   }
+  },
+  "footnotes": null,
+  "reprint": null
+ },
+ {
+  "name": "Tables; Horde Languages and Factions",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20horde%20languages%20and%20factions_xscreenwow",
+  "roll": "1d12",
+  "table": {
+   "name": "Horde Languages and Factions",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Horde Languages and Factions",
+    "headers": [
+     "1d12",
+     "Language",
+     "Origin",
+     "Faction"
+    ],
+    "rows": [
+     [
+      null,
+      "Orcish (WoW)",
+      "Orcs",
+      "Orgrimmar"
+     ],
+     [
+      1,
+      "Orcish Sign Language (WoW)",
+      "Orcs",
+      "Orgrimmar"
+     ],
+     [
+      2,
+      "Draconic (WoW)",
+      "Dragons",
+      "Dark Talons"
+     ],
+     [
+      3,
+      "Goblin (WoW)",
+      "Goblins",
+      "Bilgewater Cartel"
+     ],
+     [
+      4,
+      "Forsaken (WoW)",
+      "Forsaken",
+      "Undercity"
+     ],
+     [
+      5,
+      "Hara'ni (WoW)",
+      "Haranir",
+      "—"
+     ],
+     [
+      6,
+      "Pandaren (WoW)",
+      "Pandaren",
+      "Huojin"
+     ],
+     [
+      7,
+      "Shalassian (WoW)",
+      "Nightborne",
+      "Silvermoon City"
+     ],
+     [
+      {
+       "type": "range",
+       "min": 8,
+       "max": 9
+      },
+      "Taur-ahe (WoW)",
+      "Tauren",
+      "Thunder Bluff"
+     ],
+     [
+      10,
+      "Thalassian (WoW)",
+      "High Elves",
+      "Silvermoon City"
+     ],
+     [
+      11,
+      "Vulpera (WoW)",
+      "Vulpera",
+      "Orgrimmar"
+     ],
+     [
+      12,
+      "Zandali (WoW)",
+      "Trolls",
+      "Darkspear Tribe"
      ]
     ]
    }
@@ -228867,6 +229173,88 @@
   "reprint": null
  },
  {
+  "name": "Tables; Rare Languages",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20rare%20languages_xscreenwow",
+  "roll": null,
+  "table": {
+   "name": "Rare Languages",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Rare Languages",
+    "headers": [
+     "Language",
+     "Origin"
+    ],
+    "rows": [
+     [
+      "Cyphers of the First Ones (WoW)",
+      "First Ones"
+     ],
+     [
+      "Druidic (WoW)",
+      "Druidic Circles"
+     ],
+     [
+      "Eredun (WoW)",
+      "Demons of the Burning Legion"
+     ],
+     [
+      "Furbolg (WoW)",
+      "Furbolgs"
+     ],
+     [
+      "Kalimag (WoW)",
+      "Elementals"
+     ],
+     [
+      "Nathrezim (WoW)",
+      "Nathrezim"
+     ],
+     [
+      "Nazja (WoW)",
+      "Naga"
+     ],
+     [
+      "Nerglish (WoW)",
+      "Murlocs"
+     ],
+     [
+      "Nerubian (WoW)",
+      "Nerubians"
+     ],
+     [
+      "Ogre (WoW)",
+      "Ogres"
+     ],
+     [
+      "Qiraji (WoW)",
+      "Qiraji"
+     ],
+     [
+      "Shath'Yar (WoW)",
+      "Old Gods"
+     ],
+     [
+      "Thieves' Cant (WoW)",
+      "Various criminal guilds"
+     ],
+     [
+      "Titan (WoW)",
+      "Titans"
+     ],
+     [
+      "Vrykul (WoW)",
+      "Vrykul"
+     ]
+    ]
+   }
+  },
+  "footnotes": null,
+  "reprint": null
+ },
+ {
   "name": "Tables; Skills",
   "source": "XScreen",
   "url": "https://5e.tools/tables.html#tables%3B%20skills_xscreen",
@@ -229004,6 +229392,56 @@
    }
   },
   "footnotes": null,
+  "reprint": null
+ },
+ {
+  "name": "Tables; Travel Pace",
+  "source": "XScreenWoW",
+  "url": "https://5e.tools/tables.html#tables%3B%20travel%20pace_xscreenwow",
+  "roll": null,
+  "table": {
+   "name": "Travel Pace",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Travel Pace",
+    "headers": [
+     "Pace",
+     "Distance Traveled Per\nMinute",
+     "Distance Traveled Per\nHour",
+     "Distance Traveled Per\nDay"
+    ],
+    "rows": [
+     [
+      "Fast",
+      "400 feet",
+      "4 miles",
+      "30 miles",
+      "D",
+      "D"
+     ],
+     [
+      "Normal",
+      "300 feet",
+      "3 miles",
+      "24 miles",
+      "—",
+      "D"
+     ],
+     [
+      "Slow",
+      "200 feet",
+      "2 miles",
+      "18 miles",
+      "A",
+      "—"
+     ]
+    ]
+   }
+  },
+  "footnotes": [
+   "*Advantage (A) or Disadvantage (D) applies to Wisdom (*Perception* or *Survival*) (Wis.) and Dexterity (*Stealth*) (Dex.) checks."
+  ],
   "reprint": null
  },
  {
