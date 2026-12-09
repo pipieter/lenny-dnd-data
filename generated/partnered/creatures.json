@@ -13788,6 +13788,118 @@
   "reprint": null
  },
  {
+  "name": "Arcanasmith",
+  "source": "DnDBeyondDrops",
+  "subtitle": "Medium construct",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": null,
+  "url": "https://5e.tools/bestiary.html#arcanasmith_dndbeyonddrops",
+  "description": [],
+  "fluffInfo": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*Self-Aware Mechanical Tinkerer*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Across the various rooms and workshops in the High House of Wonders and other magic-infused workshops, constructs labor with technical precision, assisting crafters in assembling, mending, or deconstructing inventions. Arcanasmiths fuse magic and mechanisms into a more useful type of assistant with limited awareness."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Upon a rare spark of erratic magic or a peculiar slippage of their internal gears, some arcanasmiths gain greater sentience but perform their assigned tasks only erratically at best. Some of these unpredictable arcanasmiths become confrontational, territorial, or even violent."
+   }
+  ],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "10",
+      "14",
+      "14",
+      "16",
+      "16",
+      "6"
+     ],
+     [
+      "Mod.",
+      "+0",
+      "+2",
+      "+2",
+      "+3",
+      "+3",
+      "-2"
+     ],
+     [
+      "Save.",
+      "+0",
+      "+2",
+      "+2",
+      "+5",
+      "+5",
+      "-2"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 13",
+     "**HP**: 58 (9d8 + 18)",
+     "**Speed**: 30 Ft.",
+     "**Skills**: arcana +5, perception +5, sleight of hand +4",
+     "**Immunities**: poison, psychic; charmed, exhaustion, paralyzed, petrified, poisoned",
+     "**Senses**: Darkvision 60 ft.",
+     "**Languages**: understands Common plus one other language but can't speak",
+     "**CR**: 3"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Magic Resistance",
+    "type": "text",
+    "value": "The arcanasmith has Advantage on saving throws against spells and other magical effects."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The arcanasmith makes two Misused Tool attacks."
+   },
+   {
+    "name": "Misused Tool",
+    "type": "text",
+    "value": "*Melee or Ranged Attack Roll:* +4, reach 5 ft. or range 30/60 ft. *Hit:* 9 (**2d6 + 2**) Bludgeoning damage plus 5 (**1d10**) Force damage. *Hit or Miss:* The tool magically returns to the arcanasmith immediately after a ranged attack."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
   "name": "Arcane Amalgam",
   "source": "FleeMortals",
   "subtitle": "Large ooze",
@@ -113789,6 +113901,117 @@
   "reprint": null
  },
  {
+  "name": "Grimlock Thrasher",
+  "source": "DnDBeyondDrops",
+  "subtitle": "Large aberration",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": null,
+  "url": "https://5e.tools/bestiary.html#grimlock%20thrasher_dndbeyonddrops",
+  "description": [],
+  "fluffInfo": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*Transmogrified Humanoid with Psychic Power*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Grimlocks__ are the tortured aberrations created when __mind flayers__ expose Humanoids to Underdark radiation known as faerzress. Thrashers are a particularly erratic and reckless form of __Grimlock__, who lash out with psychic energy remaining from their transformation, overwhelming their victims with it. Unlike other grimlocks, a thrasher fixates on a single foe, reducing it to nothing but pulp before moving on."
+   }
+  ],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "19",
+      "14",
+      "18",
+      "10",
+      "9",
+      "6"
+     ],
+     [
+      "Mod.",
+      "+4",
+      "+2",
+      "+4",
+      "+0",
+      "-1",
+      "-2"
+     ],
+     [
+      "Save.",
+      "+6",
+      "+2",
+      "+6",
+      "+0",
+      "-1",
+      "-2"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 14",
+     "**HP**: 85 (9d10 + 36)",
+     "**Speed**: 35 Ft., Climb 30 Ft.",
+     "**Initiative**: 1",
+     "**Resistances**: psychic",
+     "**Senses**: Blindsight 60 ft.",
+     "**CR**: 4"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Relentless",
+    "type": "text",
+    "value": "If the grimlock hits a creature and deals damage to it, the grimlock has Advantage on attack rolls it makes against that creature until the end of the grimlock's next turn."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The grimlock makes two Smash attacks."
+   },
+   {
+    "name": "Smash",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +6, reach 5 ft. *Hit:* 13 (**2d8 + 4**) Bludgeoning damage."
+   },
+   {
+    "name": "Rend Mind (Recharge 5-6)",
+    "type": "text",
+    "value": "*Intelligence Saving Throw:* DC 10, one creature within 5 feet of the grimlock. *Failure:* 22 (**4d10**) Psychic damage, and the target has the Incapacitated condition until the end of its next turn. *Success* Half damage only."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
   "name": "Grog Strongjaw",
   "source": "TalDoreiCampaignSettingReborn",
   "subtitle": "Medium humanoid",
@@ -196478,6 +196701,109 @@
   "reprint": null
  },
  {
+  "name": "Peacock Scrapper",
+  "source": "DnDBeyondDrops",
+  "subtitle": "Medium beast",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": null,
+  "url": "https://5e.tools/bestiary.html#peacock%20scrapper_dndbeyonddrops",
+  "description": [],
+  "fluffInfo": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*Tempting but Feral Bird*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "To keep Baldur's Gate clean, the ruling council long ago instituted a rule that no animal larger than a peacock may enter the city's walls. Ever since then, both merchants and criminals have attempted to skate by this rule. The most popular method has been to breed increasingly large peacocks, so that even larger animals like goats can be smaller than a peacock."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once these bigger peacocks are presented to gate guards for measurement, the owner often has no use for them and leaves the burly peacocks to fend for themselves in the city. These peacocks become aggressive and feral nuisances called peacock scrappers. Locals know to stay away from these aggressive avians, as their beautiful feathers tempt the unwary within range of a nasty pecking."
+   }
+  ],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "14",
+      "10",
+      "13",
+      "2",
+      "8",
+      "12"
+     ],
+     [
+      "Mod.",
+      "+2",
+      "+0",
+      "+1",
+      "-4",
+      "-1",
+      "+1"
+     ],
+     [
+      "Save.",
+      "+2",
+      "+0",
+      "+1",
+      "-4",
+      "-1",
+      "+1"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 10",
+     "**HP**: 22 (4d8 + 4)",
+     "**Speed**: 30 Ft.",
+     "**Initiative**: 1",
+     "**CR**: 1/2"
+    ]
+   }
+  },
+  "traits": [],
+  "actions": [
+   {
+    "name": "Beak",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +4, reach 5 ft. *Hit:* 11 (**2d8 + 2**) Piercing damage."
+   },
+   {
+    "name": "Tailfeathers Display",
+    "type": "text",
+    "value": "*Charisma Saving Throw:* DC 11, one creature the peacock scrapper can see within 30 feet. *Failure:* 4 (**1d8**) Psychic damage and the target has the Charmed condition until the end of the peacock scrapper's next turn. *Success* Half damage only."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
   "name": "Peeper",
   "source": "HelianasGuidetoMonsterHunting",
   "subtitle": "Tiny aberration",
@@ -245301,6 +245627,158 @@
     "name": "Create Tendrils (Recharge 5-6)",
     "type": "text",
     "value": "The spirit creates 1d4 + 2 Tendrils of Dendallen, each appearing in unoccupied spaces the spirit can see on solid surfaces within 150 feet of itself. The spirit can have no more than six tendrils at a time. The tendrils take their turns immediately after the spirit on the same Initiative count, and they obey the spirit. A tendril remains for 1 minute or until it's reduced to 0 Hit Points."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
+  "name": "Spite Sludge",
+  "source": "DnDBeyondDrops",
+  "subtitle": "Large undead",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": null,
+  "url": "https://5e.tools/bestiary.html#spite%20sludge_dndbeyonddrops",
+  "description": [],
+  "fluffInfo": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*Sewage Haunted by the Spiteful and Betrayed*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Spite sludges are haunted viscous masses that stalk the sewers of Baldur's Gate. Formed from the fluids of discarded corpses mingled with sewer sludge, the trauma-infused mass stalks the sewer systems, searching for those who robbed them of their lives. Unfortunately, spite sludges are unable to distinguish between living creatures and therefore attack anything they encounter, regardless of their innocence."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Shifting between semi-solid masses and waves of rancid slurry, spite sludges are difficult to fight and nearly impossible to contain. Roll on or choose a result on the Spite Sludge Appearance table to inspire a grisly detail about a spite sludge's appearance."
+   },
+   {
+    "name": "Spite Sludge Appearance",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Spite Sludge Appearance",
+     "headers": [
+      "1d4",
+      "This Spite Sludge..."
+     ],
+     "rows": [
+      [
+       "1",
+       "Is a deep crimson reminiscent of congealed blood."
+      ],
+      [
+       "2",
+       "Has a swarm of rats desperately trying to break free of its surface."
+      ],
+      [
+       "3",
+       "Clatters loudly as the bones trapped within it rattle against the sewer floors."
+      ],
+      [
+       "4",
+       "Is a translucent yellow, revealing floating waste and flesh trapped within."
+      ]
+     ]
+    }
+   }
+  ],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "20",
+      "18",
+      "16",
+      "8",
+      "12",
+      "6"
+     ],
+     [
+      "Mod.",
+      "+5",
+      "+4",
+      "+3",
+      "-1",
+      "+1",
+      "-2"
+     ],
+     [
+      "Save.",
+      "+8",
+      "+4",
+      "+3",
+      "-1",
+      "+4",
+      "-2"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 14",
+     "**HP**: 119 (14d10 + 42)",
+     "**Speed**: 30 Ft., Fly 40 Ft.",
+     "**Resistances**: slashing",
+     "**Immunities**: necrotic, poison; charmed, exhaustion, frightened, grappled, poisoned, prone, restrained",
+     "**Senses**: Blindsight 120 ft.",
+     "**Languages**: understands Common but can't speak",
+     "**CR**: 6"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Amorphous",
+    "type": "text",
+    "value": "The spite sludge can move through a space as narrow as 1 inch without expending extra movement to do so."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The spite sludge makes two attacks, using Fetid Strike or Slime Spurt in any combination."
+   },
+   {
+    "name": "Fetid Strike",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +8, reach 10 ft. *Hit:* 18 (**4d8**) Bludgeoning damage plus 10 (**3d6**) Poison damage."
+   },
+   {
+    "name": "Slime Spurt",
+    "type": "text",
+    "value": "*Constitution Saving Throw:* DC 14, one creature the spite sludge can see within 30 feet. *Failure:* The target takes 21 (**4d8 + 3**) Necrotic damage and the target has the Poisoned condition until the start of its next turn. *Success* Half damage."
+   },
+   {
+    "name": "Rancid Wave (Recharge 4-6)",
+    "type": "text",
+    "value": "*Dexterity Saving Throw:* DC 14, each creature in a 60-foot Emanation originating from the spite sludge. *Failure:* 9 (**2d8**) Necrotic damage plus 9 (**2d8**) Poison damage, and the target is pushed 20 feet away from the origin point of this attack. *Success* Half damage only."
    }
   ],
   "bonusActions": [],
