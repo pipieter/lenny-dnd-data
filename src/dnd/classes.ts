@@ -6,7 +6,7 @@ import {
     Multiclassing,
     ReskinBaseClass,
     SubclassBase,
-    SubclassFeature,
+    SubclassFeatureBase,
 } from '../../5etools-collector/types/class';
 import { ClassProficiencies, ClassProficiency, SkillProficiency } from '../../5etools-collector/types/internal/base';
 import { Databank, getKey } from '../data';
@@ -129,7 +129,7 @@ export function parseClassResourceValue(value: ClassResourceValue): string {
     }
 }
 
-function parseClassFeature(feature: ClassFeature | SubclassFeature): ParsedClassFeature {
+function parseClassFeature(feature: ClassFeature | SubclassFeatureBase): ParsedClassFeature {
     const name = feature.name;
     const source = feature.source;
     const level = feature.level;
@@ -142,8 +142,8 @@ function parseClassFeature(feature: ClassFeature | SubclassFeature): ParsedClass
     let subclassSource = null;
     let subclassKey = null;
     if ('subclassShortName' in feature && 'subclassSource' in feature) {
-        subclassName = feature.subclassShortName ?? null;
-        subclassSource = feature.subclassSource ?? null;
+        subclassName = feature.subclassShortName;
+        subclassSource = feature.subclassSource;
         subclassKey = getKey(subclassName, subclassSource);
     }
 
@@ -1080,7 +1080,7 @@ function getClassSubclassFeatures(data: Databank, cls: ClassBase | ReskinBaseCla
 
     const dictionary: ClassFeatureDictionary = {};
     for (const featureData of subclassFeatures) {
-        const feature = parseClassFeature(featureData);
+        const feature = parseClassFeature(handleCopy(featureData, data.subclassFeature));
         if ('reskinOf' in cls) {
             feature.className = cls.name;
             feature.classSource = cls.source;
