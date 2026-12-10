@@ -16507,6 +16507,54 @@
   "reprint": null
  },
  {
+  "name": "Chroapicosoa Fruit",
+  "source": "MisMV2",
+  "url": "https://5e.tools/items.html#chroapicosoa%20fruit_mismv2",
+  "image": "https://5e.tools/img/items/MisMV2/Chroapicosoa%20Fruit.webp",
+  "value": null,
+  "weight": null,
+  "type": [
+   "wondrous item",
+   "common"
+  ],
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "This icosahedron-shaped fruit is sour but delicious. As a Bonus Action, you can eat the fruit; roll on the Chroapicosoa Fruit Effects table to determine the effect."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you have consumed a fruit, 1d3 - 1 seeds remain. A seed planted in soil and watered daily for 30 days takes root as a chroapicosoa tree. The new tree produces its first fruit in 5d100 years."
+   },
+   {
+    "name": "Chroapicosoa Fruit Effects",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Chroapicosoa Fruit Effects",
+     "headers": [
+      "1d4",
+      "Result"
+     ],
+     "rows": [
+      [
+       "1–3",
+       "The fruit provides enough nourishment to sustain you for 1 day."
+      ],
+      [
+       "4",
+       "Until the start of your next turn, your Speed increases by 10 feet, and you have Advantage on Dexterity saving throws."
+      ]
+     ]
+    }
+   }
+  ],
+  "properties": [],
+  "reprint": null
+ },
+ {
   "name": "Chronolometer",
   "source": "AI",
   "url": "https://5e.tools/items.html#chronolometer_ai",
@@ -58128,7 +58176,7 @@
    {
     "name": "",
     "type": "text",
-    "value": "Noggenfogger Elixir is an unpredictable potion invented by Marin Noggenfogger, the trade prince of the Steamwheedle Cartel. It is highly coveted by adventurers (particularly goblins), despite or perhaps because of its unpredictable effects. When you drink this potion, roll 1d6: On a 1-2, you take on a skeletal appearance for 1d4 hours, during which time you don't need to breathe. (Not breathing doesn't give you Exhaustion levels.) On a 3-4, you gain the Reduce effect of the __Enlarge/Reduce__ spell for 1d4 hours (no *Concentration* required). On a 5-6, your rate of descent while falling slows to 60 feet per round for 10 minutes. During that time, you take no damage from falling."
+    "value": "Noggenfogger Elixir is an unpredictable potion invented by Marin Noggenfogger, the trade prince of the Steamwheedle Cartel. It is highly coveted by adventurers (particularly goblins), despite or perhaps because of its unpredictable effects. When you drink this potion, roll 1d6: On a 1–2, you take on a skeletal appearance for 1d4 hours, during which time you don't need to breathe. (Not breathing doesn't give you Exhaustion levels.) On a 3–4, you gain the Reduce effect of the __Enlarge/Reduce__ spell for 1d4 hours (no *Concentration* required). On a 5–6, your rate of descent while falling slows to 60 feet per round for 10 minutes. During that time, you take no damage from falling."
    },
    {
     "name": "",
@@ -102558,6 +102606,7 @@
   "value": "5 gp",
   "weight": "4 lb.",
   "type": [
+   "staff",
    "simple weapon",
    "spellcasting focus"
   ],
@@ -102587,6 +102636,7 @@
   "value": "5 gp",
   "weight": "4 lb.",
   "type": [
+   "staff",
    "simple weapon",
    "spellcasting focus"
   ],

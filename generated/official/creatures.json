@@ -53608,7 +53608,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Baron%20Silverlaine.webp",
   "url": "https://5e.tools/bestiary.html#baron%20silverlaine_wow",
   "description": [],
   "fluffInfo": [],
@@ -65535,7 +65535,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Blood-Queen%20Lana'thel.webp",
   "url": "https://5e.tools/bestiary.html#blood-queen%20lana'thel_icc",
   "description": [],
   "fluffInfo": [],
@@ -65877,7 +65877,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Bloodmage%20Thalnos.webp",
   "url": "https://5e.tools/bestiary.html#bloodmage%20thalnos_wow",
   "description": [],
   "fluffInfo": [],
@@ -81854,7 +81854,7 @@
   "subtitle": "Small humanoid",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Captain%20Greenskin.webp",
   "url": "https://5e.tools/bestiary.html#captain%20greenskin_wow",
   "description": [],
   "fluffInfo": [],
@@ -96936,7 +96936,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Commander%20Springvale.webp",
   "url": "https://5e.tools/bestiary.html#commander%20springvale_wow",
   "description": [],
   "fluffInfo": [],
@@ -114890,7 +114890,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Deathbringer%20Saurfang.webp",
   "url": "https://5e.tools/bestiary.html#deathbringer%20saurfang_icc",
   "description": [],
   "fluffInfo": [],
@@ -115942,7 +115942,7 @@
   "subtitle": "Huge undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Deathspeaker%20High%20Priest.webp",
   "url": "https://5e.tools/bestiary.html#deathspeaker%20high%20priest_icc",
   "description": [],
   "fluffInfo": [],
@@ -123820,6 +123820,108 @@
     "name": "Claw",
     "type": "text",
     "value": "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (**1d8 + 2**) slashing damage."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
+  "name": "Dire Elephant Seal",
+  "source": "MisMV2",
+  "subtitle": "Huge beast",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Dire%20Elephant%20Seal.webp",
+  "url": "https://5e.tools/bestiary.html#dire%20elephant%20seal_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "22",
+      "11",
+      "19",
+      "2",
+      "12",
+      "8"
+     ],
+     [
+      "Mod.",
+      "+6",
+      "+0",
+      "+4",
+      "-4",
+      "+1",
+      "-1"
+     ],
+     [
+      "Save.",
+      "+6",
+      "+0",
+      "+4",
+      "-4",
+      "+1",
+      "-1"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 16",
+     "**HP**: 136 (13d12 + 52)",
+     "**Speed**: 30 Ft., Swim 60 Ft.",
+     "**CR**: 6"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Hold Breath",
+    "type": "text",
+    "value": "The seal can hold its breath for 1 hour."
+   },
+   {
+    "name": "Stench",
+    "type": "text",
+    "value": "*Constitution Saving Throw:* DC 15, any creature (other than a seal) that starts its turn in a 5-foot Emanation originating from the seal. *Failure:* The target has the Poisoned condition until the start of its next turn. *Success* The target is immune to the Stench of all dire elephant seals for 1 hour."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The seal makes two Slam attacks."
+   },
+   {
+    "name": "Slam",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +9, reach 5 ft. *Hit:* 17 (**2d10 + 6**) Bludgeoning damage."
+   },
+   {
+    "name": "Roar (Recharge 5-6)",
+    "type": "text",
+    "value": "*Constitution Saving Throw:* DC 15, each creature in a 30-foot Emanation originating from the seal. *Failure:* 23 (**3d12 + 4**) Thunder damage, and the target has the Deafened condition until the start of the seal's next turn. *Success* Half damage only."
    }
   ],
   "bonusActions": [],
@@ -152748,6 +152850,107 @@
   "reprint": null
  },
  {
+  "name": "Elea the Monster",
+  "source": "MisMV2",
+  "subtitle": "Small monstrosity",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Elea%20the%20Monster.webp",
+  "url": "https://5e.tools/bestiary.html#elea%20the%20monster_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "12",
+      "16",
+      "13",
+      "10",
+      "17",
+      "15"
+     ],
+     [
+      "Mod.",
+      "+1",
+      "+3",
+      "+1",
+      "+0",
+      "+3",
+      "+2"
+     ],
+     [
+      "Save.",
+      "+1",
+      "+3",
+      "+1",
+      "+0",
+      "+3",
+      "+2"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 13",
+     "**HP**: 31 (7d6 + 7)",
+     "**Speed**: 30 Ft., Climb 30 Ft.",
+     "**Skills**: perception +7, persuasion +6",
+     "**Senses**: Blindsight 30 ft., Darkvision 60 ft.",
+     "**Languages**: Common, Dwarvish",
+     "**CR**: 1"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Eye for Illusions",
+    "type": "text",
+    "value": "Elea automatically succeeds on Intelligence (*Investigation*) checks made to discern whether something is an illusion."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Swipe",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (**1d6 + 3**) Slashing damage."
+   },
+   {
+    "name": "Cryptic Chant (Recharge 5-6)",
+    "type": "text",
+    "value": "*Intelligence Saving Throw:* DC 13, each creature in a 60-foot Emanation originating from Elea. *Failure:* 7 (**1d8 + 3**) Psychic damage. *Success* Half damage."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Big Grin",
+    "type": "text",
+    "value": "*Wisdom Saving Throw:* DC 13, one creature Elea can see within 30 feet of themselves. *Failure:* The target has the Charmed condition for 1 minute. While Charmed, the target peppers its ordinary speech with lucky numbers. The effect ends early if the target takes any damage."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Elemental Cataclysm",
   "source": "XMM",
   "subtitle": "Gargantuan elemental",
@@ -169203,7 +169406,7 @@
   "subtitle": "Huge construct",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Festergut.webp",
   "url": "https://5e.tools/bestiary.html#festergut_icc",
   "description": [],
   "fluffInfo": [],
@@ -179756,7 +179959,7 @@
   "subtitle": "Large giant",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Foreman%20Rhahk'Zor.webp",
   "url": "https://5e.tools/bestiary.html#foreman%20rhahk'zor_wow",
   "description": [],
   "fluffInfo": [],
@@ -183960,7 +184163,7 @@
   "subtitle": "Huge undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Frost%20Wyrm.webp",
   "url": "https://5e.tools/bestiary.html#frost%20wyrm_icc",
   "description": [],
   "fluffInfo": [],
@@ -190566,7 +190769,7 @@
   "subtitle": "Huge beast",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Ghamoo-Ra.webp",
   "url": "https://5e.tools/bestiary.html#ghamoo-ra_wow",
   "description": [],
   "fluffInfo": [],
@@ -203031,7 +203234,7 @@
   "subtitle": "Medium humanoid",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Gilnid.webp",
   "url": "https://5e.tools/bestiary.html#gilnid_wow",
   "description": [],
   "fluffInfo": [],
@@ -242625,7 +242828,7 @@
   "subtitle": "Medium humanoid",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Houndmaster%20Loksey.webp",
   "url": "https://5e.tools/bestiary.html#houndmaster%20loksey_wow",
   "description": [],
   "fluffInfo": [],
@@ -250232,7 +250435,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Illyanna%20Ravenoak.webp",
   "url": "https://5e.tools/bestiary.html#illyanna%20ravenoak_wow",
   "description": [],
   "fluffInfo": [],
@@ -281178,7 +281381,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Lady%20Deathwhisper.webp",
   "url": "https://5e.tools/bestiary.html#lady%20deathwhisper_icc",
   "description": [],
   "fluffInfo": [],
@@ -292955,7 +293158,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Lord%20Marrowgar.webp",
   "url": "https://5e.tools/bestiary.html#lord%20marrowgar_icc",
   "description": [],
   "fluffInfo": [],
@@ -306475,7 +306678,7 @@
   "subtitle": "Large construct",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Mechanostrider.webp",
   "url": "https://5e.tools/bestiary.html#mechanostrider_wow",
   "description": [],
   "fluffInfo": [],
@@ -314056,6 +314259,108 @@
   }
  },
  {
+  "name": "Minnie",
+  "source": "MisMV2",
+  "subtitle": "Tiny monstrosity",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Minnie.webp",
+  "url": "https://5e.tools/bestiary.html#minnie_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "3",
+      "16",
+      "10",
+      "5",
+      "10",
+      "12"
+     ],
+     [
+      "Mod.",
+      "-4",
+      "+3",
+      "+0",
+      "-3",
+      "+0",
+      "+1"
+     ],
+     [
+      "Save.",
+      "-4",
+      "+5",
+      "+0",
+      "-3",
+      "+0",
+      "+1"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 13",
+     "**HP**: 7 (3d4)",
+     "**Speed**: 60 Ft., Climb 30 Ft.",
+     "**Skills**: perception +2, stealth +5",
+     "**Resistances**: cold",
+     "**Senses**: Darkvision 60 ft.",
+     "**Languages**: understands Common but can't speak",
+     "**CR**: 1/8"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Jumps So High",
+    "type": "text",
+    "value": "Minnie's Long Jump is up to 20 feet, and her High Jump is up to 10 feet with or without a running start."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Scratch",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (**1d4 + 3**) Slashing damage, or 8 (**2d4 + 3**) Slashing damage while under the effect of Fur-ious."
+   },
+   {
+    "name": "Looks So Cute",
+    "type": "text",
+    "value": "*Wisdom Saving Throw:* DC 11, each creature in a 5-foot Emanation originating from Minnie. *Failure:* The target has the Charmed condition until the start of Minnie's next turn. While Charmed, the target has the Incapacitated condition and moves on its turn toward Minnie by the shortest and most direct route, trying to get within 5 feet of her to pet her. The effect ends on the target if it takes any damage. *Success* The target is immune to Minnie's Looks So Cute for 24 hours."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Runs So Fast",
+    "type": "text",
+    "value": "Minnie takes the Dash action."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Minotaur",
   "source": "MM",
   "subtitle": "Large monstrosity",
@@ -319184,6 +319489,110 @@
    "tag": null,
    "url": "https://5e.tools/bestiary.html#modron%20monodrone_xmm"
   }
+ },
+ {
+  "name": "Monster Ball",
+  "source": "MisMV2",
+  "subtitle": "Large monstrosity",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Monster%20Ball.webp",
+  "url": "https://5e.tools/bestiary.html#monster%20ball_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "18",
+      "14",
+      "12",
+      "3",
+      "11",
+      "8"
+     ],
+     [
+      "Mod.",
+      "+4",
+      "+2",
+      "+1",
+      "-4",
+      "+0",
+      "-1"
+     ],
+     [
+      "Save.",
+      "+4",
+      "+2",
+      "+1",
+      "-4",
+      "+0",
+      "-1"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 14",
+     "**HP**: 91 (14d10 + 14)",
+     "**Speed**: 40 Ft., Climb 40 Ft.",
+     "**Senses**: Blindsight 60 ft.",
+     "**CR**: 5"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Spider Climb",
+    "type": "text",
+    "value": "The monster ball can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+   },
+   {
+    "name": "Sticky Ball",
+    "type": "text",
+    "value": "The monster ball adheres to anything that touches it. A Huge or smaller creature adhered to the monster ball has the Grappled condition (escape DC 15). Ability checks made to escape this grapple have Disadvantage."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The monster ball makes two Tendril attacks."
+   },
+   {
+    "name": "Tendril",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +7 (with Advantage if the target is Grappled by the monster ball), reach 5 ft. *Hit:* 11 (**2d6 + 4**) Bludgeoning damage plus 2 (**1d4**) Acid damage, and if the target is a Huge or smaller creature that isn't already Grappled by the monster ball, it has the Grappled condition (escape DC 15) from one of the monster ball's four tendrils. Ability checks made to escape this grapple have Disadvantage."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Luring Aroma",
+    "type": "text",
+    "value": "*Wisdom Saving Throw:* DC 12, each creature in a 30-foot Emanation originating from the monster ball. *Failure:* The target has the Charmed condition until the end of its next turn. While Charmed, the target has the Incapacitated condition, and if the target is more than 5 feet from the monster ball, the target moves on its turn toward the monster ball by the shortest and most direct route, trying to get within 5 feet of the monster ball. *Success* The target is immune to this monster ball's Luring Aroma for 24 hours."
+   }
+  ],
+  "reprint": null
  },
  {
   "name": "Monstrous Peryton",
@@ -325413,7 +325822,7 @@
   "subtitle": "Huge aberration",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/N'raqi%20Faceless%20General.webp",
   "url": "https://5e.tools/bestiary.html#n'raqi%20faceless%20general_wow",
   "description": [],
   "fluffInfo": [
@@ -326698,7 +327107,7 @@
   "subtitle": "Medium aberration",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Naga%20Sea%20Witch.webp",
   "url": "https://5e.tools/bestiary.html#naga%20sea%20witch_wow",
   "description": [],
   "fluffInfo": [
@@ -333488,7 +333897,7 @@
   "subtitle": "Large aberration",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Nerubian%20Warrior.webp",
   "url": "https://5e.tools/bestiary.html#nerubian%20warrior_wow",
   "description": [],
   "fluffInfo": [
@@ -341904,6 +342313,117 @@
   "reprint": null
  },
  {
+  "name": "Octo-Plus",
+  "source": "MisMV2",
+  "subtitle": "Gargantuan aberration",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Octo-Plus.webp",
+  "url": "https://5e.tools/bestiary.html#octo-plus_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "21",
+      "20",
+      "14",
+      "18",
+      "15",
+      "10"
+     ],
+     [
+      "Mod.",
+      "+5",
+      "+5",
+      "+2",
+      "+4",
+      "+2",
+      "+0"
+     ],
+     [
+      "Save.",
+      "+9",
+      "+9",
+      "+6",
+      "+8",
+      "+2",
+      "+0"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 16",
+     "**HP**: 212 (17d20 + 34)",
+     "**Speed**: 60 Ft., Swim 90 Ft.",
+     "**Initiative**: 1",
+     "**Skills**: perception +6, stealth +9",
+     "**Senses**: Blindsight 120 ft.",
+     "**CR**: 12"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Amphibious",
+    "type": "text",
+    "value": "The octo-plus can breathe air and water."
+   },
+   {
+    "name": "Pack Tactics",
+    "type": "text",
+    "value": "The octo-plus has Advantage on an attack roll against a creature if at least one of the octo-plus's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The octo-plus makes three Tentacle attacks."
+   },
+   {
+    "name": "Tentacle",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +9, reach 15 ft. *Hit:* 23 (**4d8 + 5**) Bludgeoning damage, and if the target is Huge or smaller, it has the Grappled condition (escape DC 17) from one of the octo-plus's five tentacles."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Swallow",
+    "type": "text",
+    "value": "*Strength Saving Throw:* DC 17, one target Grappled by the octo-plus (the octo-plus can have up to one Huge target or three Large or smaller targets swallowed at a time). *Failure:* The target is swallowed by the octo-plus and no longer Grappled. A swallowed target has the Restrained condition and Total Cover against attacks and other effects originating outside the octo-plus; a swallowed creature is Suffocation and takes 17 (**5d6**) Acid damage at the start of each of its turns. A swallowed nonmagical object is destroyed after 1 minute."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "If the octo-plus takes 25 damage or more on a single turn from a target inside it, the octo-plus must succeed on a DC 17 Constitution saving throw at the end of that turn or regurgitate all swallowed targets, each of which falls in a space within 10 feet of the octo-plus with the Prone condition. If the octo-plus dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 15 feet of movement, exiting Prone."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Octon Modron",
   "source": "MPP",
   "subtitle": "Large construct",
@@ -346278,6 +346798,108 @@
    "tag": null,
    "url": "https://5e.tools/bestiary.html#cat_xmm"
   }
+ },
+ {
+  "name": "Onyxia",
+  "source": "WoW",
+  "subtitle": "Huge or Gargantuan dragon",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Onyxia.webp",
+  "url": "https://5e.tools/bestiary.html#onyxia_wow",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "29",
+      "14",
+      "27",
+      "18",
+      "18",
+      "25"
+     ],
+     [
+      "Mod.",
+      "+9",
+      "+2",
+      "+8",
+      "+4",
+      "+4",
+      "+7"
+     ],
+     [
+      "Save.",
+      "+9",
+      "+9",
+      "+8",
+      "+4",
+      "+11",
+      "+7"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 21",
+     "**HP**: 351 (19d20 + 152)",
+     "**Speed**: 40 Ft., Climb 40 Ft., Fly 80 Ft.",
+     "**Initiative**: 2",
+     "**Skills**: deception +14, perception +18, stealth +9",
+     "**Resistances**: fire",
+     "**Senses**: Blindsight 60 ft., Darkvision 120 ft.",
+     "**Languages**: Common (WoW), Draconic (WoW), Orcish, and two others",
+     "**CR**: 22"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Legendary Resistance (4/Day, or 5/Day in Lair)",
+    "type": "text",
+    "value": "If Onyxia fails a saving throw, she can choose to succeed instead."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast __Heat Metal__ (level 8 version)."
+   },
+   {
+    "name": "Rend",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +16 to hit, reach 15 ft. *Hit:* 33 (**7d6 + 9**) Piercing damage."
+   },
+   {
+    "name": "Magma Breath (Recharge 5-6)",
+    "type": "text",
+    "value": "*Dexterity Saving Throw:* DC 23, each creature in a 90-foot Cone. *Failure:* 35 (**10d6**) Fire damage plus 35 (**10d6**) Bludgeoning damage. *Success* Half damage."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
  },
  {
   "name": "Ooze Master",
@@ -353093,7 +353715,7 @@
   "subtitle": "Large beast",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Pandarian%20Dragon%20Turtle.webp",
   "url": "https://5e.tools/bestiary.html#pandarian%20dragon%20turtle_wow",
   "description": [],
   "fluffInfo": [],
@@ -355646,6 +356268,123 @@
    }
   ],
   "bonusActions": [],
+  "reprint": null
+ },
+ {
+  "name": "Pengu-Z",
+  "source": "MisMV2",
+  "subtitle": "Small undead",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Pengu-Z.webp",
+  "url": "https://5e.tools/bestiary.html#pengu-z_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "16",
+      "17",
+      "12",
+      "12",
+      "15",
+      "13"
+     ],
+     [
+      "Mod.",
+      "+3",
+      "+3",
+      "+1",
+      "+1",
+      "+2",
+      "+1"
+     ],
+     [
+      "Save.",
+      "+3",
+      "+3",
+      "+1",
+      "+1",
+      "+4",
+      "+1"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 15",
+     "**HP**: 58 (13d6 + 13)",
+     "**Speed**: 30 Ft.",
+     "**Skills**: perception +4, survival +4",
+     "**Immunities**: cold, poison; exhaustion, poisoned",
+     "**Senses**: Darkvision 60 ft.",
+     "**Languages**: Common",
+     "**CR**: 4"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Ice Walk",
+    "type": "text",
+    "value": "Pengu-Z can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost him extra movement."
+   },
+   {
+    "name": "Undead Fortitude",
+    "type": "text",
+    "value": "If damage reduces Pengu-Z to 0 Hit Points, he makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, Pengu-Z drops to 1 Hit Point instead."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "Pengu-Z makes two Frosty Feather attacks."
+   },
+   {
+    "name": "Frosty Feather",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (**2d6 + 3**) Slashing damage plus 4 (**1d8**) Cold damage."
+   },
+   {
+    "name": "Deep Freeze (Recharge 5-6)",
+    "type": "text",
+    "value": "Pengu-Z freezes the air in a 5-foot Cube he can see within 60 feet, making that area Difficult Terrain. This effect lasts while Pengu-Z maintains *Concentration* on it, up to 1 minute. *Constitution Saving Throw:* DC 11, any creature that starts its turn in that area or enters it for the first time on a turn. *Failure:* 7 (**2d6**) Cold damage, and the target has the Paralyzed condition. The target repeats the save at the end of each of its turns, ending the effect on itself on a success or when the effect ends."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Freeze Tree",
+    "type": "text",
+    "value": "Pengu-Z uses his Frosty Feather to magically mark a tree within 5 feet of himself for 1 hour. The ground surrounding that tree freezes in a 10-foot Emanation originating from the tree. That area is Difficult Terrain."
+   },
+   {
+    "name": "Unusual Zombie Sounds",
+    "type": "text",
+    "value": "*Wisdom Saving Throw:* DC 12, each creature in a 30-foot Emanation originating from Pengu-Z that can hear Pengu-Z. *Failure:* The target has the Frightened condition until the start of Pengu-Z's next turn."
+   }
+  ],
   "reprint": null
  },
  {
@@ -360944,7 +361683,7 @@
   "subtitle": "Huge construct",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Plague-Dog.webp",
   "url": "https://5e.tools/bestiary.html#plague-dog_icc",
   "description": [],
   "fluffInfo": [],
@@ -361060,7 +361799,7 @@
   "subtitle": "Medium ooze",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Plagueworks%20Ooze.webp",
   "url": "https://5e.tools/bestiary.html#plagueworks%20ooze_icc",
   "description": [],
   "fluffInfo": [],
@@ -364740,7 +365479,7 @@
    {
     "name": "Soul Tattoo (Recharge 5-6)",
     "type": "text",
-    "value": "The priest magically animates a soul tattoo on its body that becomes a Shadow in an unoccupied space within 5 feet of the priest. The shadow takes its turn immediately after the priest on the same Initiative count, and it obeys the priest. The shadow remains animate until it is destroyed, it is more than 120 feet from the priest, the priest dies, or the priest uses this Bonus Action again."
+    "value": "The priest magically animates a soul tattoo on its body that becomes a __Shadow__ in an unoccupied space within 5 feet of the priest. The shadow takes its turn immediately after the priest on the same Initiative count, and it obeys the priest. The shadow remains animate until it is destroyed, it is more than 120 feet from the priest, the priest dies, or the priest uses this Bonus Action again."
    }
   ],
   "reprint": null
@@ -365108,7 +365847,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Prince%20Keleseth.webp",
   "url": "https://5e.tools/bestiary.html#prince%20keleseth_icc",
   "description": [],
   "fluffInfo": [],
@@ -365424,7 +366163,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Prince%20Taldaram.webp",
   "url": "https://5e.tools/bestiary.html#prince%20taldaram_icc",
   "description": [],
   "fluffInfo": [],
@@ -365669,7 +366408,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Prince%20Valanar.webp",
   "url": "https://5e.tools/bestiary.html#prince%20valanar_icc",
   "description": [],
   "fluffInfo": [],
@@ -367056,7 +367795,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Professor%20Putricide,%20Phase%201.webp",
   "url": "https://5e.tools/bestiary.html#professor%20putricide%2C%20phase%201_icc",
   "description": [],
   "fluffInfo": [],
@@ -367189,7 +367928,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Professor%20Putricide,%20Phase%202.webp",
   "url": "https://5e.tools/bestiary.html#professor%20putricide%2C%20phase%202_icc",
   "description": [],
   "fluffInfo": [],
@@ -369168,7 +369907,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Pustulant%20Monstrosity.webp",
   "url": "https://5e.tools/bestiary.html#pustulant%20monstrosity_wow",
   "description": [],
   "fluffInfo": [],
@@ -369268,7 +370007,7 @@
   "subtitle": "Huge undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Pustulating%20Horror.webp",
   "url": "https://5e.tools/bestiary.html#pustulating%20horror_icc",
   "description": [],
   "fluffInfo": [],
@@ -373423,7 +374162,7 @@
    {
     "name": "Mask of the Wild",
     "type": "text",
-    "value": "Rahadin can attempt to hide even when he is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+    "value": "Rahadin can attempt to hide even when he is only Vision and Light by foliage, heavy rain, falling snow, mist, and other natural phenomena."
    }
   ],
   "actions": [
@@ -384972,6 +385711,112 @@
   "reprint": null
  },
  {
+  "name": "Retanglosaurus",
+  "source": "MisMV2",
+  "subtitle": "Gargantuan dragon",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/Retanglosaurus.webp",
+  "url": "https://5e.tools/bestiary.html#retanglosaurus_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "15",
+      "19",
+      "14",
+      "12",
+      "8",
+      "18"
+     ],
+     [
+      "Mod.",
+      "+2",
+      "+4",
+      "+2",
+      "+1",
+      "-1",
+      "+4"
+     ],
+     [
+      "Save.",
+      "+2",
+      "+8",
+      "+6",
+      "+1",
+      "-1",
+      "+4"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 16",
+     "**HP**: 175 (14d20 + 28)",
+     "**Speed**: 40 Ft., Climb 30 Ft.",
+     "**Skills**: acrobatics +8, perception +3, stealth +8",
+     "**Immunities**: fire",
+     "**Senses**: Blindsight 60 ft., Darkvision 120 ft.",
+     "**Languages**: Common, Draconic",
+     "**CR**: 9"
+    ]
+   }
+  },
+  "traits": [
+   {
+    "name": "Magic Resistance",
+    "type": "text",
+    "value": "The retanglosaurus has Advantage on saving throws against spells and other magical effects."
+   },
+   {
+    "name": "Snack Sensitivity",
+    "type": "text",
+    "value": "When presented with a snack, the retanglosaurus has Disadvantage on ability checks and attack rolls until the end of its next turn."
+   }
+  ],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The retanglosaurus makes three Rend attacks. It can replace one attack with a use of Flaming Hairball."
+   },
+   {
+    "name": "Rend",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +8, reach 15 ft. *Hit:* 15 (**2d10 + 4**) Slashing damage plus 4 (**1d8**) Fire damage."
+   },
+   {
+    "name": "Flaming Hairball",
+    "type": "text",
+    "value": "*Ranged Attack Roll:* +8, range 60 ft. *Hit:* 20 (**3d10 + 4**) Fire damage, and the target starts burning. While burning, the target's Speed is 0."
+   }
+  ],
+  "bonusActions": [],
+  "reprint": null
+ },
+ {
   "name": "Retriever",
   "source": "MPMM",
   "subtitle": "Large construct",
@@ -389907,7 +390752,7 @@
   "subtitle": "Huge construct",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Rotface.webp",
   "url": "https://5e.tools/bestiary.html#rotface_icc",
   "description": [],
   "fluffInfo": [],
@@ -400015,7 +400860,7 @@
   "subtitle": "Medium humanoid",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Scarlet%20Champion%20Herod.webp",
   "url": "https://5e.tools/bestiary.html#scarlet%20champion%20herod_wow",
   "description": [],
   "fluffInfo": [],
@@ -405373,7 +406218,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Servant%20of%20the%20Throne.webp",
   "url": "https://5e.tools/bestiary.html#servant%20of%20the%20throne_icc",
   "description": [],
   "fluffInfo": [],
@@ -415639,7 +416484,7 @@
   "subtitle": "Gargantuan undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Sindragosa.webp",
   "url": "https://5e.tools/bestiary.html#sindragosa_icc",
   "description": [],
   "fluffInfo": [],
@@ -417238,7 +418083,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Sister%20Svalna.webp",
   "url": "https://5e.tools/bestiary.html#sister%20svalna_icc",
   "description": [],
   "fluffInfo": [],
@@ -424002,7 +424847,7 @@
   "subtitle": "Large construct",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Sneed's%20Shredder.webp",
   "url": "https://5e.tools/bestiary.html#sneed's%20shredder_wow",
   "description": [],
   "fluffInfo": [],
@@ -432500,7 +433345,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Springvale's%20Specter.webp",
   "url": "https://5e.tools/bestiary.html#springvale's%20specter_wow",
   "description": [],
   "fluffInfo": [],
@@ -456194,7 +457039,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/The%20Damned.webp",
   "url": "https://5e.tools/bestiary.html#the%20damned_icc",
   "description": [],
   "fluffInfo": [],
@@ -456411,6 +457256,112 @@
    }
   ],
   "bonusActions": [],
+  "reprint": null
+ },
+ {
+  "name": "The Green Chef",
+  "source": "MisMV2",
+  "subtitle": "Medium fey",
+  "summonedBySpell": null,
+  "summonedByClass": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/MisMV2/The%20Green%20Chef.webp",
+  "url": "https://5e.tools/bestiary.html#the%20green%20chef_mismv2",
+  "description": [],
+  "fluffInfo": [],
+  "stats": {
+   "name": "Stats",
+   "type": "table",
+   "table": {
+    "type": "table",
+    "title": "Stats",
+    "headers": [
+     "",
+     "STR",
+     "DEX",
+     "CON",
+     "INT",
+     "WIS",
+     "CHA"
+    ],
+    "rows": [
+     [
+      "Score",
+      "18",
+      "14",
+      "15",
+      "12",
+      "17",
+      "10"
+     ],
+     [
+      "Mod.",
+      "+4",
+      "+2",
+      "+2",
+      "+1",
+      "+3",
+      "+0"
+     ],
+     [
+      "Save.",
+      "+4",
+      "+2",
+      "+5",
+      "+1",
+      "+6",
+      "+0"
+     ]
+    ]
+   }
+  },
+  "details": {
+   "name": "",
+   "type": "list",
+   "list": {
+    "type": "list",
+    "caption": "",
+    "entries": [
+     "**AC**: 14",
+     "**HP**: 71 (11d8 + 22)",
+     "**Speed**: 30 Ft.",
+     "**Skills**: insight +6, medicine +6, nature +4, perception +6",
+     "**Resistances**: cold, fire",
+     "**Senses**: Darkvision 60 ft.",
+     "**Languages**: Common, Sylvan",
+     "**CR**: 5"
+    ]
+   }
+  },
+  "traits": [],
+  "actions": [
+   {
+    "name": "Multiattack",
+    "type": "text",
+    "value": "The Green Chef makes three Bash attacks and one Freeze Dry attack."
+   },
+   {
+    "name": "Bash",
+    "type": "text",
+    "value": "*Melee Attack Roll:* +7, reach 5 ft. *Hit:* 7 (**1d6 + 4**) Bludgeoning damage, or 11 (**2d6 + 4**) Bludgeoning damage while under the effect of Enlarge."
+   },
+   {
+    "name": "Freeze Dry",
+    "type": "text",
+    "value": "*Ranged Attack Roll:* +6, range 60 ft. *Hit:* 16 (**2d12 + 3**) Cold damage. Until the end of the target's next turn, the target's Speed is halved; the target can't take Reactions; and it can take either an action or a Bonus Action on its turn, not both."
+   }
+  ],
+  "bonusActions": [
+   {
+    "name": "Enlarge (1/Day)",
+    "type": "text",
+    "value": "For 1 minute, the Green Chef magically increases in size, along with anything he is wearing or carrying. While enlarged, the Green Chef is Large, doubles his damage dice on Strength-based attacks (included in the attacks), and makes Strength checks and Strength saving throws with Advantage. If the Green Chef lacks the room to become Large, he attains the maximum size possible in the space available."
+   },
+   {
+    "name": "Hearty Meal (2/Day)",
+    "type": "text",
+    "value": "The Green Chef feeds a creature he can see within 30 feet of himself. The target regains 11 (2d10) Hit Points."
+   }
+  ],
   "reprint": null
  },
  {
@@ -463024,7 +463975,7 @@
   "subtitle": "Medium humanoid",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Tirion%20Fordring.webp",
   "url": "https://5e.tools/bestiary.html#tirion%20fordring_icc",
   "description": [],
   "fluffInfo": [],
@@ -479837,7 +480788,7 @@
   "subtitle": "Large undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Val'kyr%20Herald.webp",
   "url": "https://5e.tools/bestiary.html#val'kyr%20herald_icc",
   "description": [],
   "fluffInfo": [],
@@ -487535,7 +488486,7 @@
   "subtitle": "Medium undead",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/ICC/Vengeful%20Geist.webp",
   "url": "https://5e.tools/bestiary.html#vengeful%20geist_icc",
   "description": [],
   "fluffInfo": [],
@@ -492885,7 +493836,7 @@
   "subtitle": "Medium fiend",
   "summonedBySpell": null,
   "summonedByClass": null,
-  "tokenUrl": null,
+  "tokenUrl": "https://5e.tools/img/bestiary/tokens/WoW/Voidcaller.webp",
   "url": "https://5e.tools/bestiary.html#voidcaller_wow",
   "description": [],
   "fluffInfo": [
@@ -494901,7 +495852,7 @@
    {
     "name": "Mask of the Wild",
     "type": "text",
-    "value": "Walnut can attempt to hide even when she is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+    "value": "Walnut can attempt to hide even when she is only Vision and Light by foliage, heavy rain, falling snow, mist, and other natural phenomena."
    },
    {
     "name": "Wild Shape (Recharges after a Short or Long rest)",

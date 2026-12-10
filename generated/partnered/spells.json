@@ -3507,6 +3507,81 @@
   "scaledDamage": null
  },
  {
+  "name": "Bolster from Death",
+  "source": "DnDBeyondDrops",
+  "level": "Level 3",
+  "school": "Necromancy",
+  "castingTime": "Bonus action",
+  "range": "Touch",
+  "components": "V, S, M (2 Silver Pieces, which the spell consumes)",
+  "material": "2 Silver Pieces, which the spell consumes",
+  "duration": "10 minutes",
+  "url": "https://5e.tools/spells.html#bolster%20from%20death_dndbeyonddrops",
+  "image": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You touch the corpse of a creature other than a Construct or Undead that has died within the last minute to draw upon its lingering life. You gain 15 Temporary Hit Points; the spell ends early if you have no Temporary Hit Points."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "For the duration, you gain the following benefits."
+   },
+   {
+    "name": "Speed",
+    "type": "text",
+    "value": "Your Speed increases by 15 feet."
+   },
+   {
+    "name": "Strengthened Resolve",
+    "type": "text",
+    "value": "You have Advantage on Strength, Dexterity, and Constitution saving throws."
+   },
+   {
+    "name": "Bolstered Attacks",
+    "type": "text",
+    "value": "Once per round when you hit a creature with an attack roll, the target takes an extra **2d6** Necrotic damage."
+   },
+   {
+    "name": "Using a Higher-Level Spell Slot",
+    "type": "text",
+    "value": "For each spell slot level above 3, the number of Temporary Hit Points you gain from this spell increases by 5, and the damage of Bolstered Attacks increases by 1d6."
+   }
+  ],
+  "classes": [
+   {
+    "name": "Cleric",
+    "source": "XPHB"
+   },
+   {
+    "name": "Druid",
+    "source": "XPHB"
+   },
+   {
+    "name": "Sorcerer",
+    "source": "XPHB"
+   },
+   {
+    "name": "Warlock",
+    "source": "XPHB"
+   }
+  ],
+  "reprint": null,
+  "damageInflict": [
+   "necrotic"
+  ],
+  "damageResist": [],
+  "damageVulnerable": [],
+  "damageImmune": [],
+  "conditionInflict": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "scaledDamage": null
+ },
+ {
   "name": "Bone Cage",
   "source": "HelianasGuidetoMonsterHunting",
   "level": "Level 5",
@@ -5866,6 +5941,62 @@
   "scaledDamage": null
  },
  {
+  "name": "Chilling Fog",
+  "source": "DnDBeyondDrops",
+  "level": "Level 3",
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "Emanation (20 feet)",
+  "components": "V, S",
+  "material": null,
+  "duration": "Concentration, up to 10 minutes",
+  "url": "https://5e.tools/spells.html#chilling%20fog_dndbeyonddrops",
+  "image": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "A wave of cold fog radiates in a 20-foot Emanation from you for the duration of the spell. When you cast the spell, you can designate one or more creatures. You and creatures you designate can see normally within the Emanation. The Emanation is Heavily Obscured for all other creatures."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Additionally, all creatures within the Emanation have Resistance to Fire damage."
+   },
+   {
+    "name": "Using a Higher-Level Spell Slot",
+    "type": "text",
+    "value": "The Emanation increases by 10 feet for each spell slot level above 3."
+   }
+  ],
+  "classes": [
+   {
+    "name": "Cleric",
+    "source": "XPHB"
+   },
+   {
+    "name": "Druid",
+    "source": "XPHB"
+   },
+   {
+    "name": "Ranger",
+    "source": "XPHB"
+   }
+  ],
+  "reprint": null,
+  "damageInflict": [],
+  "damageResist": [
+   "fire"
+  ],
+  "damageVulnerable": [],
+  "damageImmune": [],
+  "conditionInflict": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "scaledDamage": null
+ },
+ {
   "name": "Chorus of the Lost",
   "source": "CrookedMoon14",
   "level": "Level 2",
@@ -7102,6 +7233,67 @@
   "conditionInflict": [],
   "conditionImmune": [],
   "savingThrow": [],
+  "affectsCreatureType": [],
+  "scaledDamage": null
+ },
+ {
+  "name": "Conjure Vermin",
+  "source": "DnDBeyondDrops",
+  "level": "Level 4",
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "material": null,
+  "duration": "Concentration, up to 10 minutes",
+  "url": "https://5e.tools/spells.html#conjure%20vermin_dndbeyonddrops",
+  "image": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You conjure a group of unruly spirits that appear as a Large swarm of urban pests in an unoccupied space you can see within range. The swarm lasts for the duration, and you choose the spirits' form, such as insects, rodents, or bats."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You have Half Cover while you're within 5 feet of the swarm, and when you move on your turn, you can also move the swarm up to 15 feet to an unoccupied space you can see."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Whenever a creature you can see enters the swarm's space or starts its turn within 5 feet of the swarm, you can force that creature to make a Dexterity saving throw. On a failed save, the target takes **3d10** Piercing damage and has the Poisoned condition until the start of their next turn. On a successful save, the target takes half as much damage only. A creature makes this save only once per turn."
+   },
+   {
+    "name": "Using a Higher-Level Spell Slot",
+    "type": "text",
+    "value": "The damage increases by 1d10 for each spell slot level above 4."
+   }
+  ],
+  "classes": [
+   {
+    "name": "Druid",
+    "source": "XPHB"
+   },
+   {
+    "name": "Ranger",
+    "source": "XPHB"
+   }
+  ],
+  "reprint": null,
+  "damageInflict": [
+   "piercing"
+  ],
+  "damageResist": [],
+  "damageVulnerable": [],
+  "damageImmune": [],
+  "conditionInflict": [
+   "poisoned"
+  ],
+  "conditionImmune": [],
+  "savingThrow": [
+   "dexterity"
+  ],
   "affectsCreatureType": [],
   "scaledDamage": null
  },

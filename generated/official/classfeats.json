@@ -69,6 +69,75 @@
   "reprint": null
  },
  {
+  "name": "Aberrant Mind (Lv. 3 Aberrant Mind)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_aberrant%20mind_tce=b1",
+  "type": "Lv. 3 Aberrant Mind Subclass Feature",
+  "prerequisite": "Aberrant Mind (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "An alien influence has wrapped its tendrils around your mind, giving you psionic power. You can now touch other minds with that power and alter the world around you by using it to control the magical energy of the multiverse. Will this power shine from you as a hopeful beacon to others? Or will you be a source of terror to those who feel the stab of your mind and witness the strange manifestations of your might?"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an Aberrant Mind sorcerer, you decide how you acquired your powers. Were you born with them? Or did an event later in life leave you shining with psionic awareness? Consult the Aberrant Origins table for a possible origin of your power."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Psionic Spells (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Telepathic Speech (PHB)"
+   },
+   {
+    "name": "Aberrant Origins",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Aberrant Origins",
+     "headers": [
+      "d6",
+      "Origin"
+     ],
+     "rows": [
+      [
+       "1",
+       "You were exposed to the Far Realm's warping influence. You are convinced that a tentacle is now growing on you, but no one else can see it."
+      ],
+      [
+       "2",
+       "A psychic wind from the Astral Plane carried psionic energy to you. When you use your powers, faint motes of light sparkle around you."
+      ],
+      [
+       "3",
+       "You once suffered the dominating powers of an aboleth, leaving a psychic splinter in your mind."
+      ],
+      [
+       "4",
+       "You were implanted with a mind flayer tadpole, but the ceremorphosis never completed. And now its psionic power is yours. When you use it, your flesh shines with a strange mucus."
+      ],
+      [
+       "5",
+       "As a child, you had an imaginary friend that looked like a flumph or a strange platypus-like creature. One day, it gifted you with psionic powers, which have ended up being not so imaginary."
+      ],
+      [
+       "6",
+       "Your nightmares whisper the truth to you: your psionic powers are not your own. You draw them from your parasitic twin!"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Aberrant Sorcery (Lv. 3 Aberrant)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_aberrant_xphb=b1",
@@ -1338,6 +1407,76 @@
   "reprint": null
  },
  {
+  "name": "Ambition Domain (PSA) (Lv. 3 Ambition (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_ambition%20(psa)_psa=b1",
+  "type": "Lv. 3 Ambition (PSA) Subclass Feature",
+  "prerequisite": "Ambition (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*The worthy shall strive for greatness—supremacy in life leads to supremacy in the afterlife.*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Bontu has fully embraced this dictum, and though she expends little effort in teaching it, she surely leads by example. Her viziers subtly plant the seeds that flower into the ambition the God-Pharaoh desires. Through insinuation, they remind acolytes and initiates alike that achieving one's place in the afterlife at the expense of others is not shameful, but is proof of the initiate's determination and drive. Nothing is more important than that drive, they suggest—not the bonds of a crop, not friendship or love. Not even devotion to a deity."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Warding Flare (PHB)__: Also at 1st level, you can interpose divine light between yourself and an attacking enemy. When you are attacked by a creature within 30 feet of you that you can see, you can use your reaction to impose disadvantage on the attack roll, causing light to flare before the attacker before it hits or misses. An attacker that can't be blinded is immune to this feature."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Ambition Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Ambition Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "bane, disguise self"
+      ],
+      [
+       "3rd",
+       "mirror image, ray of enfeeblement"
+      ],
+      [
+       "5th",
+       "bestow curse, vampiric touch"
+      ],
+      [
+       "7th",
+       "death ward, dimension door"
+      ],
+      [
+       "9th",
+       "dominate person, modify memory"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Ambush Master (Lv. 13 Scout)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#rogue_phb,state:feature=s12-0~sub_scout_xge=b1",
@@ -1651,6 +1790,71 @@
     "name": "Cantrips",
     "type": "text",
     "value": "You learn two Wizard cantrips of your choice. Whenever you gain a Cleric level, you can replace one of these cantrips with another Wizard cantrip."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Arcana Domain (Lv. 3 Arcana)",
+  "source": "SCAG",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_arcana_scag=b1",
+  "type": "Lv. 3 Arcana Subclass Feature",
+  "prerequisite": "Arcana (SCAG)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Magic is an energy that suffuses the multiverse and that fuels both destruction and creation. Gods of the Arcana domain know the secrets and potential of magic intimately. For some of these gods, magical knowledge is a great responsibility that comes with a special understanding of the nature of reality. Other gods of Arcana see magic as pure power, to be used as its wielder sees fit."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The gods of this domain are often associated with knowledge, as learning and arcane power tend to go hand-in-hand. In the Realms, deities of this domain include __Azuth__ and __Mystra__, as well as __Corellon Larethian__ of the elven pantheon. In other worlds, this domain includes __Hecate__, __Math Mathonwy__, and __Isis__; the triple moon gods of __Solinari__, __Lunitari__, and __Nuitari__ of Krynn; and __Boccob__, __Vecna__, and __Wee Jas__ of Greyhawk."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared. They do not count towards your limit."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Arcane Initiate (PHB)__: When you choose this domain at 1st level, you gain proficiency in the *Arcana* skill, and you gain two cantrips of your choice from the wizard spell list. For you, these cantrips count as cleric cantrips."
+   },
+   {
+    "name": "Arcana Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Arcana Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "detect magic, magic missile"
+      ],
+      [
+       "3rd",
+       "magic weapon, Nystul's magic aura"
+      ],
+      [
+       "5th",
+       "dispel magic, magic circle"
+      ],
+      [
+       "7th",
+       "arcane eye, Leomund's secret chest"
+      ],
+      [
+       "9th",
+       "planar binding, teleportation circle"
+      ]
+     ]
+    }
    }
   ],
   "reprint": null
@@ -6731,6 +6935,42 @@
   "reprint": null
  },
  {
+  "name": "Bladesinging (Lv. 3 Bladesinging)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_bladesinging_tce=b1",
+  "type": "Lv. 3 Bladesinging Subclass Feature",
+  "prerequisite": "Bladesinging (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Bladesingers master a tradition of wizardry that incorporates swordplay and dance. Originally created by elves, this tradition has been adopted by non-elf practitioners, who honor and expand on the elven ways."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In combat, a bladesinger uses a series of intricate, elegant maneuvers that fend off harm and allow the bladesinger to channel magic into devastating attacks and a cunning defense. Many who have observed a bladesinger at work remember the display as one of the more beautiful experiences in their life, a glorious dance accompanied by a singing blade."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Training In War And Song (Bladesinging) (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Bladesong (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Bladesinger Styles (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Bladesong (Lv. 2 Bladesinging)",
   "source": "TCE",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_bladesinging_tce=b1",
@@ -9611,6 +9851,71 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Arcane Abjuration (Lv. 3 Arcana)",
+  "source": "SCAG",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_arcana_scag=b1",
+  "type": "Lv. 3 Arcana Subclass Feature",
+  "prerequisite": "Arcana (SCAG)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to abjure otherworldly creatures."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol, and one celestial, elemental, fey, or fiend of your choice that is within 30 feet of you must make a Wisdom saving throw, provided that the creature can see or hear you. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "A turned creature must spend its turns trying to move as far away from you as it can, and it can't willingly end its move in a space within 30 feet of you. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, then the creature can use the Dodge action."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "After you reach 5th level, when a creature fails its saving throw against your Arcane Abjuration feature, the creature is banished for 1 minute (as in the __banishment__ spell, no *concentration* required) if it isn't on its plane of origin, and its challenge rating is at or below a certain threshold, as shown below."
+   },
+   {
+    "name": "Arcane Banishment",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Arcane Banishment",
+     "headers": [
+      "Cleric level",
+      "Banishes Creatures of CR..."
+     ],
+     "rows": [
+      [
+       "5th",
+       "1/2 or lower"
+      ],
+      [
+       "8th",
+       "1 or lower"
+      ],
+      [
+       "11th",
+       "2 or lower"
+      ],
+      [
+       "14th",
+       "3 or lower"
+      ],
+      [
+       "17th",
+       "4 or lower"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Artisan's Blessing (Lv. 2 Forge)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_forge_xge=b1",
@@ -9620,6 +9925,32 @@
   "description": [
    {
     "name": "Forge (XGE) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to create simple items."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You conduct an hour-long ritual that crafts a nonmagical item that must include some metal: a simple or martial weapon, a suit of armor, ten pieces of ammunition, a set of tools, or another metal object (see chapter 5, \"Equipment,\" in the Player's Handbook for examples of these items). The creation is completed at the end of the hour, coalescing in an unoccupied space of your choice on a surface within 5 feet of you."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The thing you create can be something that is worth no more than 100 gp. As part of this ritual, you must lay out metal, which can include coins, with a value equal to the creation. The metal irretrievably coalesces and transforms into the creation at the ritual's end, magically forming even nonmetal parts of the creation. The ritual can create a duplicate of a nonmagical item that contains metal, such as a key, if you possess the original during the ritual."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Artisan's Blessing (Lv. 3 Forge)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_forge_xge=b1",
+  "type": "Lv. 3 Forge Subclass Feature",
+  "prerequisite": "Forge (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to create simple items."
    },
@@ -9658,6 +9989,27 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Balm of Peace (Lv. 3 Peace)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_peace_tce=b1",
+  "type": "Lv. 3 Peace Subclass Feature",
+  "prerequisite": "Peace (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*2nd-level Peace Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use your Channel Divinity to make your very presence a soothing balm. As an action, you can move up to your speed, without provoking opportunity attacks, and when you move within 5 feet of any other creature during this action, you can restore a number of hit points to that creature equal to 2d6 + your Wisdom modifier (minimum of 1 hit point). A creature can receive this healing only once whenever you take this action."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Charm Animals and Plants (Lv. 2 Nature)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_nature_phb=b1",
@@ -9667,6 +10019,27 @@
   "description": [
    {
     "name": "Nature (PHB) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to charm animals and plants."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol and invoke the name of your deity. Each beast or plant creature that can see you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is charmed by you for 1 minute or until it takes damage. While it is charmed by you, it is friendly to you and other creatures you designate."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Charm Animals and Plants (Lv. 3 Nature)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_nature_phb=b1",
+  "type": "Lv. 3 Nature Subclass Feature",
+  "prerequisite": "Nature (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to charm animals and plants."
    },
@@ -9737,6 +10110,27 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Consuming Fervor (Lv. 3 Zeal (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_zeal%20(psa)_psa=b1",
+  "type": "Lv. 3 Zeal (PSA) Subclass Feature",
+  "prerequisite": "Zeal (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to channel your zeal into unchecked ferocity."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "When you roll fire or thunder damage, you can use your Channel Divinity to deal maximum damage instead of rolling."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Destructive Wrath (Lv. 2 Tempest)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_tempest_phb=b1",
@@ -9746,6 +10140,27 @@
   "description": [
    {
     "name": "Tempest (PHB) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to wield the power of the storm with unchecked ferocity."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "When you roll lightning or thunder damage, you can use your Channel Divinity to deal maximum damage, instead of rolling."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Destructive Wrath (Lv. 3 Tempest)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_tempest_phb=b1",
+  "type": "Lv. 3 Tempest Subclass Feature",
+  "prerequisite": "Tempest (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to wield the power of the storm with unchecked ferocity."
    },
@@ -9774,6 +10189,22 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Feat of Strength (Lv. 3 Strength (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_strength%20(psa)_psa=b1",
+  "type": "Lv. 3 Strength (PSA) Subclass Feature",
+  "prerequisite": "Strength (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "At 2nd level, you can use your Channel Divinity to enhance your physical might. When you make an attack roll, ability check, or saving throw using Strength, you can use your Channel Divinity to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the roll succeeds or fails."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Guided Strike (Lv. 2 War)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_war_phb=b1",
@@ -9783,6 +10214,22 @@
   "description": [
    {
     "name": "War (PHB) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to strike with supernatural accuracy. When you make an attack roll, you can use your Channel Divinity to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the attack hits or misses."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Guided Strike (Lv. 3 War)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_war_phb=b1",
+  "type": "Lv. 3 War Subclass Feature",
+  "prerequisite": "War (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to strike with supernatural accuracy. When you make an attack roll, you can use your Channel Divinity to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the attack hits or misses."
    }
@@ -9884,6 +10331,58 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Invoke Duplicity (Lv. 3 Ambition (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_ambition%20(psa)_psa=b1",
+  "type": "Lv. 3 Ambition (PSA) Subclass Feature",
+  "prerequisite": "Ambition (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to create an illusory duplicate of yourself."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you create a perfect illusion of yourself that lasts for 1 minute, or until you lose your *concentration* (as if you were *concentrating* on a spell). The illusion appears in an unoccupied space that you can see within 30 feet of you. As a bonus action on your turn, you can move the illusion up to 30 feet to a space you can see, but it must remain within 120 feet of you."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "For the duration, you can cast spells as though you were in the illusion's space, but you must use your own senses. Additionally, when both you and your illusion are within 5 feet of a creature that can see the illusion, you have advantage on attack rolls against that creature, given how distracting the illusion is to the target."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Invoke Duplicity (Lv. 3 Trickery)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_trickery_phb=b1",
+  "type": "Lv. 3 Trickery Subclass Feature",
+  "prerequisite": "Trickery (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to create an illusory duplicate of yourself."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you create a perfect illusion of yourself that lasts for 1 minute, or until you lose your *concentration* (as if you were *concentrating* on a spell). The illusion appears in an unoccupied space that you can see within 30 feet of you. As a bonus action on your turn, you can move the illusion up to 30 feet to a space you can see, but it must remain within 120 feet of you."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "For the duration, you can cast spells as though you were in the illusion's space, but you must use your own senses. Additionally, when both you and your illusion are within 5 feet of a creature that can see the illusion, you have advantage on attack rolls against that creature, given how distracting the illusion is to the target."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Knowledge of the Ages (Lv. 2 Knowledge)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_knowledge_phb=b1",
@@ -9893,6 +10392,22 @@
   "description": [
    {
     "name": "Knowledge (PHB) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to tap into a divine well of knowledge. As an action, you choose one skill or tool. For 10 minutes, you have proficiency with the chosen skill or tool."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Knowledge of the Ages (Lv. 3 Knowledge)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_knowledge_phb=b1",
+  "type": "Lv. 3 Knowledge Subclass Feature",
+  "prerequisite": "Knowledge (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to tap into a divine well of knowledge. As an action, you choose one skill or tool. For 10 minutes, you have proficiency with the chosen skill or tool."
    }
@@ -9921,6 +10436,27 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Order's Demand (Lv. 3 Order)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_order_tce=b1",
+  "type": "Lv. 3 Order Subclass Feature",
+  "prerequisite": "Order (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to exert an intimidating presence over others."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol, and each creature of your choice that can see or hear you within 30 feet of you must succeed on a Wisdom saving throw or be charmed by you until the end of your next turn or until the charmed creature takes any damage. You can also cause any of the charmed creatures to drop what they are holding when they fail the saving throw."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Path to the Grave (Lv. 2 Grave)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_grave_xge=b1",
@@ -9930,6 +10466,27 @@
   "description": [
    {
     "name": "Grave (XGE) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to mark another creature's life force for termination."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you choose one creature you can see within 30 feet of you, cursing it until the end of your next turn. The next time you or an ally of yours hits the cursed creature with an attack, the creature has vulnerability to all of that attack's damage, and then the curse ends."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Path to the Grave (Lv. 3 Grave)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_grave_xge=b1",
+  "type": "Lv. 3 Grave Subclass Feature",
+  "prerequisite": "Grave (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to mark another creature's life force for termination."
    },
@@ -9984,6 +10541,48 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Preserve Life (Lv. 3 Life)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_life_phb=b1",
+  "type": "Lv. 3 Life Subclass Feature",
+  "prerequisite": "Life (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to heal the badly injured."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can't use this feature on an undead or a construct."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Preserve Life (Lv. 3 Solidarity (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_solidarity%20(psa)_psa=b1",
+  "type": "Lv. 3 Solidarity (PSA) Subclass Feature",
+  "prerequisite": "Solidarity (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to heal the badly injured."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can't use this feature on an undead or a construct."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Radiance of the Dawn (Lv. 2 Light)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s1-0~sub_light_phb=b1",
@@ -9993,6 +10592,27 @@
   "description": [
    {
     "name": "Light (PHB) Features",
+    "type": "text",
+    "value": "Starting at 2nd level, you can use your Channel Divinity to harness sunlight, banishing darkness and dealing radiant damage to your foes."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol, and any magical darkness within 30 feet of you is dispelled. Additionally, each hostile creature within 30 feet of you must make a Constitution saving throw. A creature takes radiant damage equal to **2d10** + your cleric level on a failed saving throw, and half as much damage on a successful one. A creature that has Cover from you is not affected."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Radiance of the Dawn (Lv. 3 Light)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_light_phb=b1",
+  "type": "Lv. 3 Light Subclass Feature",
+  "prerequisite": "Light (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "Starting at 2nd level, you can use your Channel Divinity to harness sunlight, banishing darkness and dealing radiant damage to your foes."
    },
@@ -10057,6 +10677,27 @@
   "reprint": null
  },
  {
+  "name": "Channel Divinity: Touch of Death (Lv. 3 Death)",
+  "source": "DMG",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_death_dmg=b1",
+  "type": "Lv. 3 Death Subclass Feature",
+  "prerequisite": "Death (DMG)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 2nd level, the cleric can use Channel Divinity to destroy another creature's life force by touch."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "When the cleric hits a creature with a melee attack, the cleric can use Channel Divinity to deal extra necrotic damage to the target. The damage equals 5 + twice his or her cleric level."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Channel Divinity: Turn Undead (Lv. 2 Cleric)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb",
@@ -10087,6 +10728,44 @@
   "description": [
    {
     "name": "Twilight (TCE) Features",
+    "type": "text",
+    "value": "*2nd-level Twilight Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use your Channel Divinity to refresh your allies with soothing twilight."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you present your holy symbol, and a sphere of twilight emanates from you. The sphere is centered on you, has a 30-foot radius, and is filled with dim light. The sphere moves with you, and it lasts for 1 minute or until you are incapacitated or die. Whenever a creature (including you) ends its turn in the sphere, you can grant that creature one of these benefits:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "You grant it temporary hit points equal to 1d6 plus your cleric level.",
+      "You end one effect on it causing it to be charmed or frightened."
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Channel Divinity: Twilight Sanctuary (Lv. 3 Twilight)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_twilight_tce=b1",
+  "type": "Lv. 3 Twilight Subclass Feature",
+  "prerequisite": "Twilight (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
     "type": "text",
     "value": "*2nd-level Twilight Domain feature*"
    },
@@ -10295,6 +10974,37 @@
   "reprint": null
  },
  {
+  "name": "Chronurgy Magic (Lv. 3 Chronurgy)",
+  "source": "EGW",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_chronurgy_egw=b1",
+  "type": "Lv. 3 Chronurgy Subclass Feature",
+  "prerequisite": "Chronurgy (EGW)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Focusing on the manipulation of time, those who follow the Chronurgy tradition learn to alter the pace of reality to their liking. Using the ramping of anticipatory dunamis energy, these mages can bend the flow of time as adroitly as a skilled musician plays an instrument, lending themselves and their allies an advantage in the blink of an eye."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "(Note: This subclass has access to Dunamancy Spells)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Chronal Shift (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Temporal Awareness (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Circle Forms (Lv. 2 Moon)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#druid_phb,state:feature=s1-0~sub_moon_phb=b1",
@@ -10433,6 +11143,37 @@
   "reprint": null
  },
  {
+  "name": "Circle of Dreams (Lv. 3 Dreams)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_dreams_xge=b1",
+  "type": "Lv. 3 Dreams Subclass Feature",
+  "prerequisite": "Dreams (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids who are members of the Circle of Dreams hail from regions that have strong ties to the Feywild and its dreamlike realms. The druids' guardianship of the natural world makes for a natural alliance between them and good-aligned fey. These druids seek to fill the world with dreamy wonder. Their magic mends wounds and brings joy to downcast hearts, and the realms they protect are gleaming, fruitful places, where dream and reality blur together and where the weary can find rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Balm Of The Summer Court (PHB)__: At 2nd level, you become imbued with the blessings of the Summer Court. You are a font of energy that offers respite from injuries. You have a pool of fey energy represented by a number of d6s equal to your druid level."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a bonus action, you can choose one creature you can see within 120 feet of you and spend a number of those dice equal to half your druid level or less. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You regain all expended dice when you finish a long rest."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Circle of Mortality (Lv. 1 Grave)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_grave_xge=b1",
@@ -10489,6 +11230,309 @@
   "source": "TCE",
   "url": "https://5e.tools/classes.html#druid_phb,state:feature=s1-0~sub_spores_tce=b1",
   "type": "Lv. 2 Spores Subclass Feature",
+  "prerequisite": "Spores (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids of the Circle of Spores find beauty in decay. They see within mold and other fungi the ability to transform lifeless material into abundant, albeit somewhat strange, life."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "These druids believe that life and death are parts of a grand cycle, with one leading to the other and then back again. Death isn't the end of life, but instead a change of state that sees life shift into a new form."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids of this circle have a complex relationship with the undead. Unlike most other druids, they see nothing inherently wrong with undeath, which they consider to be a companion to life and death. But these druids believe that the natural cycle is healthiest when each segment of it is vibrant and changing. Undead that seek to replace all life with undeath, or that try to avoid passing to a final rest, violate the cycle and must be thwarted."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Circle Spells (PHB)__: Your mystical connection to the land infuses you with the ability to cast certain spells. At 3rd, 5th, 7th, and 9th level you gain access to circle spells connected to the land where you became a druid. Choose that land—arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark—and consult the associated list of spells."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you gain access to a circle spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day. If you gain access to a spell that doesn't appear on the druid spell list, the spell is nonetheless a druid spell for you."
+   },
+   {
+    "name": "Arctic",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Arctic",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "hold person, spike growth"
+      ],
+      [
+       "5th",
+       "sleet storm, slow"
+      ],
+      [
+       "7th",
+       "freedom of movement, ice storm"
+      ],
+      [
+       "9th",
+       "commune with nature, cone of cold"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Coast",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Coast",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "mirror image, misty step"
+      ],
+      [
+       "5th",
+       "water breathing, water walk"
+      ],
+      [
+       "7th",
+       "control water, freedom of movement"
+      ],
+      [
+       "9th",
+       "conjure elemental, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Desert",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Desert",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "blur, silence"
+      ],
+      [
+       "5th",
+       "create food and water, protection from energy"
+      ],
+      [
+       "7th",
+       "blight, hallucinatory terrain"
+      ],
+      [
+       "9th",
+       "insect plague, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Forest",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Forest",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "barkskin, spider climb"
+      ],
+      [
+       "5th",
+       "call lightning, plant growth"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "commune with nature, tree stride"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Grassland",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Grassland",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "invisibility, pass without trace"
+      ],
+      [
+       "5th",
+       "daylight, haste"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "dream, insect plague"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Mountain",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Mountain",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, spike growth"
+      ],
+      [
+       "5th",
+       "lightning bolt, meld into stone"
+      ],
+      [
+       "7th",
+       "stone shape, stoneskin"
+      ],
+      [
+       "9th",
+       "passwall, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Swamp",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Swamp",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "darkness, Melf's acid arrow"
+      ],
+      [
+       "5th",
+       "water walk, stinking cloud"
+      ],
+      [
+       "7th",
+       "freedom of movement, locate creature"
+      ],
+      [
+       "9th",
+       "insect plague, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Underdark",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Underdark",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, web"
+      ],
+      [
+       "5th",
+       "gaseous form, stinking cloud"
+      ],
+      [
+       "7th",
+       "greater invisibility, stone shape"
+      ],
+      [
+       "9th",
+       "cloudkill, insect plague"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Halo Of Spores (PHB)__: Starting at 2nd level, you are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal **1d4** necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. The necrotic damage increases to **1d6** at 6th level, **1d8** at 10th level, and **1d10** at 14th level."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Symbiotic Entity (PHB)__: At 2nd level, you gain the ability to channel magic into your spores. As an action, you can expend a use of your Wild Shape feature to awaken those spores, rather than transforming into a beast form, and you gain 4 temporary hit points for each level you have in this class. While this feature is active, you gain the following benefits:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "When you deal your Halo of Spores damage, roll the damage die a second time and add it to the total.",
+      "Your melee weapon attacks deal an extra **1d6** necrotic damage to any target they hit."
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "These benefits last for 10 minutes, until you lose all these temporary hit points, or until you use your Wild Shape again."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Circle of Spores (Lv. 3 Spores)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_spores_tce=b1",
+  "type": "Lv. 3 Spores Subclass Feature",
   "prerequisite": "Spores (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -10915,10 +11959,418 @@
   "reprint": null
  },
  {
+  "name": "Circle of Stars (Lv. 3 Stars)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_stars_tce=b1",
+  "type": "Lv. 3 Stars Subclass Feature",
+  "prerequisite": "Stars (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Circle of Stars allows druids to draw on the power of starlight. These druids have tracked heavenly patterns since time immemorial, discovering secrets hidden amid the constellations. By revealing and understanding these secrets, the Circle of the Stars seeks to harness the powers of the cosmos."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Many druids of this circle keep records of the constellations and the stars' effects on the world. Some groups document these observations at megalithic sites, which serve as enigmatic libraries of lore. These repositories might take the form of stone circles, pyramids, petroglyphs, and underground temples-any construction durable enough to protect the circle's sacred knowledge even against a great cataclysm."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Star Map (PHB)__: *2nd-level Circle of the Stars feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You've created a star chart as part of your heavenly studies. It is a Tiny object and can serve as a spellcasting focus for your druid spells. You determine its form by rolling on the Star Map table or by choosing one."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "While holding this map, you have these benefits:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "You know the __guidance__ cantrip.",
+      "You have the __guiding bolt__ spell prepared. It counts as a druid spell for you, and it doesn't count against the number of spells you can have prepared.",
+      "You can cast __guiding bolt__ without expending a spell slot. You can do so a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "If you lose the map, you can perform a 1-hour ceremony to magically create a replacement. This ceremony can be performed during a short or long rest, and it destroys the previous map."
+   },
+   {
+    "name": "Star Map",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Star Map",
+     "headers": [
+      "d6",
+      "Map Form"
+     ],
+     "rows": [
+      [
+       "1",
+       "A scroll covered with depictions of constellations"
+      ],
+      [
+       "2",
+       "A stone tablet with fine holes drilled through it"
+      ],
+      [
+       "3",
+       "A speckled owlbear hide, tooled with raised marks"
+      ],
+      [
+       "4",
+       "A collection of maps bound in an ebony cover"
+      ],
+      [
+       "5",
+       "A crystal that projects starry patterns when placed before a light"
+      ],
+      [
+       "6",
+       "Glass disks that depict constellations"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Starry Form (PHB)__: *2nd-level Circle of the Stars feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a bonus action, you can expend a use of your Wild Shape feature to take on a starry form, rather than transforming into a beast."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "While in your starry form, you retain your game statistics, but your body becomes luminous; your joints glimmer like stars, and glowing lines connect them as on a star chart. This form sheds bright light in a 10-foot radius and dim light for an additional 10 feet. The form lasts for 10 minutes. It ends early if you dismiss it (no action required), are incapacitated, die, or use this feature again."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Whenever you assume your starry form, choose which of the following constellations glimmers on your body; your choice gives you certain benefits while in the form:"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Archer (PHB)__: A constellation of an archer appears on you. When you activate this form, and as a bonus action on your subsequent turns while it lasts, you can make a ranged spell attack, hurling a luminous arrow that targets one creature within 60 feet of you. On a hit, the attack deals radiant damage equal to **1d8** + your Wisdom modifier."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Chalice (PHB)__: A constellation of a life-giving goblet appears on you. Whenever you cast a spell using a spell slot that restores hit points to a creature, you or another creature within 30 feet of you can regain hit points equal to 1d8 + your Wisdom modifier."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Dragon (PHB)__: A constellation of a wise dragon appears on you. When you make an Intelligence or a Wisdom check or a Constitution saving throw to maintain *concentration* on a spell, you can treat a roll of 9 or lower on the d20 as a 10."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Circle of the Land (Lv. 2 Land)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#druid_phb,state:feature=s1-0~sub_land_phb=b1",
   "type": "Lv. 2 Land Subclass Feature",
+  "prerequisite": "Land (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Circle of the Land is made up of mystics and sages who safeguard ancient knowledge and rites through a vast oral tradition. These druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of communities that hold to the Old Faith and serve as advisors to the rulers of those folk. As a member of this circle, your magic is influenced by the land where you were initiated into the circle's mysterious rites."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Cantrip (PHB)__: You learn one additional druid cantrip of your choice. This cantrip doesn't count against the number of druid cantrips you know."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Natural Recovery (PHB)__: Starting at 2nd level, you can regain some of your magical energy by sitting in meditation and communing with nature. During a short rest, you choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your druid level (rounded up), and none of the slots can be 6th level or higher. You can't use this feature again until you finish a long rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "For example, when you are a 4th-level druid, you can recover up to two levels worth of spell slots. You can recover either a 2nd-level slot or two 1st-level slots."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Circle Spells (PHB)__: Your mystical connection to the land infuses you with the ability to cast certain spells. At 3rd, 5th, 7th, and 9th level you gain access to circle spells connected to the land where you became a druid. Choose that land—arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark—and consult the associated list of spells."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you gain access to a circle spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day. If you gain access to a spell that doesn't appear on the druid spell list, the spell is nonetheless a druid spell for you."
+   },
+   {
+    "name": "Arctic",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Arctic",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "hold person, spike growth"
+      ],
+      [
+       "5th",
+       "sleet storm, slow"
+      ],
+      [
+       "7th",
+       "freedom of movement, ice storm"
+      ],
+      [
+       "9th",
+       "commune with nature, cone of cold"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Coast",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Coast",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "mirror image, misty step"
+      ],
+      [
+       "5th",
+       "water breathing, water walk"
+      ],
+      [
+       "7th",
+       "control water, freedom of movement"
+      ],
+      [
+       "9th",
+       "conjure elemental, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Desert",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Desert",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "blur, silence"
+      ],
+      [
+       "5th",
+       "create food and water, protection from energy"
+      ],
+      [
+       "7th",
+       "blight, hallucinatory terrain"
+      ],
+      [
+       "9th",
+       "insect plague, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Forest",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Forest",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "barkskin, spider climb"
+      ],
+      [
+       "5th",
+       "call lightning, plant growth"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "commune with nature, tree stride"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Grassland",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Grassland",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "invisibility, pass without trace"
+      ],
+      [
+       "5th",
+       "daylight, haste"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "dream, insect plague"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Mountain",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Mountain",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, spike growth"
+      ],
+      [
+       "5th",
+       "lightning bolt, meld into stone"
+      ],
+      [
+       "7th",
+       "stone shape, stoneskin"
+      ],
+      [
+       "9th",
+       "passwall, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Swamp",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Swamp",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "darkness, Melf's acid arrow"
+      ],
+      [
+       "5th",
+       "water walk, stinking cloud"
+      ],
+      [
+       "7th",
+       "freedom of movement, locate creature"
+      ],
+      [
+       "9th",
+       "insect plague, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Underdark",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Underdark",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, web"
+      ],
+      [
+       "5th",
+       "gaseous form, stinking cloud"
+      ],
+      [
+       "7th",
+       "greater invisibility, stone shape"
+      ],
+      [
+       "9th",
+       "cloudkill, insect plague"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Circle of the Land (Lv. 3 Land)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_land_phb=b1",
+  "type": "Lv. 3 Land Subclass Feature",
   "prerequisite": "Land (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -11585,6 +13037,102 @@
  },
  {
   "name": "Circle of the Moon (Lv. 3 Moon)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_moon_phb=b1",
+  "type": "Lv. 3 Moon Subclass Feature",
+  "prerequisite": "Moon (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids of the Circle of the Moon are fierce guardians of the wilds. Their order gathers under the full moon to share news and trade warnings. They haunt the deepest parts of the wilderness, where they might go for weeks on end before crossing paths with another humanoid creature, let alone another druid."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Changeable as the moon, a druid of this circle might prowl as a great cat one night, soar over the treetops as an eagle the next day, and crash through the undergrowth in bear form to drive off a trespassing monster. The wild is in the druid's blood."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Combat Wild Shape (PHB)__: You gain the ability to use Wild Shape on your turn as a bonus action, rather than as an action."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Additionally, while you are transformed by Wild Shape, you can use a bonus action to expend one spell slot to regain 1d8 hit points per level of the spell slot expended."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Circle Forms (PHB)__: The rites of your circle grant you the ability to transform into more dangerous animal forms. Starting at 2nd level, you can use your Wild Shape to transform into a beast with a challenge rating as high as 1 (you ignore the Max. CR column of the Beast Shapes table, but must abide by the other limitations there)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Starting at 6th level, you can transform into a beast with a challenge rating as high as your druid level divided by 3, rounded down."
+   },
+   {
+    "name": "Circle of the Moon Beast Shapes",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Circle of the Moon Beast Shapes",
+     "headers": [
+      "Level",
+      "Max. CR",
+      "Limitations"
+     ],
+     "rows": [
+      [
+       "2nd",
+       "1",
+       "No flying or swimming speed"
+      ],
+      [
+       "4th",
+       "1",
+       "No flying speed"
+      ],
+      [
+       "6th",
+       "2",
+       "No flying speed"
+      ],
+      [
+       "8th",
+       "2",
+       "—"
+      ],
+      [
+       "9th",
+       "3",
+       "—"
+      ],
+      [
+       "12th",
+       "4",
+       "—"
+      ],
+      [
+       "15th",
+       "5",
+       "—"
+      ],
+      [
+       "18th",
+       "6",
+       "—"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Circle of the Moon (Lv. 3 Moon)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_moon_xphb=b1",
   "type": "Lv. 3 Moon Subclass Feature",
@@ -11899,6 +13447,72 @@
   "reprint": null
  },
  {
+  "name": "Circle of the Shepherd (Lv. 3 Shepherd)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_shepherd_xge=b1",
+  "type": "Lv. 3 Shepherd Subclass Feature",
+  "prerequisite": "Shepherd (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids of the Circle of the Shepherd commune with the spirits of nature, especially the spirits of beasts and the fey, and call to those spirits for aid. These druids recognize that all living things play a role in the natural world, yet they focus on protecting animals and fey creatures that have difficulty defending themselves. Shepherds, as they are known, see such creatures as their charges. They ward off monsters that threaten them, rebuke hunters who kill more prey than necessary, and prevent civilization from encroaching on rare animal habitats and on sites sacred to the fey. Many of these druids are happiest far from cities and towns, content to spend their days in the company of animals and the fey creatures of the wilds."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Members of this circle become adventurers to oppose forces that threaten their charges or to seek knowledge and power that will help them safeguard their charges better. Wherever these druids go, the spirits of the wilderness are with them."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Speech Of The Woods (PHB)__: At 2nd level, you gain the ability to converse with beasts and many fey."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You learn to speak, read, and write Sylvan. In addition, beasts can understand your speech, and you gain the ability to decipher their noises and motions. Most beasts lack the intelligence to convey or understand sophisticated concepts, but a friendly beast could relay what it has seen or heard in the recent past. This ability doesn't grant you friendship with beasts, though you can combine this ability with gifts to curry favor with them as you would with any nonplayer character."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Spirit Totem (PHB)__: Starting at 2nd level, you can call forth nature spirits to influence the world around you. As a bonus action, you can magically summon an incorporeal spirit to a point you can see within 60 feet of you. The spirit creates an aura in a 30-foot radius around that point. It counts as neither a creature nor an object, though it has the spectral appearance of the creature it represents."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a bonus action, you can move the spirit up to 60 feet to a point you can see."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The spirit persists for 1 minute or until you're incapacitated. Once you use this feature, you can't use it again until you finish a short or long rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The effect of the spirit's aura depends on the type of spirit you summon from the options below."
+   },
+   {
+    "name": "Bear Spirit",
+    "type": "text",
+    "value": "The bear spirit grants you and your allies its might and endurance. Each creature of your choice in the aura when the spirit appears gains temporary hit points equal to 5 + your druid level. In addition, you and your allies gain advantage on Strength checks and Strength saving throws while in the aura."
+   },
+   {
+    "name": "Hawk Spirit",
+    "type": "text",
+    "value": "The hawk spirit is a consummate hunter, aiding you and your allies with its keen sight. When a creature makes an attack roll against a target in the spirit's aura, you can use your reaction to grant advantage to that attack roll. In addition, you and your allies have advantage on Wisdom (*Perception*) checks while in the aura."
+   },
+   {
+    "name": "Unicorn Spirit",
+    "type": "text",
+    "value": "The unicorn spirit lends its protection to those nearby. You and your allies gain advantage on all ability checks made to detect creatures in the spirit's aura. In addition, if you cast a spell using a spell slot that restores hit points to any creature inside or outside the aura, each creature of your choice in the aura also regains hit points equal to your druid level."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Circle of the Stars (Lv. 3 Stars)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_stars_xphb=b1",
@@ -12007,6 +13621,302 @@
   "source": "TCE",
   "url": "https://5e.tools/classes.html#druid_phb,state:feature=s1-0~sub_wildfire_tce=b1",
   "type": "Lv. 2 Wildfire Subclass Feature",
+  "prerequisite": "Wildfire (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Druids within the Circle of Wildfire understand that destruction is sometimes the precursor of creation, such as when a forest fire promotes later growth. These druids bond with a primal spirit that harbors both destructive and creative power, allowing the druids to create controlled flames that burn away one thing but give life to another."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Circle Spells (PHB)__: Your mystical connection to the land infuses you with the ability to cast certain spells. At 3rd, 5th, 7th, and 9th level you gain access to circle spells connected to the land where you became a druid. Choose that land—arctic, coast, desert, forest, grassland, mountain, swamp, or Underdark—and consult the associated list of spells."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you gain access to a circle spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day. If you gain access to a spell that doesn't appear on the druid spell list, the spell is nonetheless a druid spell for you."
+   },
+   {
+    "name": "Arctic",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Arctic",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "hold person, spike growth"
+      ],
+      [
+       "5th",
+       "sleet storm, slow"
+      ],
+      [
+       "7th",
+       "freedom of movement, ice storm"
+      ],
+      [
+       "9th",
+       "commune with nature, cone of cold"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Coast",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Coast",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "mirror image, misty step"
+      ],
+      [
+       "5th",
+       "water breathing, water walk"
+      ],
+      [
+       "7th",
+       "control water, freedom of movement"
+      ],
+      [
+       "9th",
+       "conjure elemental, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Desert",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Desert",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "blur, silence"
+      ],
+      [
+       "5th",
+       "create food and water, protection from energy"
+      ],
+      [
+       "7th",
+       "blight, hallucinatory terrain"
+      ],
+      [
+       "9th",
+       "insect plague, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Forest",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Forest",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "barkskin, spider climb"
+      ],
+      [
+       "5th",
+       "call lightning, plant growth"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "commune with nature, tree stride"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Grassland",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Grassland",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "invisibility, pass without trace"
+      ],
+      [
+       "5th",
+       "daylight, haste"
+      ],
+      [
+       "7th",
+       "divination, freedom of movement"
+      ],
+      [
+       "9th",
+       "dream, insect plague"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Mountain",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Mountain",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, spike growth"
+      ],
+      [
+       "5th",
+       "lightning bolt, meld into stone"
+      ],
+      [
+       "7th",
+       "stone shape, stoneskin"
+      ],
+      [
+       "9th",
+       "passwall, wall of stone"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Swamp",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Swamp",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "darkness, Melf's acid arrow"
+      ],
+      [
+       "5th",
+       "water walk, stinking cloud"
+      ],
+      [
+       "7th",
+       "freedom of movement, locate creature"
+      ],
+      [
+       "9th",
+       "insect plague, scrying"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Underdark",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Underdark",
+     "headers": [
+      "Druid Level",
+      "Circle Spells"
+     ],
+     "rows": [
+      [
+       "3rd",
+       "spider climb, web"
+      ],
+      [
+       "5th",
+       "gaseous form, stinking cloud"
+      ],
+      [
+       "7th",
+       "greater invisibility, stone shape"
+      ],
+      [
+       "9th",
+       "cloudkill, insect plague"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Summon Wildfire Spirit (PHB)__: *2nd-level Circle of Wildfire feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can summon the primal spirit bound to your soul. As an action, you can expend one use of your Wild Shape feature to summon your wildfire spirit, rather than assuming a beast form."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The spirit appears in an unoccupied space of your choice that you can see within 30 feet of you. Each creature within 10 feet of the spirit (other than you) when it appears must succeed on a Dexterity saving throw against your spell save DC or take **2d6** fire damage."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The spirit is friendly to you and your companions and obeys your commands. See this creature's game statistics in the __Wildfire Spirit__ stat block, which uses your proficiency bonus (PB) in several places. You determine the spirit's appearance. Some spirits take the form of a humanoid figure made of gnarled branches covered in flame, while others look like beasts wreathed in fire."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In combat, the spirit shares your initiative count, but it takes its turn immediately after yours. The only action it takes on its turn is the Dodge action, unless you take a bonus action on your turn to command it to take another action. That action can be one in its stat block or some other action. If you are incapacitated, the spirit can take any action of its choice, not just Dodge."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The spirit manifests for 1 hour, until it is reduced to 0 hit points, until you use this feature to summon the spirit again, or until you die."
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Circle of Wildfire (Lv. 3 Wildfire)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#druid_xphb,state:feature=s2-0~sub_wildfire_tce=b1",
+  "type": "Lv. 3 Wildfire Subclass Feature",
   "prerequisite": "Wildfire (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -13000,6 +14910,32 @@
   "source": "TCE",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s0-0~sub_clockwork%20soul_tce=b1",
   "type": "Lv. 1 Clockwork Soul Subclass Feature",
+  "prerequisite": "Clockwork Soul (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The cosmic force of order has suffused you with magic. That power arises from Mechanus or a realm like it-a plane of existence shaped entirely by clockwork efficiency. You, or someone from your lineage, might have become entangled in the machinations of the modrons, the orderly beings who inhabit Mechanus. Perhaps your ancestor even took part in the Great Modron March. Whatever its origin within you, the power of order can seem strange to others, but for you, it is part of a vast and glorious system."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Clockwork Magic (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Restore Balance (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Clockwork Soul (Lv. 3 Clockwork Soul)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_clockwork%20soul_tce=b1",
+  "type": "Lv. 3 Clockwork Soul Subclass Feature",
   "prerequisite": "Clockwork Soul (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -15214,6 +17150,71 @@
   "reprint": null
  },
  {
+  "name": "Death Domain (Lv. 3 Death)",
+  "source": "DMG",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_death_dmg=b1",
+  "type": "Lv. 3 Death Subclass Feature",
+  "prerequisite": "Death (DMG)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Death domain is concerned with the forces that cause death, as well as the negative energy that gives rise to undead creatures. Deities such as __Chemosh__, __Myrkul__, and __Wee Jas__ are patrons of necromancers, death knights, liches, mummy lords, and vampires. Gods of the Death domain also embody murder (__Anubis__, __Bhaal__, and Pyremius), pain (__Iuz__ or __Loviatar__), disease or poison (__Incabulos__, __Talona__, or __Morgion__), and the underworld (__Hades__ and __Hel__)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared. They do not count towards your limit."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Reaper (PHB)__: At 1st level, the cleric learns one necromancy cantrip of his or her choice from any spell list. When the cleric casts a necromancy cantrip that normally targets only one creature, the spell can instead target two creatures within range and within 5 feet of each other."
+   },
+   {
+    "name": "Death Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Death Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "false life, ray of sickness"
+      ],
+      [
+       "3rd",
+       "blindness/deafness, ray of enfeeblement"
+      ],
+      [
+       "5th",
+       "animate dead, vampiric touch"
+      ],
+      [
+       "7th",
+       "blight, death ward"
+      ],
+      [
+       "9th",
+       "antilife shell, cloudkill"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Death Knight Subclass (Lv. 3 Death Knight)",
   "source": "WoW",
   "url": "https://5e.tools/classes.html#death%20knight_wow",
@@ -16878,6 +18879,47 @@
   "reprint": null
  },
  {
+  "name": "Divine Soul (Lv. 3 Divine Soul)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_divine%20soul_xge=b1",
+  "type": "Lv. 3 Divine Soul Subclass Feature",
+  "prerequisite": "Divine Soul (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Sometimes the spark of magic that fuels a sorcerer comes from a divine source that glimmers within the soul. Having such a blessed soul is a sign that your innate magic might come from a distant but powerful familial connection to a divine being. Perhaps your ancestor was an angel, transformed into a mortal and sent to fight in a god's name."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Or your birth might align with an ancient prophecy, marking you as a servant of the gods or a chosen vessel of divine magic."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "A Divine Soul, with a natural magnetism, is seen as a threat by some religious hierarchies. As an outsider who commands sacred power, a Divine Soul can undermine an existing order by claiming a direct tie to the divine."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In some cultures, only those who can claim the power of a Divine Soul may command religious power. In these lands, ecclesiastical positions are dominated by a few bloodlines and preserved over generations."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Divine Magic (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Favored By The Gods (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Divine Spark (Lv. 2 Cleric)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#cleric_xphb",
@@ -17200,6 +19242,32 @@
   "source": "PHB",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s0-0~sub_draconic_phb=b1",
   "type": "Lv. 1 Draconic Subclass Feature",
+  "prerequisite": "Draconic (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Dragon Ancestor (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Draconic Resilience (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Draconic Bloodline (Lv. 3 Draconic)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_draconic_phb=b1",
+  "type": "Lv. 3 Draconic Subclass Feature",
   "prerequisite": "Draconic (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -23509,6 +25577,76 @@
   "reprint": null
  },
  {
+  "name": "Forge Domain (Lv. 3 Forge)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_forge_xge=b1",
+  "type": "Lv. 3 Forge Subclass Feature",
+  "prerequisite": "Forge (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The gods of the forge are patrons of artisans who work with metal, from a humble blacksmith who keeps a village in horseshoes and plow blades to the mighty elf artisan whose diamond-tipped arrows of mithral have felled demon lords. The gods of the forge teach that, with patience and hard work, even the most intractable metal can be transformed from a lump of ore to a beautifully wrought object. Clerics of these deities search for objects lost to the forces of darkness, liberate mines overrun by orcs, and uncover rare and wondrous materials necessary to create potent magic items. Followers of these gods take great pride in their work, and they are willing to craft and use heavy armor and powerful weapons to protect them. Deities of this domain include __Gond__, __Reorx__, __Onatar__, __Moradin__, __Hephaestus__, and __Goibhniu__."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Blessing Of The Forge (PHB)__: At 1st level, you gain the ability to imbue magic into a weapon or armor. At the end of a long rest, you can touch one nonmagical object that is a suit of armor or a simple or martial weapon. Until the end of your next long rest or until you die, the object becomes a magic item, granting a +1 bonus to AC if it's armor or a +1 bonus to attack and damage rolls if it's a weapon."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you use this feature, you can't use it again until you finish a long rest."
+   },
+   {
+    "name": "Forge Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Forge Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "identify, searing smite"
+      ],
+      [
+       "3rd",
+       "heat metal, magic weapon"
+      ],
+      [
+       "5th",
+       "elemental weapon, protection from energy"
+      ],
+      [
+       "7th",
+       "fabricate, wall of fire"
+      ],
+      [
+       "9th",
+       "animate objects, creation"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Form of Dread (Lv. 1 Undead)",
   "source": "VRGR",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_undead_vrgr=b1",
@@ -24738,6 +26876,76 @@
   "reprint": null
  },
  {
+  "name": "Grave Domain (Lv. 3 Grave)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_grave_xge=b1",
+  "type": "Lv. 3 Grave Subclass Feature",
+  "prerequisite": "Grave (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Gods of the grave watch over the line between life and death. To these deities, death and the afterlife are a foundational part of the multiverse. To desecrate the peace of the dead is an abomination. Deities of the grave include __Kelemvor__, __Wee Jas__, the ancestral spirits of __the Undying Court__, __Hades__, __Anubis__, and __Osiris__. Followers of these deities seek to put wandering spirits to rest, destroy the undead, and ease the suffering of the dying. Their magic also allows them to stave off death for a time, particularly for a person who still has some great work to accomplish in the world. This is a delay of death, not a denial of it, for death will eventually get its due."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Circle Of Mortality (PHB)__: At 1st level, you gain the ability to manipulate the line between life and death. When you would normally roll one or more dice to restore hit points with a spell to a creature at 0 hit points, you instead use the highest number possible for each die."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In addition, you learn the __spare the dying__ cantrip, which doesn't count against the number of cleric cantrips you know. For you, it has a range of 30 feet, and you can cast it as a bonus action."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Eyes Of The Grave (PHB)__: At 1st level, you gain the ability to occasionally sense the presence of the undead, whose existence is an insult to the natural cycle of life. As an action, you can open your awareness to magically detect undead. Until the end of your next turn, you know the location of any undead within 60 feet of you that isn't behind Cover and that isn't protected from divination magic. This sense doesn't tell you anything about a creature's capabilities or identity."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Grave Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Grave Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "bane, false life"
+      ],
+      [
+       "3rd",
+       "gentle repose, ray of enfeeblement"
+      ],
+      [
+       "5th",
+       "revivify, vampiric touch"
+      ],
+      [
+       "7th",
+       "blight, death ward"
+      ],
+      [
+       "9th",
+       "antilife shell, raise dead"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Grave Domain Spells (Lv. 3 Grave)",
   "source": "RHW",
   "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_grave_rhw=b1",
@@ -24871,6 +27079,32 @@
   "source": "EGW",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_graviturgy_egw=b1",
   "type": "Lv. 2 Graviturgy Subclass Feature",
+  "prerequisite": "Graviturgy (EGW)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Understanding and mastering the forces that draw bodies of matter together or drive them apart, the students of the Graviturgy arcane tradition learn to further bend and manipulate the violent energy of gravity to their benefit, and the terrible detriment of their enemies."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "(Note: This subclass has access to Dunamancy Spells)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Adjust Density (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Graviturgy Magic (Lv. 3 Graviturgy)",
+  "source": "EGW",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_graviturgy_egw=b1",
+  "type": "Lv. 3 Graviturgy Subclass Feature",
   "prerequisite": "Graviturgy (EGW)",
   "abilityIncrease": null,
   "description": [
@@ -29135,10 +31369,155 @@
   "reprint": null
  },
  {
+  "name": "Knowledge Domain (Lv. 3 Knowledge)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_knowledge_phb=b1",
+  "type": "Lv. 3 Knowledge Subclass Feature",
+  "prerequisite": "Knowledge (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The gods of knowledge—including __Oghma__, __Boccob__, __Gilean__, __Aureon__, and __Thoth__—value learning and understanding above all. Some teach that knowledge is to be gathered and shared in libraries and universities, or promote the practical knowledge of craft and invention. Some deities hoard knowledge and keep its secrets to themselves. And some promise their followers that they will gain tremendous power if they unlock the secrets of the multiverse. Followers of these gods study esoteric lore, collect old tomes, delve into the secret places of the earth, and learn all they can. Some gods of knowledge promote the practical knowledge of craft and invention, including smith deities like __Gond__, __Reorx__, __Onatar__, __Moradin__, __Hephaestus__, and __Goibhniu__."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Blessings Of Knowledge (PHB)__: At 1st level, you learn two languages of your choice. You also become proficient in your choice of two of the following skills: *Arcana*, *History*, *Nature*, or *Religion*."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your proficiency bonus is doubled for any ability check you make that uses either of those skills."
+   },
+   {
+    "name": "Knowledge Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Knowledge Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "command, identify"
+      ],
+      [
+       "3rd",
+       "augury, suggestion"
+      ],
+      [
+       "5th",
+       "nondetection, speak with dead"
+      ],
+      [
+       "7th",
+       "arcane eye, confusion"
+      ],
+      [
+       "9th",
+       "legend lore, scrying"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Knowledge Domain (PSA) (Lv. 1 Knowledge (PSA))",
   "source": "PSA",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_knowledge%20(psa)_psa=b1",
   "type": "Lv. 1 Knowledge (PSA) Subclass Feature",
+  "prerequisite": "Knowledge (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*The worthy shall cultivate a nimble mind that can perceive the wonders beyond imagination that wait in the afterlife.*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Kefnet's task is to pass on this teaching of the God-Pharaoh and elucidate its meaning. He teaches that the afterlife will be inhabited only by those who have proved by their wits that they are worthy of dwelling in the glorious presence of the God-Pharaoh. He trains acolytes and initiates to push their limits and challenge their mental capacity with spells of ever-greater power."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Kefnet's domain is identical to the __Knowledge domain in the Player's Handbook__."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Knowledge Domain (PHB)__: The gods of knowledge—including __Oghma__, __Boccob__, __Gilean__, __Aureon__, and __Thoth__—value learning and understanding above all. Some teach that knowledge is to be gathered and shared in libraries and universities, or promote the practical knowledge of craft and invention. Some deities hoard knowledge and keep its secrets to themselves. And some promise their followers that they will gain tremendous power if they unlock the secrets of the multiverse. Followers of these gods study esoteric lore, collect old tomes, delve into the secret places of the earth, and learn all they can. Some gods of knowledge promote the practical knowledge of craft and invention, including smith deities like __Gond__, __Reorx__, __Onatar__, __Moradin__, __Hephaestus__, and __Goibhniu__."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Blessings Of Knowledge (PHB)__: At 1st level, you learn two languages of your choice. You also become proficient in your choice of two of the following skills: *Arcana*, *History*, *Nature*, or *Religion*."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your proficiency bonus is doubled for any ability check you make that uses either of those skills."
+   },
+   {
+    "name": "Knowledge Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Knowledge Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "command, identify"
+      ],
+      [
+       "3rd",
+       "augury, suggestion"
+      ],
+      [
+       "5th",
+       "nondetection, speak with dead"
+      ],
+      [
+       "7th",
+       "arcane eye, confusion"
+      ],
+      [
+       "9th",
+       "legend lore, scrying"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Knowledge Domain (PSA) (Lv. 3 Knowledge (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_knowledge%20(psa)_psa=b1",
+  "type": "Lv. 3 Knowledge (PSA) Subclass Feature",
   "prerequisite": "Knowledge (PSA) (PSA)",
   "abilityIncrease": null,
   "description": [
@@ -29552,6 +31931,71 @@
  },
  {
   "name": "Life Domain (Lv. 3 Life)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_life_phb=b1",
+  "type": "Lv. 3 Life Subclass Feature",
+  "prerequisite": "Life (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Life domain focuses on the vibrant positive energy—one of the fundamental forces of the universe—that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non-evil deity can claim influence over this domain, particularly agricultural deities (such as __Chauntea__, __Arawai__, and __Demeter__), sun gods (such as __Lathander__, __Pelor__, and __Re-Horakhty__), gods of healing or endurance (such as __Ilmater__, __Mishakal__, __Apollo__, and __Diancecht__), and gods of home and community (such as __Hestia__, __Hathor__, and __Boldrei__)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Disciple Of Life (PHB)__: Also starting at 1st level, your healing spells are more effective. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to 2 + the spell's level."
+   },
+   {
+    "name": "Life Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Life Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "bless, cure wounds"
+      ],
+      [
+       "3rd",
+       "lesser restoration, spiritual weapon"
+      ],
+      [
+       "5th",
+       "beacon of hope, revivify"
+      ],
+      [
+       "7th",
+       "death ward, guardian of faith"
+      ],
+      [
+       "9th",
+       "mass cure wounds, raise dead"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Life Domain (Lv. 3 Life)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_life_xphb=b1",
   "type": "Lv. 3 Life Subclass Feature",
@@ -29672,6 +32116,76 @@
   "source": "PHB",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_light_phb=b1",
   "type": "Lv. 1 Light Subclass Feature",
+  "prerequisite": "Light (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Gods of light—including __Helm__, __Lathander__, __Pholtus__, __Branchala__, __the Silver Flame__, __Belenus__, __Apollo__, and __Re-Horakhty__—promote the ideals of rebirth and renewal, truth, vigilance, and beauty, often using the symbol of the sun. Some of these gods are portrayed as the sun itself or as a charioteer who guides the sun across the sky. Others are tireless sentinels whose eyes pierce every shadow and see through every deception. Some are deities of beauty and artistry, who teach that art is a vehicle for the soul's improvement. Clerics of a god of light are enlightened souls infused with radiance and the power of their gods' discerning vision, charged with chasing away lies and burning away darkness."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Cantrip (PHB)__: When you choose this domain at 1st level, you gain the __light__ cantrip if you don't already know it. This cantrip doesn't count against the number of cleric cantrips you know."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Warding Flare (PHB)__: Also at 1st level, you can interpose divine light between yourself and an attacking enemy. When you are attacked by a creature within 30 feet of you that you can see, you can use your reaction to impose disadvantage on the attack roll, causing light to flare before the attacker before it hits or misses. An attacker that can't be blinded is immune to this feature."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Light Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Light Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "burning hands, faerie fire"
+      ],
+      [
+       "3rd",
+       "flaming sphere, scorching ray"
+      ],
+      [
+       "5th",
+       "daylight, fireball"
+      ],
+      [
+       "7th",
+       "guardian of faith, wall of fire"
+      ],
+      [
+       "9th",
+       "flame strike, scrying"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Light Domain (Lv. 3 Light)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_light_phb=b1",
+  "type": "Lv. 3 Light Subclass Feature",
   "prerequisite": "Light (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -30218,6 +32732,37 @@
   "source": "DSotDQ",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s0-0~sub_lunar_dsotdq=b1",
   "type": "Lv. 1 Lunar Subclass Feature",
+  "prerequisite": "Lunar (DSOTDQ)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "On many worlds, the moon is a revered celestial body with magical properties. On Krynn, the gods of magic are associated with the world's three moons. On the world of Toril, the god Selûne uses the light of the moon to battle darkness. On Eberron, scholars of the Draconic Prophecy decipher ancient secrets from the waxing and waning of that world's twelve moons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You or someone from your lineage has been exposed to the concentrated magic of the moon (or moons) of your world, imbuing you with lunar magic. Perhaps your ancestor was involved in a druidic ritual involving an eclipse, or maybe a mystical fragment of a moon crashed near you. However you came to have your magic, your connection to the moon is obvious when you cast sorcerer spells—perhaps making your pupils glow with the color of a moon from your world, causing spectral manifestations of lunar phases to orbit you, or some other effect."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Lunar Embodiment (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Moon Fire (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Lunar Sorcery (Lv. 3 Lunar)",
+  "source": "DSotDQ",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_lunar_dsotdq=b1",
+  "type": "Lv. 3 Lunar Subclass Feature",
   "prerequisite": "Lunar (DSOTDQ)",
   "abilityIncrease": null,
   "description": [
@@ -33638,6 +36183,71 @@
   "reprint": null
  },
  {
+  "name": "Nature Domain (Lv. 3 Nature)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_nature_phb=b1",
+  "type": "Lv. 3 Nature Subclass Feature",
+  "prerequisite": "Nature (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Gods of nature are as varied as the natural world itself, from inscrutable gods of the deep forests (such as __Silvanus__, __Obad-Hai__, __Chislev__, __Balinor__, and __Pan__) to friendly deities associated with particular springs and groves (such as __Eldath__). Druids revere nature as a whole and might serve one of these deities, practicing mysterious rites and reciting all-but-forgotten prayers in their own secret tongue. But many of these gods have clerics as well, champions who take a more active role in advancing the interests of a particular nature god. These clerics might hunt the evil monstrosities that despoil the woodlands, bless the harvest of the faithful, or wither the crops of those who anger their gods."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Acolyte Of Nature (PHB)__: At 1st level, you learn one druid cantrip of your choice. This cantrip doesn't count against the number of cleric cantrips you know. You also gain proficiency in one of the following skills of your choice: *Animal Handling*, *Nature*, or *Survival*."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "Nature Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Nature Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "animal friendship, speak with animals"
+      ],
+      [
+       "3rd",
+       "barkskin, spike growth"
+      ],
+      [
+       "5th",
+       "plant growth, wind wall"
+      ],
+      [
+       "7th",
+       "dominate beast, grasping vine"
+      ],
+      [
+       "9th",
+       "insect plague, tree stride"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Nature Speaker (Lv. 10 Wild Heart)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#barbarian_xphb,state:feature=s9-0~sub_wild%20heart_xphb=b1",
@@ -35687,10 +38297,121 @@
   "reprint": null
  },
  {
+  "name": "Order Domain (Lv. 3 Order)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_order_tce=b1",
+  "type": "Lv. 3 Order Subclass Feature",
+  "prerequisite": "Order (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Order Domain represents discipline, as well as devotion to a society or an institution and strict obedience to the laws governing it. On Ravnica, the domain is favored by clerics of the Azorius Senate, who use it to maintain and enforce the law, and of the Orzhov Syndicate, who exploit law and order for their personal gain. On other worlds, gods who grant access to this domain include __Bane__, __Tyr__, __Majere__, __Erathis__, __Pholtus__, __Wee Jas__, __Aureon__, __Maglubiyet__, __Nuada__, __Athena__, __Anubis__, __Forseti__, and __Asmodeus__."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The ideal of order is obedience to the law above all else, rather than to a specific individual or the passing influence of emotion or popular rule. Clerics of order are typically concerned with how things are done, rather than whether an action's results are just. Following the law and obeying its edicts is critical, especially when it benefits these clerics and their guilds or deities."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Law establishes hierarchies. Those selected by the law to lead must be obeyed. Those who obey must do so to the best of their ability. In this manner, law creates an intricate web of obligations that allows society to forge order and security in a chaotic multiverse."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiencies (PHB)__: At 1st level, you gain proficiency with martial weapons and heavy armor."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Voice Of Authority (PHB)__: Starting at 1st level, you can invoke the power of law to drive an ally to attack. If you cast a spell with a spell slot of 1st level or higher and target an ally with the spell, that ally can use their reaction immediately after the spell to make one weapon attack against a creature of your choice that you can see."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "If the spell targets more than one ally, you choose the ally who can make the attack."
+   },
+   {
+    "name": "Order Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Order Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "command, heroism"
+      ],
+      [
+       "3rd",
+       "hold person, zone of truth"
+      ],
+      [
+       "5th",
+       "mass healing word, slow"
+      ],
+      [
+       "7th",
+       "compulsion, locate creature"
+      ],
+      [
+       "9th",
+       "commune, dominate person"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Order of Scribes (Lv. 2 Scribes)",
   "source": "TCE",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_scribes_tce=b1",
   "type": "Lv. 2 Scribes Subclass Feature",
+  "prerequisite": "Scribes (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Magic of the book-that's what many folk call wizardry. The name is apt, given how much time wizards spend poring over tomes and penning theories about the nature of magic. It's rare to see wizards traveling without books and scrolls sprouting from their bags, and a wizard would go to great lengths to plumb an archive of ancient knowledge."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Among wizards, the Order of Scribes is the most bookish. It takes many forms in different worlds, but its primary mission is the same everywhere: recording magical discoveries so that wizardry can flourish. And while all wizards value spellbooks, a wizard in the Order of Scribes magically awakens their book, turning it into a trusted companion. All wizards study books, but a wizardly scribe talks to theirs!"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Wizardly Quill (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Awakened Spellbook (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Order of Scribes (Lv. 3 Scribes)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_scribes_tce=b1",
+  "type": "Lv. 3 Scribes Subclass Feature",
   "prerequisite": "Scribes (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -37219,6 +39940,142 @@
   "source": "TCE",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_peace_tce=b1",
   "type": "Lv. 1 Peace Subclass Feature",
+  "prerequisite": "Peace (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The balm of peace thrives at the heart of healthy communities, between friendly nations, and in the souls of the kindhearted. The gods of peace inspire people of all sorts to resolve conflict and to stand up against those forces that try to prevent peace from flourishing. See the Peace Deities table for a list of some of the gods associated with this domain."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Clerics of the Peace Domain preside over the signing of treaties, and they are often asked to arbitrate in disputes. These clerics' blessings draw people together and help them shoulder one another's burdens, and the clerics' magic aids those who are driven to fight for the way of peace."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Implement Of Peace (PHB)__: *1st-level Peace Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You gain proficiency in the *Insight*, *Performance*, or *Persuasion* skill (your choice)."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Emboldening Bond (PHB)__: *1st-level Peace Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can forge an empowering bond among people who are at peace with one another. As an action, you choose a number of willing creatures within 30 feet of you (this can include yourself) equal to your proficiency bonus. You create a magical bond among them for 10 minutes or until you use this feature again. While any bonded creature is within 30 feet of another, the creature can roll a d4 and add the number rolled to an attack roll, an ability check, or a saving throw it makes. Each creature can add the d4 no more than once per turn."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Peace Deities",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Peace Deities",
+     "headers": [
+      "Example Deity",
+      "Pantheon"
+     ],
+     "rows": [
+      [
+       "Angharradh",
+       "Elven"
+      ],
+      [
+       "Berronar Truesilver",
+       "Dwarven"
+      ],
+      [
+       "Boldrei",
+       "Eberron"
+      ],
+      [
+       "Cyrrollalee",
+       "Halfling"
+      ],
+      [
+       "Eldath",
+       "Forgotten Realms"
+      ],
+      [
+       "Gaerdal Ironhand",
+       "Gnomish"
+      ],
+      [
+       "Paladine",
+       "Dragonlance"
+      ],
+      [
+       "Rao",
+       "Greyhawk"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Domain Spells",
+    "type": "text",
+    "value": "*1st-level Peace Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You gain domain spells at the cleric levels listed in the Peace Domain Spells table. See the Divine Domain class feature for how domain spells work."
+   },
+   {
+    "name": "Peace Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Peace Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "heroism, sanctuary"
+      ],
+      [
+       "3rd",
+       "aid, warding bond"
+      ],
+      [
+       "5th",
+       "beacon of hope, sending"
+      ],
+      [
+       "7th",
+       "aura of purity, Otiluke's resilient sphere"
+      ],
+      [
+       "9th",
+       "greater restoration, Rary's telepathic bond"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Peace Domain (Lv. 3 Peace)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_peace_tce=b1",
+  "type": "Lv. 3 Peace Subclass Feature",
   "prerequisite": "Peace (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -40292,6 +43149,27 @@
   "reprint": null
  },
  {
+  "name": "Pyromancer (PSK) (Lv. 3 Pyromancer (PSK))",
+  "source": "PSK",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_pyromancer%20(psk)_psk=b1",
+  "type": "Lv. 3 Pyromancer (PSK) Subclass Feature",
+  "prerequisite": "Pyromancer (PSK) (PSK)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your innate magic manifests in fire. You are your fire, and your fire is you."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Heart Of Fire (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Pyromancer's Fury (Lv. 14 Pyromancer (PSK))",
   "source": "PSK",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s13-0~sub_pyromancer%20(psk)_psk=b1",
@@ -43253,10 +46131,67 @@
   "reprint": null
  },
  {
+  "name": "School of Abjuration (Lv. 3 Abjuration)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_abjuration_phb=b1",
+  "type": "Lv. 3 Abjuration Subclass Feature",
+  "prerequisite": "Abjuration (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The School of Abjuration emphasizes magic that blocks, banishes, or protects. Detractors of this school say that its tradition is about denial, negation rather than positive assertion. You understand, however, that ending harmful effects, protecting the weak, and banishing evil influences is anything but a philosophical void. It is a proud and respected vocation."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Called abjurers, members of this school are sought when baleful spirits require exorcism, when important locations must be guarded against magical spying, and when portals to other planes of existence must be closed."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Abjuration Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Arcane Ward (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "School of Conjuration (Lv. 2 Conjuration)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_conjuration_phb=b1",
   "type": "Lv. 2 Conjuration Subclass Feature",
+  "prerequisite": "Conjuration (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a conjurer, you favor spells that produce objects and creatures out of thin air. You can conjure billowing clouds of killing fog or summon creatures from elsewhere to fight on your behalf. As your mastery grows, you learn spells of transportation and can teleport yourself across vast distances, even to other planes of existence, in an instant."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Conjuration Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Minor Conjuration (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "School of Conjuration (Lv. 3 Conjuration)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_conjuration_phb=b1",
+  "type": "Lv. 3 Conjuration Subclass Feature",
   "prerequisite": "Conjuration (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -43305,10 +46240,62 @@
   "reprint": null
  },
  {
+  "name": "School of Divination (Lv. 3 Divination)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_divination_phb=b1",
+  "type": "Lv. 3 Divination Subclass Feature",
+  "prerequisite": "Divination (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The counsel of a diviner is sought by royalty and commoners alike, for all seek a clearer understanding of the past, present, and future. As a diviner, you strive to part the veils of space, time, and consciousness so that you can see clearly. You work to master spells of discernment, remote viewing, supernatural knowledge, and foresight."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Divination Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Portent (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "School of Enchantment (Lv. 2 Enchantment)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_enchantment_phb=b1",
   "type": "Lv. 2 Enchantment Subclass Feature",
+  "prerequisite": "Enchantment (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a member of the School of Enchantment, you have honed your ability to magically entrance and beguile other people and monsters. Some enchanters are peacemakers who bewitch the violent to lay down their arms and charm the cruel into showing mercy. Others are tyrants who magically bind the unwilling into their service. Most enchanters fall somewhere in between."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Enchantment Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Hypnotic Gaze (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "School of Enchantment (Lv. 3 Enchantment)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_enchantment_phb=b1",
+  "type": "Lv. 3 Enchantment Subclass Feature",
   "prerequisite": "Enchantment (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -43357,10 +46344,62 @@
   "reprint": null
  },
  {
+  "name": "School of Evocation (Lv. 3 Evocation)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_evocation_phb=b1",
+  "type": "Lv. 3 Evocation Subclass Feature",
+  "prerequisite": "Evocation (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You focus your study on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some evokers find employment in military forces, serving as artillery to blast enemy armies from afar. Others use their spectacular power to protect the weak, while some seek their own gain as bandits, adventurers, or aspiring tyrants."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Evocation Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Sculpt Spells (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "School of Illusion (Lv. 2 Illusion)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_illusion_phb=b1",
   "type": "Lv. 2 Illusion Subclass Feature",
+  "prerequisite": "Illusion (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You focus your studies on magic that dazzles the senses, befuddles the mind, and tricks even the wisest folk. Your magic is subtle, but the illusions crafted by your keen mind make the impossible seem real. Some illusionists—including many gnome wizards—are benign tricksters who use their spells to entertain. Others are more sinister masters of deception, using their illusions to frighten and fool others for their personal gain."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Illusion Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Improved Minor Illusion (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "School of Illusion (Lv. 3 Illusion)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_illusion_phb=b1",
+  "type": "Lv. 3 Illusion Subclass Feature",
   "prerequisite": "Illusion (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -43414,10 +46453,72 @@
   "reprint": null
  },
  {
+  "name": "School of Necromancy (Lv. 3 Necromancy)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_necromancy_phb=b1",
+  "type": "Lv. 3 Necromancy Subclass Feature",
+  "prerequisite": "Necromancy (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The School of Necromancy explores the cosmic forces of life, death, and undeath. As you focus your studies in this tradition, you learn to manipulate the energy that animates all living things. As you progress, you learn to sap the life force from a creature as your magic destroys its body, transforming that vital energy into magical power you can manipulate."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Most people see necromancers as menacing, or even villainous, due to the close association with death. Not all necromancers are evil, but the forces they manipulate are considered taboo by many societies."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Necromancy Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Grim Harvest (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "School of Transmutation (Lv. 2 Transmutation)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_transmutation_phb=b1",
   "type": "Lv. 2 Transmutation Subclass Feature",
+  "prerequisite": "Transmutation (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You are a student of spells that modify energy and matter. To you, the world is not a fixed thing, but eminently mutable, and you delight in being an agent of change. You wield the raw stuff of creation and learn to alter both physical forms and mental qualities. Your magic gives you the tools to become a smith on reality's forge."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Some transmuters are tinkerers and pranksters, turning people into toads and transforming copper into silver for fun and occasional profit. Others pursue their magical studies with deadly seriousness, seeking the power of the gods to make and destroy worlds."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Transmutation Savant (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Minor Alchemy (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "School of Transmutation (Lv. 3 Transmutation)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_transmutation_phb=b1",
+  "type": "Lv. 3 Transmutation Subclass Feature",
   "prerequisite": "Transmutation (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -44190,6 +47291,75 @@
   "source": "XGE",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s0-0~sub_shadow_xge=b1",
   "type": "Lv. 1 Shadow Subclass Feature",
+  "prerequisite": "Shadow (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You are a creature of shadow, for your innate magic comes from the Shadowfell itself. You might trace your lineage to an entity from that place, or perhaps you were exposed to its fell energy and transformed by it."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The power of shadow magic casts a strange pall over your physical presence. The spark of life that sustains you is muffled, as if it struggles to remain viable against the dark energy that imbues your soul. At your option, you can pick from or roll on the Shadow Sorcerer Quirks table to create a quirk for your character."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Eyes Of The Dark (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Strength Of The Grave (PHB)"
+   },
+   {
+    "name": "Shadow Sorcerer Quirks",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Shadow Sorcerer Quirks",
+     "headers": [
+      "d6",
+      "Quirk"
+     ],
+     "rows": [
+      [
+       "1",
+       "You are always icy cold to the touch."
+      ],
+      [
+       "2",
+       "When you are asleep, you don't appear to breathe (though you must still breathe to survive)."
+      ],
+      [
+       "3",
+       "You barely bleed, even when badly injured."
+      ],
+      [
+       "4",
+       "Your heart beats once per minute. This event sometimes surprises you."
+      ],
+      [
+       "5",
+       "You have trouble remembering that living creatures and corpses should be treated differently."
+      ],
+      [
+       "6",
+       "You blinked. Once. Last week."
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Shadow Magic (Lv. 3 Shadow)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_shadow_xge=b1",
+  "type": "Lv. 3 Shadow Subclass Feature",
   "prerequisite": "Shadow (XGE)",
   "abilityIncrease": null,
   "description": [
@@ -45039,6 +48209,76 @@
   "source": "PSA",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_solidarity%20(psa)_psa=b1",
   "type": "Lv. 1 Solidarity (PSA) Subclass Feature",
+  "prerequisite": "Solidarity (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*The worthy must know and respect all others whom the God-Pharaoh deems worthy, for in the afterlife, all will be united in purpose and action.*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Oketra is charged with expounding upon this teaching of the God-Pharaoh, instilling in every initiate the virtue of solidarity. She forges each group of children into a crop of acolytes with just one purpose: to be judged worthy of a glorious afterlife. And she instills in each crop the ability to unite in a single action in pursuit of that purpose. She is fond of poetic imagery to communicate her ideals."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Solidarity's Action (PHB)__: Also at 1st level, when you take the Help action to aid an ally's attack, you can make one weapon attack as a bonus action. You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain expended uses when you finish a long rest."
+   },
+   {
+    "name": "Solidarity Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Solidarity Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "bless, guiding bolt"
+      ],
+      [
+       "3rd",
+       "aid, warding bond"
+      ],
+      [
+       "5th",
+       "beacon of hope, crusader's mantle"
+      ],
+      [
+       "7th",
+       "aura of life, guardian of faith"
+      ],
+      [
+       "9th",
+       "circle of power, mass cure wounds"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Solidarity Domain (PSA) (Lv. 3 Solidarity (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_solidarity%20(psa)_psa=b1",
+  "type": "Lv. 3 Solidarity (PSA) Subclass Feature",
   "prerequisite": "Solidarity (PSA) (PSA)",
   "abilityIncrease": null,
   "description": [
@@ -49321,6 +52561,37 @@
   "reprint": null
  },
  {
+  "name": "Storm Sorcery (Lv. 3 Storm)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_storm_xge=b1",
+  "type": "Lv. 3 Storm Subclass Feature",
+  "prerequisite": "Storm (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your innate magic comes from the power of elemental air. Many with this power can trace their magic back to a near-death experience caused by the Great Rain, but perhaps you were born during a howling gale so powerful that folk still tell stories of it, or your lineage might include the influence of potent air creatures such as djinn. Whatever the case, the magic of the storm permeates your being."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Storm sorcerers are invaluable members of a ship's crew. Their magic allows them to exert control over wind and weather in their immediate area. Their abilities also prove useful in repelling attacks by sahuagin, pirates, and other waterborne threats."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Wind Speaker (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Tempestuous Magic (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Storm Soul (Lv. 6 Storm Herald)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#barbarian_phb,state:feature=s5-0~sub_storm%20herald_xge=b1",
@@ -49459,6 +52730,76 @@
   "source": "PSA",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_strength%20(psa)_psa=b1",
   "type": "Lv. 1 Strength (PSA) Subclass Feature",
+  "prerequisite": "Strength (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*The worthy shall hone a strong body that can withstand the boundless energies of the afterlife.*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "It falls to Rhonas to instill this teaching in those who would enter the afterlife—but to his mind, the words themselves don't matter. Strength can't be taught. It must be built through practice and training. Rhonas demonstrates his teachings by his example, rather than by giving his students any kind of academic instruction. He welcomes the people of Naktamun to stand by the Hekma and watch him as he storms into the desert to battle the greatest horrors. He encourages them to observe his indomitable strength, for though they will never equal it, they can aspire to mimicry. He invites them to scrutinize every move and practice what they see."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Acolyte Of Strength (PHB)__: At 1st level, you learn one druid cantrip of your choice. You also gain proficiency in one of the following skills of your choice: *Animal Handling*, *Athletics*, *Nature*, or *Survival*."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiency (PHB)__: When the cleric chooses this domain at 1st level, he or she gains proficiency with martial weapons."
+   },
+   {
+    "name": "Strength Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Strength Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "divine favor, shield of faith"
+      ],
+      [
+       "3rd",
+       "enhance ability, protection from poison"
+      ],
+      [
+       "5th",
+       "haste, protection from energy"
+      ],
+      [
+       "7th",
+       "dominate beast, stoneskin"
+      ],
+      [
+       "9th",
+       "destructive wave, insect plague"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Strength Domain (PSA) (Lv. 3 Strength (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_strength%20(psa)_psa=b1",
+  "type": "Lv. 3 Strength (PSA) Subclass Feature",
   "prerequisite": "Strength (PSA) (PSA)",
   "abilityIncrease": null,
   "description": [
@@ -51113,6 +54454,76 @@
   "reprint": null
  },
  {
+  "name": "Tempest Domain (Lv. 3 Tempest)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_tempest_phb=b1",
+  "type": "Lv. 3 Tempest Subclass Feature",
+  "prerequisite": "Tempest (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Gods whose portfolios include the Tempest domain—including __Talos__, __Umberlee__, __Kord__, __Zeboim__, __the Devourer__, __Zeus__, and __Thor__—govern storms, sea, and sky. They include gods of lightning and thunder, gods of earthquakes, some fire gods, and certain gods of violence, physical strength, and courage. In some pantheons, a god of this domain rules over other deities and is known for swift justice delivered by thunderbolts. In the pantheons of seafaring people, gods of this domain are ocean deities and the patrons of sailors. Tempest gods send their clerics to inspire fear in the common folk, either to keep those folk on the path of righteousness or to encourage them to offer sacrifices of propitiation to ward off divine wrath."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiencies (PHB)__: At 1st level, you gain proficiency with martial weapons and heavy armor."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Wrath Of The Storm (PHB)__: Also at 1st level, you can thunderously rebuke attackers. When a creature within 5 feet of you that you can see hits you with an attack, you can use your reaction to cause the creature to make a Dexterity saving throw. The creature takes **2d8** lightning or thunder damage (your choice) on a failed saving throw, and half as much damage on a successful one."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Tempest Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Tempest Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "fog cloud, thunderwave"
+      ],
+      [
+       "3rd",
+       "gust of wind, shatter"
+      ],
+      [
+       "5th",
+       "call lightning, sleet storm"
+      ],
+      [
+       "7th",
+       "control water, ice storm"
+      ],
+      [
+       "9th",
+       "destructive wave, insect plague"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Tempestuous Magic (Lv. 1 Storm)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s0-0~sub_storm_xge=b1",
@@ -51582,10 +54993,155 @@
   "reprint": null
  },
  {
+  "name": "The Archfey (Lv. 3 Archfey)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_archfey_phb=b1",
+  "type": "Lv. 3 Archfey Subclass Feature",
+  "prerequisite": "Archfey (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your patron is a lord or lady of the fey, a creature of legend who holds secrets that were forgotten before the mortal races were born. This being's motivations are often inscrutable, and sometimes whimsical, and might involve a striving for greater magical power or the settling of age-old grudges. Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, ruler of the Gloaming Court; Titania of the Summer Court; her consort Oberon, the Green Lord; Hyrsam, the Prince of Fools; and ancient hags."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Fey Presence (PHB)__: Starting at 1st level, your patron bestows upon you the ability to project the beguiling and fearsome presence of the fey. As an action, you can cause each creature in a 10-foot cube originating from you to make a Wisdom saving throw against your warlock spell save DC. The creatures that fail their saving throws are all charmed or frightened by you (your choice) until the end of your next turn."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Once you use this feature, you can't use it again until you finish a short or long rest."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Archfey lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Archfey Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Archfey Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "faerie fire, sleep"
+      ],
+      [
+       "2nd",
+       "calm emotions, phantasmal force"
+      ],
+      [
+       "3rd",
+       "blink, plant growth"
+      ],
+      [
+       "4th",
+       "dominate beast, greater invisibility"
+      ],
+      [
+       "5th",
+       "dominate person, seeming"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "The Celestial (Lv. 1 Celestial)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_celestial_xge=b1",
   "type": "Lv. 1 Celestial Subclass Feature",
+  "prerequisite": "Celestial (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your patron is a powerful being of the Upper Planes. You have bound yourself to an ancient empyrean, solar, ki-rin, unicorn, or other entity that resides in the planes of everlasting bliss. Your pact with that being allows you to experience the barest touch of the holy light that illuminates the multiverse."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Being connected to such power can cause changes in your behavior and beliefs. You might find yourself driven to annihilate the undead, to defeat fiends, and to protect the innocent. At times, your heart might also be filled with a longing for the celestial realm of your patron, and a desire to wander that paradise for the rest of your days. But you know that your mission is among mortals for now, and that your pact binds you to bring light to the dark places of the world."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Cantrips (PHB)__: At 1st level, you learn the __sacred flame__ and __light__ cantrips. They count as warlock cantrips for you, but they don't count against your number of cantrips known."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Healing Light (PHB)__: At 1st level, you gain the ability to channel celestial energy to heal wounds. You have a pool of d6s that you spend to fuel this healing. The number of dice in the pool equals 1 + your warlock level."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a bonus action, you can heal one creature you can see within 60 feet of you, spending dice from the pool. The maximum number of dice you can spend at once equals your Charisma modifier (minimum of one die). Roll the dice you spend, add them together, and restore a number of hit points equal to the total."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your pool regains all expended dice when you finish a long rest."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Celestial lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Celestial Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Celestial Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "cure wounds, guiding bolt"
+      ],
+      [
+       "2nd",
+       "flaming sphere, lesser restoration"
+      ],
+      [
+       "3rd",
+       "daylight, revivify"
+      ],
+      [
+       "4th",
+       "guardian of faith, wall of fire"
+      ],
+      [
+       "5th",
+       "flame strike, greater restoration"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "The Celestial (Lv. 3 Celestial)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_celestial_xge=b1",
+  "type": "Lv. 3 Celestial Subclass Feature",
   "prerequisite": "Celestial (XGE)",
   "abilityIncrease": null,
   "description": [
@@ -51767,10 +55323,175 @@
   "reprint": null
  },
  {
+  "name": "The Fathomless (Lv. 3 Fathomless)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_fathomless_tce=b1",
+  "type": "Lv. 3 Fathomless Subclass Feature",
+  "prerequisite": "Fathomless (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You have plunged into a pact with the deeps. An entity of the ocean, the Elemental Plane of Water, or another otherworldly sea now allows you to draw on its thalassic power. Is it merely using you to learn about terrestrial realms, or does it want you to open cosmic floodgates and drown the world?"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Perhaps you were born into a generational cult that venerates the Fathomless and its spawn. Or you might have been shipwrecked and on the brink of drowning when your patron's grasp offered you a chance at life. Whatever the reason for your pact, the sea and its unknown depths call to you."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Entities of the deep that might empower a warlock include krakens, ancient water elementals, godlike hallucinations dreamed into being by kuo-toa, merfolk demigods, and sea hag covens."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Tentacle Of The Deeps (PHB)__: *1st-level Fathomless feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can magically summon a spectral tentacle that strikes at your foes. As a bonus action, you create a 10-foot-long tentacle at a point you can see within 60 feet of you. The tentacle lasts for 1 minute or until you use this feature to create another tentacle."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "When you create the tentacle, you can make a melee spell attack against one creature within 10 feet of it. On a hit, the target takes **1d8** cold damage, and its speed is reduced by 10 feet until the start of your next turn. When you reach 10th level in this class, the damage increases to **2d8**."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As a bonus action on your turn, you can move the tentacle up to 30 feet and repeat the attack."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can summon the tentacle a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Gift Of The Sea (PHB)__: *1st-level Fathomless feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You gain a swimming speed of 40 feet, and you can breathe underwater."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "*1st-level Fathomless feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Fathomless lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Fathomless Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Fathomless Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "create or destroy water, thunderwave"
+      ],
+      [
+       "2nd",
+       "gust of wind, silence"
+      ],
+      [
+       "3rd",
+       "lightning bolt, sleet storm"
+      ],
+      [
+       "4th",
+       "control water, summon elemental (water only)"
+      ],
+      [
+       "5th",
+       "Bigby's hand (appears as a tentacle), cone of cold"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "The Fiend (Lv. 1 Fiend)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_fiend_phb=b1",
   "type": "Lv. 1 Fiend Subclass Feature",
+  "prerequisite": "Fiend (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz-Urb'luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Dark One's Blessing (PHB)__: Starting at 1st level, when you reduce a hostile creature to 0 hit points, you gain temporary hit points equal to your Charisma modifier + your warlock level (minimum of 1)."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Fiend lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Fiend Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Fiend Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "burning hands, command"
+      ],
+      [
+       "2nd",
+       "blindness/deafness, scorching ray"
+      ],
+      [
+       "3rd",
+       "fireball, stinking cloud"
+      ],
+      [
+       "4th",
+       "fire shield, wall of fire"
+      ],
+      [
+       "5th",
+       "flame strike, hallow"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "The Fiend (Lv. 3 Fiend)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_fiend_phb=b1",
+  "type": "Lv. 3 Fiend Subclass Feature",
   "prerequisite": "Fiend (PHB)",
   "abilityIncrease": null,
   "description": [
@@ -52034,6 +55755,213 @@
   "reprint": null
  },
  {
+  "name": "The Genie (Lv. 3 Genie)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_genie_tce=b1",
+  "type": "Lv. 3 Genie Subclass Feature",
+  "prerequisite": "Genie (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You have made a pact with one of the rarest kinds of genie, a noble genie. Such entities rule vast fiefs on the Elemental Planes and have great influence over lesser genies and elemental creatures. Noble genies are varied in their motivations, but most are arrogant and wield power that rivals that of lesser deities. They delight in turning the table on mortals, who often bind genies into servitude, and readily enter into pacts that expand their reach."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You choose your patron's kind or determine it randomly, using the Genie Kind table."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Genie's Vessel (PHB)__: *1st-level Genie feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your patron gifts you a magical vessel that grants you a measure of the genie's power. The vessel is a Tiny object, and you can use it as a spellcasting focus for your warlock spells. You decide what the object is, or you can determine what it is randomly by rolling on the Genie's Vessel table."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "While you are touching the vessel, you can use it in the following ways:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "__Bottled Respite (PHB)__: As an action, you can magically vanish and enter your vessel, which remains in the space you left. The interior of the vessel is an extradimensional space in the shape of a 20-foot-radius cylinder, 20 feet high, and resembles your vessel. The interior is appointed with cushions and low tables and is a comfortable temperature. While inside, you can hear the area around your vessel as if you were in its space. You can remain inside the vessel up to a number of hours equal to twice your proficiency bonus. You exit the vessel early if you use a bonus action to leave, if you die, or if the vessel is destroyed. When you exit the vessel, you appear in the unoccupied space closest to it. Any objects left in the vessel remain there until carried out, and if the vessel is destroyed, every object stored there harmlessly appears in the unoccupied spaces closest to the vessel's former space. Once you enter the vessel, you can't enter again until you finish a long rest.",
+      "__Genie's Wrath (PHB)__: Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid)."
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The vessel's AC equals your spell save DC. Its hit points equal your warlock level plus your proficiency bonus, and it is immune to poison and psychic damage."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "If the vessel is destroyed or you lose it, you can perform a 1-hour ceremony to receive a replacement from your patron. This ceremony can be performed during a short or long rest, and the previous vessel is destroyed if it still exists. The vessel vanishes in a flare of elemental power when you die."
+   },
+   {
+    "name": "Genie's Vessel",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Genie's Vessel",
+     "headers": [
+      "d6",
+      "Vessel"
+     ],
+     "rows": [
+      [
+       "1",
+       "Oil lamp"
+      ],
+      [
+       "2",
+       "Urn"
+      ],
+      [
+       "3",
+       "Ring with a compartment"
+      ],
+      [
+       "4",
+       "Stoppered bottle"
+      ],
+      [
+       "5",
+       "Hollow statuette"
+      ],
+      [
+       "6",
+       "Ornate lantern"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Genie Kind",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Genie Kind",
+     "headers": [
+      "d4",
+      "Kind",
+      "Element"
+     ],
+     "rows": [
+      [
+       1,
+       "Dao",
+       "Earth"
+      ],
+      [
+       2,
+       "Djinni",
+       "Air"
+      ],
+      [
+       3,
+       "Efreeti",
+       "Fire"
+      ],
+      [
+       4,
+       "Marid",
+       "Water"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "*1st-level Genie feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Genie lets you choose from an expanded list of spells when you learn a warlock spell. The Genie Expanded Spells table shows the genie spells that are added to the warlock spell list for you, along with the spells associated in the table with your patron's kind: dao, djinni, efreeti, or marid."
+   },
+   {
+    "name": "Genie Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Genie Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Genie Spells",
+      "Dao Spells",
+      "Djinni Spells",
+      "Efreeti Spells",
+      "Marid Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "detect evil and good",
+       "sanctuary",
+       "thunderwave",
+       "burning hands",
+       "fog cloud"
+      ],
+      [
+       "2nd",
+       "phantasmal force",
+       "spike growth",
+       "gust of wind",
+       "scorching ray",
+       "blur"
+      ],
+      [
+       "3rd",
+       "create food and water",
+       "meld into stone",
+       "wind wall",
+       "fireball",
+       "sleet storm"
+      ],
+      [
+       "4th",
+       "phantasmal killer",
+       "stone shape",
+       "greater invisibility",
+       "fire shield",
+       "control water"
+      ],
+      [
+       "5th",
+       "creation",
+       "wall of stone",
+       "seeming",
+       "flame strike",
+       "cone of cold"
+      ],
+      [
+       "9th",
+       "wish",
+       "—",
+       "—",
+       "—",
+       "—"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "The Great Old One (Lv. 1 Great Old One)",
   "source": "PHB",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_great%20old%20one_phb=b1",
@@ -52094,10 +56022,163 @@
   "reprint": null
  },
  {
+  "name": "The Great Old One (Lv. 3 Great Old One)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_great%20old%20one_phb=b1",
+  "type": "Lv. 3 Great Old One Subclass Feature",
+  "prerequisite": "Great Old One (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your patron is a mysterious entity whose nature is utterly foreign to the fabric of reality. It might come from the Far Realm, the space beyond reality, or it could be one of the elder gods known only in legends. Its motives are incomprehensible to mortals, and its knowledge so immense and ancient that even the greatest libraries pale in comparison to the vast secrets it holds. The Great Old One might be unaware of your existence or entirely indifferent to you, but the secrets you have learned allow you to draw your magic from it. Entities of this type include Ghaunadar, called That Which Lurks; Tharizdun, the Chained God; Dendar, the Night Serpent; Zargon, the Returner; Great Cthulhu; and other unfathomable beings."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Awakened Mind (PHB)__: Starting at 1st level, your alien knowledge gives you the ability to touch the minds of other creatures. You can telepathically speak to any creature you can see within 30 feet of you. You don't need to share a language with the creature for it to understand your telepathic utterances, but the creature must be able to understand at least one language."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Great Old One lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Great Old One Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Great Old One Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "dissonant whispers, Tasha's hideous laughter"
+      ],
+      [
+       "2nd",
+       "detect thoughts, phantasmal force"
+      ],
+      [
+       "3rd",
+       "clairvoyance, sending"
+      ],
+      [
+       "4th",
+       "dominate beast, Evard's black tentacles"
+      ],
+      [
+       "5th",
+       "dominate person, telekinesis"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "The Hexblade (Lv. 1 Hexblade)",
   "source": "XGE",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_hexblade_xge=b1",
   "type": "Lv. 1 Hexblade Subclass Feature",
+  "prerequisite": "Hexblade (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You have made your pact with a mysterious entity from the Shadowfell—a force that manifests in sentient magic weapons carved from the stuff of shadow. The mighty sword Blackrazor is the most notable of these weapons, which have been spread across the multiverse over the ages. The shadowy force behind these weapons can offer power to warlocks who form pacts with it. Many Hexblade warlocks create weapons that emulate those formed in the Shadowfell. Others forgo such arms, content to weave the dark magic of that plane into their spellcasting."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Because the Raven Queen is known to have forged the first of these weapons, many sages speculate that she and the force are one and that the weapons, along with Hexblade warlocks, are tools she uses to manipulate events on the Material Plane to her inscrutable ends."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Hexblade's Curse (PHB)__: Starting at 1st level, you gain the ability to place a baleful curse on someone. As a bonus action, choose one creature you can see within 30 feet of you. The target is cursed for 1 minute. The curse ends early if the target dies, you die, or you are incapacitated. Until the curse ends, you gain the following benefits:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "You gain a bonus to damage rolls against the cursed target. The bonus equals your proficiency bonus.",
+      "Any attack roll you make against the cursed target is a critical hit on a roll of 19 or 20 on the d20.",
+      "If the cursed target dies, you regain hit points equal to your warlock level + your Charisma modifier (minimum of 1 hit point)."
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can't use this feature again until you finish a short or long rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Hex Warrior (PHB)__: At 1st level, you acquire the training necessary to effectively arm yourself for battle. You gain proficiency with medium armor, shields, and martial weapons."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The influence of your patron also allows you to mystically channel your will through a particular weapon. Whenever you finish a long rest, you can touch one weapon that you are proficient with and that lacks the two-handed property. When you attack with that weapon, you can use your Charisma modifier, instead of Strength or Dexterity, for the attack and damage rolls. This benefit lasts until you finish a long rest. If you later gain the Pact of the Blade feature, this benefit extends to every pact weapon you conjure with that feature, no matter the weapon's type."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Hexblade lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Hexblade Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Hexblade Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "shield, wrathful smite"
+      ],
+      [
+       "2nd",
+       "blur, branding smite"
+      ],
+      [
+       "3rd",
+       "blink, elemental weapon"
+      ],
+      [
+       "4th",
+       "phantasmal killer, staggering smite"
+      ],
+      [
+       "5th",
+       "banishing smite, cone of cold"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "The Hexblade (Lv. 3 Hexblade)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_hexblade_xge=b1",
+  "type": "Lv. 3 Hexblade Subclass Feature",
   "prerequisite": "Hexblade (XGE)",
   "abilityIncrease": null,
   "description": [
@@ -52367,10 +56448,178 @@
   "reprint": null
  },
  {
+  "name": "The Undead (Lv. 3 Undead)",
+  "source": "VRGR",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_undead_vrgr=b1",
+  "type": "Lv. 3 Undead Subclass Feature",
+  "prerequisite": "Undead (VRGR)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "You've made a pact with a deathless being, a creature that defies the cycle and life and death, forsaking its mortal shell so it might eternally pursue its unfathomable ambitions. For such beings, time and morality are fleeting things, the concerns of those for whom grains of sand still rush through life's hourglass. Having once been mortal themselves, these ancient undead know firsthand the paths of ambition and the routes past the doors of death. They eagerly share this profane knowledge, along with other secrets, with those who work their will among the living."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Beings of this type include the demilich Acererak, the vampire tyrant Kas the Bloody-Handed, the githyanki lich-queen Vlaakith, the dracolich Dragotha, the undead pharaoh Ankhtepot, and the elusive Darklord, Azalin Rex."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Form Of Dread (PHB)__: *1st-level Undead feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You manifest an aspect of your patron's dreadful power. As a bonus action, you transform for 1 minute. You gain the following benefits while transformed:"
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "You gain temporary hit points equal to 1d10 + your warlock level.",
+      "Once during each of your turns, when you hit a creature with an attack roll, you can force it to make a Wisdom saving throw, and if the saving throw fails, the target is frightened of you until the end of your next turn.",
+      "You are immune to the frightened condition."
+     ]
+    }
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can transform a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The appearance of your Form of Dread reflects some aspect of your patron. For example, your form could be a shroud of shadows forming the crown and robes of your lich patron, or your body might glow with glyphs from ancient funerary rites and be surrounded by desert winds, suggesting your mummy patron."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "*1st-level Undead feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The Undead lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Undead Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Undead Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "bane, false life"
+      ],
+      [
+       "2nd",
+       "blindness/deafness, phantasmal force"
+      ],
+      [
+       "3rd",
+       "phantom steed, speak with dead"
+      ],
+      [
+       "4th",
+       "death ward, greater invisibility"
+      ],
+      [
+       "5th",
+       "antilife shell, cloudkill"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "The Undying (Lv. 1 Undying)",
   "source": "SCAG",
   "url": "https://5e.tools/classes.html#warlock_phb,state:feature=s0-0~sub_undying_scag=b1",
   "type": "Lv. 1 Undying Subclass Feature",
+  "prerequisite": "Undying (SCAG)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Death holds no sway over your patron, who has unlocked the secrets of everlasting life, although such a prize—like all power—comes at a price. Once mortal, the Undying has seen mortal lifetimes pass like the seasons, like the flicker of endless days and nights. It has the secrets of the ages to share, secrets of life and death. Beings of this sort include Vecna, Lord of the Hand and the Eye; the dread Iuz; the lich-queen Vol; the Undying Court of Aerenal; Vlaakith, lich-queen of the githyanki; and the deathless wizard Fistandantilus."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In the Realms, Undying patrons include Larloch the Shadow King, legendary master of Warlock's Crypt, and Gilgeam, the God-King of Unther."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Among The Dead (PHB)__: Starting at 1st level, you learn the __spare the dying__ cantrip, which counts as a warlock cantrip for you. You also have advantage on saving throws against any disease."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Additionally, undead have difficulty harming you. If an undead targets you directly with an attack or a harmful spell, that creature must make a Wisdom saving throw against your spell save DC (an undead needn't make the save when it includes you in an area effect, such as the explosion of __fireball__). On a failed save, the creature must choose a new target or forfeit targeting someone instead of you, potentially wasting the attack or spell. On a successful save, the creature is immune to this effect for 24 hours. An undead is also immune to this effect for 24 hours if you target it with an attack or a harmful spell."
+   },
+   {
+    "name": "Expanded Spell List",
+    "type": "text",
+    "value": "The Undying lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you."
+   },
+   {
+    "name": "Undying Expanded Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Undying Expanded Spells",
+     "headers": [
+      "Spell Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "false life, ray of sickness"
+      ],
+      [
+       "2nd",
+       "blindness/deafness, silence"
+      ],
+      [
+       "3rd",
+       "feign death, speak with dead"
+      ],
+      [
+       "4th",
+       "aura of life, death ward"
+      ],
+      [
+       "5th",
+       "contagion, legend lore"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "The Undying (Lv. 3 Undying)",
+  "source": "SCAG",
+  "url": "https://5e.tools/classes.html#warlock_xphb,state:feature=s2-0~sub_undying_scag=b1",
+  "type": "Lv. 3 Undying Subclass Feature",
   "prerequisite": "Undying (SCAG)",
   "abilityIncrease": null,
   "description": [
@@ -53910,6 +58159,66 @@
  },
  {
   "name": "Trickery Domain (Lv. 3 Trickery)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_trickery_phb=b1",
+  "type": "Lv. 3 Trickery Subclass Feature",
+  "prerequisite": "Trickery (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Gods of trickery—such as __Tymora__, __Beshaba__, __Olidammara__, __the Traveler__, __Garl Glittergold__, and __Loki__—are mischief-makers and instigators who stand as a constant challenge to the accepted order among both gods and mortals. They're patrons of thieves, scoundrels, gamblers, rebels, and liberators. Their clerics are a disruptive force in the world, puncturing pride, mocking tyrants, stealing from the rich, freeing captives, and flouting hollow traditions. They prefer subterfuge, pranks, deception, and theft rather than direct confrontation."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, you add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Blessing Of The Trickster (PHB)__: Starting when you choose this domain at 1st level, you can use your action to touch a willing creature other than yourself to give it advantage on Dexterity (*Stealth*) checks. This blessing lasts for 1 hour or until you use this feature again."
+   },
+   {
+    "name": "Trickery Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Trickery Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "charm person, disguise self"
+      ],
+      [
+       "3rd",
+       "mirror image, pass without trace"
+      ],
+      [
+       "5th",
+       "blink, dispel magic"
+      ],
+      [
+       "7th",
+       "dimension door, polymorph"
+      ],
+      [
+       "9th",
+       "dominate person, modify memory"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Trickery Domain (Lv. 3 Trickery)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_trickery_xphb=b1",
   "type": "Lv. 3 Trickery Subclass Feature",
@@ -54220,6 +58529,147 @@
   "source": "TCE",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_twilight_tce=b1",
   "type": "Lv. 1 Twilight Subclass Feature",
+  "prerequisite": "Twilight (TCE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "The twilit transition from light into darkness often brings calm and even joy, as the day's labors end and the hours of rest begin. The darkness can also bring terrors, but the gods of twilight guard against the horrors of the night."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Clerics who serve these deities-examples of which appear on the Twilight Deities table-bring comfort to those who seek rest and protect them by venturing into the encroaching darkness to ensure that the dark is a comfort, not a terror."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiencies (PHB)__: At 1st level, you gain proficiency with martial weapons and heavy armor."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Eyes Of Night (PHB)__: *1st-level Twilight Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can see through the deepest gloom. You have darkvision out to a range of 300 feet. In that radius, you can see in dim light as if it were bright light and in darkness as if it were dim light."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "As an action, you can magically share the darkvision of this feature with willing creatures you can see within 10 feet of you, up to a number of creatures equal to your Wisdom modifier (minimum of one creature). The shared darkvision lasts for 1 hour. Once you share it, you can't do so again until you finish a long rest, unless you expend a spell slot of any level to share it again."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Vigilant Blessing (PHB)__: *1st-level Twilight Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The night has taught you to be vigilant. As an action, you give one creature you touch (including possibly yourself) advantage on the next initiative roll the creature makes. This benefit ends immediately after the roll or if you use this feature again."
+   },
+   {
+    "name": "Twilight Deities",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Twilight Deities",
+     "headers": [
+      "Example Deity",
+      "Pantheon"
+     ],
+     "rows": [
+      [
+       "Boldrei",
+       "Eberron"
+      ],
+      [
+       "Celestian",
+       "Greyhawk"
+      ],
+      [
+       "Dol Arrah",
+       "Eberron"
+      ],
+      [
+       "Helm",
+       "Forgotten Realms"
+      ],
+      [
+       "Ilmater",
+       "Forgotten Realms"
+      ],
+      [
+       "Mishakal",
+       "Dragonlance"
+      ],
+      [
+       "Selûne",
+       "Forgotten Realms"
+      ],
+      [
+       "Yondalla",
+       "Halfling"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Domain Spells",
+    "type": "text",
+    "value": "*1st-level Twilight Domain feature*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You gain domain spells at the cleric levels listed in the Twilight Domain Spells table. See the Divine Domain class feature for how domain spells work."
+   },
+   {
+    "name": "Twilight Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Twilight Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "faerie fire, sleep"
+      ],
+      [
+       "3rd",
+       "moonbeam, see invisibility"
+      ],
+      [
+       "5th",
+       "aura of vitality, Leomund's tiny hut"
+      ],
+      [
+       "7th",
+       "aura of life, greater invisibility"
+      ],
+      [
+       "9th",
+       "circle of power, mislead"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Twilight Domain (Lv. 3 Twilight)",
+  "source": "TCE",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_twilight_tce=b1",
+  "type": "Lv. 3 Twilight Subclass Feature",
   "prerequisite": "Twilight (TCE)",
   "abilityIncrease": null,
   "description": [
@@ -56163,6 +60613,71 @@
  },
  {
   "name": "War Domain (Lv. 3 War)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_war_phb=b1",
+  "type": "Lv. 3 War Subclass Feature",
+  "prerequisite": "War (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "War has many manifestations. It can make heroes of ordinary people. It can be desperate and horrific, with acts of cruelty and cowardice eclipsing instances of excellence and courage. In either case, the gods of war watch over warriors and reward them for their great deeds. The clerics of such gods excel in battle, inspiring others to fight the good fight or offering acts of violence as prayers. Gods of war include champions of honor and chivalry (such as __Torm__, __Heironeous__, and __Kiri-Jolith__) as well as gods of destruction and pillage (such as __Erythnul__, __the Fury__, __Gruumsh__, and __Ares__) and gods of conquest and domination (such as __Bane__, __Hextor__, and __Maglubiyet__). Other war gods (such as __Tempus__, __Nike__, and __Nuada__) take a more neutral stance, promoting war in all its manifestations and supporting warriors in any circumstance."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiencies (PHB)__: At 1st level, you gain proficiency with martial weapons and heavy armor."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__War Priest (PHB)__: From 1st level, your god delivers bolts of inspiration to you while you are engaged in battle. When you use the Attack action, you can make one weapon attack as a bonus action. You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "War Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "War Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "divine favor, shield of faith"
+      ],
+      [
+       "3rd",
+       "magic weapon, spiritual weapon"
+      ],
+      [
+       "5th",
+       "crusader's mantle, spirit guardians"
+      ],
+      [
+       "7th",
+       "freedom of movement, stoneskin"
+      ],
+      [
+       "9th",
+       "flame strike, hold monster"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "War Domain (Lv. 3 War)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_war_xphb=b1",
   "type": "Lv. 3 War Subclass Feature",
@@ -56299,6 +60814,42 @@
   "source": "XGE",
   "url": "https://5e.tools/classes.html#mage_wow,state:feature=s1-0~sub_war_xge=b1",
   "type": "Lv. 2 War Subclass Feature",
+  "prerequisite": "War (XGE)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "A variety of arcane colleges specialize in training wizards for war. The tradition of War Magic blends principles of evocation and abjuration, rather than specializing in either of those schools. It teaches techniques that empower a caster's spells, while also providing methods for wizards to bolster their own defenses."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Followers of this tradition are known as war mages. They see their magic as both a weapon and armor, a resource superior to any piece of steel. War mages act fast in battle, using their spells to seize tactical control of a situation. Their spells strike hard, while their defensive skills foil their opponents' attempts to counterattack. War mages are also adept at turning other spellcasters' magical energy against them."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "In great battles, a war mage often works with evokers, abjurers, and other types of wizards. Evokers, in particular, sometimes tease war mages for splitting their attention between offense and defense. A war mage's typical response: \"What good is being able to throw a mighty __fireball__ if I die before I can cast it?\""
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Arcane Deflection (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Tactical Wit (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "War Magic (Lv. 3 War)",
+  "source": "XGE",
+  "url": "https://5e.tools/classes.html#mage_wow,state:feature=s2-0~sub_war_xge=b1",
+  "type": "Lv. 3 War Subclass Feature",
   "prerequisite": "War (XGE)",
   "abilityIncrease": null,
   "description": [
@@ -57872,6 +62423,32 @@
   "reprint": null
  },
  {
+  "name": "Wild Magic (Lv. 3 Wild)",
+  "source": "PHB",
+  "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_wild_phb=b1",
+  "type": "Lv. 3 Wild Subclass Feature",
+  "prerequisite": "Wild (PHB)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "Your innate magic comes from the wild forces of chaos that underlie the order of creation. You might have endured exposure to some form of raw magic, perhaps through a planar portal leading to Limbo, the Elemental Planes, or the mysterious Far Realm. Perhaps you were blessed by a powerful fey creature or marked by a demon. Or your magic could be a fluke of your birth, with no apparent cause or reason. However it came to be, this chaotic magic churns within you, waiting for any outlet."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Wild Magic Surge (PHB)"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "Tides Of Chaos (PHB)"
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Wild Magic Sorcery (Lv. 3 Wild Magic)",
   "source": "XPHB",
   "url": "https://5e.tools/classes.html#evoker_wow,state:feature=s2-0~sub_wild%20magic_xphb=b1",
@@ -59071,6 +63648,81 @@
   "source": "PSA",
   "url": "https://5e.tools/classes.html#cleric_phb,state:feature=s0-0~sub_zeal%20(psa)_psa=b1",
   "type": "Lv. 1 Zeal (PSA) Subclass Feature",
+  "prerequisite": "Zeal (PSA) (PSA)",
+  "abilityIncrease": null,
+  "description": [
+   {
+    "name": "",
+    "type": "text",
+    "value": "*The worthy shall rush to the God-Pharaoh's side with relentless zeal, rising to overcome every obstacle in their way.*"
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "The God-Pharaoh expects those he welcomes into the afterlife to desire it above all other pleasures and achievements, and for them to show their dedication, passion, and fervor through their actions. Hazoret is charged with cultivating this zeal in the initiates who come under her care, and she has undertaken the task with appropriate enthusiasm. She recognizes, however, that the best way to teach zeal is by demonstrating it."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "At each indicated cleric level, add the listed spells to your spells prepared."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Bonus Proficiencies (PHB)__: At 1st level, you gain proficiency with martial weapons and heavy armor."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "__Priest Of Zeal (PHB)__: From 1st level, Hazoret delivers bolts of inspiration to you while you are engaged in battle. When you use the Attack action, you can make one weapon attack as a bonus action."
+   },
+   {
+    "name": "",
+    "type": "text",
+    "value": "You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest."
+   },
+   {
+    "name": "Zeal Domain Spells",
+    "type": "table",
+    "table": {
+     "type": "table",
+     "title": "Zeal Domain Spells",
+     "headers": [
+      "Cleric Level",
+      "Spells"
+     ],
+     "rows": [
+      [
+       "1st",
+       "searing smite, thunderous smite"
+      ],
+      [
+       "3rd",
+       "magic weapon, shatter"
+      ],
+      [
+       "5th",
+       "haste, fireball"
+      ],
+      [
+       "7th",
+       "fire shield, freedom of movement"
+      ],
+      [
+       "9th",
+       "destructive wave, flame strike"
+      ]
+     ]
+    }
+   }
+  ],
+  "reprint": null
+ },
+ {
+  "name": "Zeal Domain (PSA) (Lv. 3 Zeal (PSA))",
+  "source": "PSA",
+  "url": "https://5e.tools/classes.html#cleric_xphb,state:feature=s2-0~sub_zeal%20(psa)_psa=b1",
+  "type": "Lv. 3 Zeal (PSA) Subclass Feature",
   "prerequisite": "Zeal (PSA) (PSA)",
   "abilityIncrease": null,
   "description": [
