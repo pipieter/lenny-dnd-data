@@ -285,7 +285,7 @@ function buildCreature(creature: MonsterBase, fluff: FluffBase | undefined): Par
         traits: creature.trait?.flatMap((trait: any) => parseDescriptions(trait.name, trait.entries)) ?? [],
         actions: creature.action?.flatMap((action: any) => parseDescriptions(action.name, action.entries)) ?? [],
         bonusActions: creature.bonus?.flatMap((bonus: any) => parseDescriptions(bonus.name, bonus.entries)) ?? [],
-        reprint: parseReprint(creature),
+        reprint: parseReprint(creature, 'bestiary'),
     };
 }
 

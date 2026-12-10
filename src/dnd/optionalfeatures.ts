@@ -36,7 +36,7 @@ export function getOptionalFeatures(data: Databank): ParsedOptionalFeature[] {
             prerequisite: parsePrerequisite(optFeat.prerequisite, optFeat, data),
             type: getOptionalFeatureTypes(optFeat.featureType, optFeat.source, data),
             description: parseDescriptions('', optFeat.entries),
-            reprint: parseReprint(optFeat),
+            reprint: parseReprint(optFeat, 'optionalfeatures'),
         };
     });
 

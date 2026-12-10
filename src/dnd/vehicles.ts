@@ -168,7 +168,7 @@ export function getVehicles(data: Databank): ParsedVehicle[] {
             cargoCapacity: v.capCargo ? `${v.capCargo} tons` : null,
             travelPace: getVehiclePace(v),
             description: getVehicleDescription(v),
-            reprint: parseReprint(v),
+            reprint: parseReprint(v, 'vehicles'),
         };
     });
 
@@ -183,7 +183,7 @@ export function getVehicles(data: Databank): ParsedVehicle[] {
             cargoCapacity: null,
             travelPace: null,
             description: v.entries ? parseDescriptions('', v.entries) : [],
-            reprint: parseReprint(v),
+            reprint: parseReprint(v, 'vehicles'),
         };
     });
 

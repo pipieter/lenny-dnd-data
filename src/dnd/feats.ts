@@ -76,7 +76,7 @@ export function getFeats(data: Databank): ParsedFeat[] {
             prerequisite: parsePrerequisite(feat.prerequisite, feat, data),
             abilityIncrease: getFeatAbilityIncrease(feat),
             description: parseDescriptions('', feat.entries),
-            reprint: parseReprint(feat),
+            reprint: parseReprint(feat, 'feats'),
         };
     });
 }
