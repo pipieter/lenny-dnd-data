@@ -239,6 +239,7 @@ export class PartneredDatabank extends Databank {
             'monsterFluff',
             'race',
             'raceFluff',
+            'vehicle',
         ];
         for (const entryToCopy of entriesToCopy) {
             this.get(entryToCopy).push(...official.get(entryToCopy));
