@@ -927,7 +927,7 @@ function classFeatsToParsedFeats(
                 prerequisite: feat.classKey,
                 abilityIncrease: null,
                 description: feat.descriptions,
-                reprint: parseReprint(feat, 'TODO CLASS FEAT'),
+                reprint: parseReprint(feat, 'feats'),
             });
         }
     }
@@ -956,7 +956,7 @@ function classFeatsToParsedFeats(
                 prerequisite: feat.subclassKey ?? feat.classKey,
                 abilityIncrease: null,
                 description: feat.descriptions,
-                reprint: parseReprint(feat, 'TODO CLASS FEAT'),
+                reprint: parseReprint(feat, 'feats'),
             });
         }
     }
