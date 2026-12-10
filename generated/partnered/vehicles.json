@@ -56,6 +56,56 @@
   "reprint": null
  },
  {
+  "name": "Cod is Great",
+  "source": "PartneredFPW1",
+  "subtitle": "Gargantuan Ship (60 ft. by 20 ft.)",
+  "url": "https://5e.tools/vehicles.html#cod%20is%20great_partneredfpw1",
+  "tokenUrl": null,
+  "creatureCapacity": "4 crew\n4 passengers",
+  "cargoCapacity": "0.5 tons",
+  "travelPace": "3 mph.",
+  "description": [
+   {
+    "name": "Actions",
+    "type": "text",
+    "value": "On its turn, the keelboat can take 2 actions, choosing from the options below. It can take only 1 action if it has only one crew. It can't take these actions if it has no crew."
+   },
+   {
+    "name": "",
+    "type": "list",
+    "list": {
+     "type": "list",
+     "caption": "",
+     "entries": [
+      "**Fire Ballista**: The keelboat can fire its __ballista__ (DMG, ch. 8).",
+      "**Move**: The keelboat can use its helm to move with its oars or sails."
+     ]
+    }
+   },
+   {
+    "name": "Control: Helm",
+    "type": "text",
+    "value": "Move up to the sSpeed of one of the ship's movement components, with one 90-degree turn. If the helm is destroyed, the kship can't turn."
+   },
+   {
+    "name": "Movement: Oars",
+    "type": "text",
+    "value": "*Water speed:* 20 ft."
+   },
+   {
+    "name": "Movement: Sails",
+    "type": "text",
+    "value": "*Water speed:* 25 ft.; 15 ft. while sailing into the wind; 35 ft. while sailing with the wind."
+   },
+   {
+    "name": "Weapon: Ballista",
+    "type": "text",
+    "value": "*Ranged Attack Roll:* +6 to hit, range 120/480 ft., one target. *Hit:* 16 (**3d10**) Piercing damage."
+   }
+  ],
+  "reprint": null
+ },
+ {
   "name": "Dog Sled",
   "source": "NorthlandsWorldbook",
   "subtitle": "Large Ship",
