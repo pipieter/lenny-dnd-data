@@ -27,7 +27,7 @@ function getConditions(conditions: (Condition | Disease | Status)[], fluffs: Flu
             url: getConditionsDiseasesUrl(condition.name, condition.source),
             description: parseDescriptions('', condition.entries),
             image: parseImageUrl(fluff?.images ?? []),
-            reprint: parseReprint(condition),
+            reprint: parseReprint(condition, 'conditionsdiseases'),
         };
     });
 }

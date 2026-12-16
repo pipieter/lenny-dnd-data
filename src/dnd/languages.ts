@@ -55,7 +55,7 @@ export function getLanguages(data: Databank): ParsedLanguage[] {
             script: language.script ?? null,
             description: language.entries ? parseDescriptions('', language.entries) : null,
             image: getLanguageImage(fluff),
-            reprint: parseReprint(language),
+            reprint: parseReprint(language, 'languages'),
         };
     });
 }

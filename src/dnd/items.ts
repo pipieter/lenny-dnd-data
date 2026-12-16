@@ -391,7 +391,7 @@ function parseItem(item: ItemBase, fluffs: Fluff[], data: ItemData): ParsedItem 
     if (item.weightNote) {
         weight = `${weight} ${item.weightNote}`;
     }
-    const reprint = parseReprint(item);
+    const reprint = parseReprint(item, 'items');
     const description: Description[] = [];
 
     const [type, typeDescriptions] = parseItemTypes(item, data);

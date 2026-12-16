@@ -46,7 +46,7 @@ export function getObjects(data: Databank): ParsedDNDObject[] {
             tokenUrl: parseObjectTokenURL(obj),
             description: descriptions,
             image: getFluffImageUrl(fluff),
-            reprint: parseReprint(obj),
+            reprint: parseReprint(obj, 'objects'),
         };
     });
 }

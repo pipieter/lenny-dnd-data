@@ -127,7 +127,7 @@ export function getBackgrounds(data: Databank): ParsedBackground[] {
             prerequisite: parsePrerequisite(background.prerequisite, background, data),
             fluff: parseBackgroundFluff(fluff),
             skillProficiencies: parseSkillProficiency(background.skillProficiencies),
-            reprint: parseReprint(background),
+            reprint: parseReprint(background, 'backgrounds'),
         };
     });
 }

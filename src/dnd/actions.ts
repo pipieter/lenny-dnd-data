@@ -29,7 +29,7 @@ export function getActions(data: Databank): ParsedAction[] {
         url: getActionsUrl(action.name, action.source),
         time: parseActionTime(action.time),
         description: parseDescriptions('', action.entries),
-        reprint: parseReprint(action),
+        reprint: parseReprint(action, 'actions'),
     }));
 
     return parsed;

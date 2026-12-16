@@ -103,7 +103,7 @@ export function getTables(data: Databank): ParsedTable[] {
             roll: getTableRollExpression(table),
             table: parseDescriptionFromTable(table),
             footnotes: getFootnotes(table),
-            reprint: parseReprint(table),
+            reprint: parseReprint(table, 'tables'),
         };
 
         return tableRollValuesToRanges(parsed);
@@ -120,7 +120,7 @@ export function getTables(data: Databank): ParsedTable[] {
                     roll: getTableRollExpression(table),
                     table: parseDescriptionFromTable(table),
                     footnotes: getFootnotes(table),
-                    reprint: parseReprint(tableGroup),
+                    reprint: parseReprint(tableGroup, 'tables'),
                 };
 
                 return tableRollValuesToRanges(parsed);
