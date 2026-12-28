@@ -8,11 +8,6 @@
   "abilityIncrease": "Increase your Strength or Dexterity score by 1, to a maximum of 20.",
   "description": [
    {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Strength or Dexterity by 1, to a maximum of 20."
-   },
-   {
     "name": "Catch Jaws",
     "type": "text",
     "value": "If a creature hits you with an attack that uses its mouth (i.e. a bite or maw attack), you can use your Reaction to reduce any incoming damage by 1d10 + your level."
@@ -315,6 +310,11 @@
   "abilityIncrease": "Increase your Intelligence, Wisdom or Charisma score by 1, to a maximum of 20.",
   "description": [
    {
+    "name": "Enchant",
+    "type": "text",
+    "value": "As an Action, you can select an item you can see and touch, and enchant it. You may only have a single item enchanted at any given point, and when you use this Action, any previous enchants you have made end. The item gains one of the following enchantments based on its type:"
+   },
+   {
     "name": "",
     "type": "list",
     "list": {
@@ -326,16 +326,6 @@
       "**Wondrous**: For the next minute, that item provides the bearer Advantage on Saving Throws and checks to prevent or end a condition of your choice. At level 16, you may select two conditions that this item provides Advantage for."
      ]
     }
-   },
-   {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20."
-   },
-   {
-    "name": "Enchant",
-    "type": "text",
-    "value": "As an Action, you can select an item you can see and touch, and enchant it. You may only have a single item enchanted at any given point, and when you use this Action, any previous enchants you have made end. The item gains one of the following enchantments based on its type:"
    }
   ],
   "reprint": null
@@ -606,11 +596,6 @@
   "prerequisite": "Lv. 4+ and 12 Intelligence",
   "abilityIncrease": "Increase your Intelligence score by 1, to a maximum of 20.",
   "description": [
-   {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Intelligence by 1, to a maximum of 20."
-   },
    {
     "name": "Animal Behaviour Expert",
     "type": "text",
@@ -2476,11 +2461,6 @@
   "abilityIncrease": "Increase your Strength or Constitution score by 1, to a maximum of 20.",
   "description": [
    {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Strength or Constitution by 1, to a maximum of 20."
-   },
-   {
     "name": "\"What a beauty!\"",
     "type": "text",
     "value": "You have Advantage on *Animal Handling* checks and Beasts that you attempt to Grapple have Disadvantage on their saving throw to resist that Grapple."
@@ -3673,7 +3653,7 @@
    {
     "name": "Fading Target",
     "type": "text",
-    "value": "When an enemy misses you with an attack roll, you can take a Reaction to gain the Invisible condition until the start of your next turn or until immediately after you make an attack roll, deal damage, or cast a spell. Once you use this benefit, you can't do so again until you finish a Long Rest."
+    "value": "When an enemy you can see misses you with an attack roll, you can take a Reaction to gain the Invisible condition until the start of your next turn. Once you use this benefit, you can't do so again until you finish a Short or Long Rest."
    },
    {
     "name": "Fey Shift",
@@ -3709,12 +3689,12 @@
    {
     "name": "Faerie Time Warp",
     "type": "text",
-    "value": "As a Bonus Action, choose up to three creatures you can see within 60 feet of yourself. Each target makes a Wisdom saving throw (DC 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus). On a failed save, the target's Speed is reduced by 10 feet, and it takes a -2 penalty to AC until the end of your next turn."
+    "value": "As a Bonus Action, choose one creature you can see within 60 feet of you. The target must succeed on a Wisdom saving throw (DC 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus) or have its Speed reduced by 10 feet and take a −2 penalty to AC until the start of your next turn."
    },
    {
     "name": "",
     "type": "text",
-    "value": "Once you use this benefit, you can't use it again until you finish a Long Rest."
+    "value": "You can use this benefit a number of times equal to your Proficiency Bonus, regaining all expended uses when you finish a Long Rest."
    },
    {
     "name": "Hag's Hex",
@@ -5842,7 +5822,7 @@
    {
     "name": "Devil's Favor",
     "type": "text",
-    "value": "You can call on your infernal patron to aid you. When you make a D20 Test, you can add a +2 bonus to the roll. Once you use this benefit, you can't do so again until you finish a Long Rest."
+    "value": "You can call on your infernal patron to aid you. When you make a D20 Test, you can add the modifier of the ability score increased by this feat to the roll. You can use this benefit a number of times equal to your Proficiency Bonus, regaining all expended uses when you finish a Long Rest."
    },
    {
     "name": "Diabolic Empowerment",
@@ -5873,7 +5853,7 @@
    {
     "name": "Infernal Sight",
     "type": "text",
-    "value": "You gain Darkvision with a range of 30 feet. This Darkvision is unimpeded by magical Darkness."
+    "value": "You gain Darkvision with a range of 30 feet. If you already have Darkvision, add 30 feet to its range. Your Darkvision is unimpeded by magical Darkness."
    },
    {
     "name": "Silver-Tongued",
@@ -7127,7 +7107,7 @@
    {
     "name": "",
     "type": "text",
-    "value": "When you make a melee attack with a weapon or an Unarmed Strike against a creature, you gain a +1 bonus to the damage roll if at least one of your allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition. If at least one ally within 5 feet of the creature also has this feat and doesn't have the Incapacitated condition, this bonus increases to +2."
+    "value": "When you damage a creature with a melee attack, add half your Proficiency Bonus to the damage if at least one of your allies within 5 feet of the target doesn't have the Incapacitated condition. If at least one such ally also has this feat, add your full Proficiency Bonus instead."
    }
   ],
   "reprint": null
@@ -7883,7 +7863,7 @@
    {
     "name": "Shroud of Shadows",
     "type": "text",
-    "value": "You can take a Bonus Action to radiate a 5-foot Emanation of Dim Light around you for 1 minute. It ends early if you dismiss it (no action required) or you have the Incapacitated condition. Once you use this benefit, you can't use it again until you finish a Short or Long Rest."
+    "value": "You can take a Bonus Action to radiate a 5-foot Emanation of Dim Light around you for 1 minute. It ends early if you dismiss it (no action required) or you have the Incapacitated condition. You can use this feature a number of times equal to your Proficiency Bonus, regaining all expended uses when you finish a Long Rest."
    }
   ],
   "reprint": null
@@ -7909,7 +7889,7 @@
    {
     "name": "Sorrowful Embrace",
     "type": "text",
-    "value": "At the start of its turn, a creature Grappled by you must succeed on a Wisdom saving throw (DC equals 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus) or take Psychic damage equal to 1d4 plus the ability modifier of the score increased by this feat."
+    "value": "At the start of its turn, a creature Grappled by you must succeed on a Wisdom saving throw (DC equals 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus) or take Psychic damage equal to half your character level plus the ability modifier of the score increased by this feat."
    }
   ],
   "reprint": null
@@ -7930,7 +7910,7 @@
    {
     "name": "Create Shadow",
     "type": "text",
-    "value": "You always have the __Darkness__ spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. The spell's spellcasting ability is the ability increased by this feat."
+    "value": "You always have the __Darkness__ spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. The spell's spellcasting ability is the ability increased by this feat. When you cast __Darkness__, you can choose a number of creatures you can see equal to your Proficiency Bonus. Until the spell ends, you and the chosen creatures can see normally through the magical Darkness it creates."
    },
    {
     "name": "Manipulate Shadow",
@@ -8104,7 +8084,7 @@
    {
     "name": "Fearless Leap",
     "type": "text",
-    "value": "When you make a Long Jump, moving at least 10 feet immediately before the jump, and land in a space within 5 feet of two or more enemies, attack rolls made against you have Disadvantage until the start of your next turn."
+    "value": "When you make a Long Jump and land in a space within 5 feet of two or more enemies, attack rolls made against you have Disadvantage until the start of your next turn."
    }
   ],
   "reprint": null
@@ -8568,11 +8548,6 @@
   "prerequisite": "Lv. 4+ and 12 Wisdom",
   "abilityIncrease": "Increase your Wisdom score by 1, to a maximum of 20.",
   "description": [
-   {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Wisdom by 1, to a maximum of 20."
-   },
    {
     "name": "Stone Whisper",
     "type": "text",
@@ -10005,11 +9980,6 @@
   "prerequisite": "Lv. 8+",
   "abilityIncrease": "Increase your Intelligence or Constitution score by 1, to a maximum of 20.",
   "description": [
-   {
-    "name": "Ability Score Increase",
-    "type": "text",
-    "value": "Increase your Intelligence or Constitution by 1, to a maximum of 20."
-   },
    {
     "name": "Heat Handler",
     "type": "text",
